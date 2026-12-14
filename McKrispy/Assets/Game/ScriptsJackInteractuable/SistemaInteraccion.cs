@@ -9,7 +9,7 @@ public class SistemaInteraccion : MonoBehaviour
     void Start()
     {
         //Objeto que se usara para que sobresalga cuando detecte
-        mask = LayerMask.GetMask("ObjetoSobresalientePrueba");
+        mask = LayerMask.GetMask("ObjetoSobresalientePrueba", "Player");
 
     }
 
@@ -50,7 +50,7 @@ public class SistemaInteraccion : MonoBehaviour
 
     void Deselect()
     {
-        //Función para deseleccionar el objeto interactuable
+        //Funciï¿½n para deseleccionar el objeto interactuable
         if (ultimoReconocido)
         {
             ultimoReconocido.GetComponent<Renderer>().material.color = Color.white;

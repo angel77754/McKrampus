@@ -4,12 +4,13 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - ObjetoInteractivoPrueba
+  - InteractableItem
+  - Knife
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - ObjetoSobresalientePrueba
+  - InteractableItem
   - Water
   - UI
   - 
