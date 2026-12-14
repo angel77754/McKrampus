@@ -21,6 +21,9 @@ public class SistemaInteraccion : MonoBehaviour
         RaycastHit Hit;
         if (Physics.Raycast(transform.position, transform.TransformDirection(Vector3.forward), out Hit, distance))
         {
+
+            Deselect();
+            SelectedObject(Hit.transform);
             if (Hit.collider.tag == "ObjetoInteractivoPrueba")
             {
                 if (Input.GetMouseButtonDown(0))
@@ -29,8 +32,14 @@ public class SistemaInteraccion : MonoBehaviour
                     Debug.Log("Se ha interactuado");
                 }
             }
+
+            Debug.DrawRay(transform.position, transform.TransformDirection(Vector3.forward) * distance, Color.red);
         }
-        
+
+        else
+        {
+            Deselect();
+        }
     }
 
     void SelectedObject(Transform transform)
