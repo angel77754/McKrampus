@@ -8,6 +8,7 @@ public class PlayerMovement : MonoBehaviour
     void Start()
     {
         mainCam = Camera.main;
+        transform.position = targetPos;
     }
 
     void Update()
@@ -20,7 +21,11 @@ public class PlayerMovement : MonoBehaviour
         if (Input.GetMouseButtonDown(0))
         {
             targetPos = mainCam.ScreenToWorldPoint(Input.mousePosition);
+            targetPos.y = transform.position.y;
         }
-        transform.position = Vector2.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
+        if ((Vector2)transform.position != targetPos)
+        {
+            transform.position = Vector2.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
+        }
     }
 }
