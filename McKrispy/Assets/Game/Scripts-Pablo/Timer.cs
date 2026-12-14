@@ -11,7 +11,7 @@ public TextMeshProUGUI textoTimer;
     {
 
         tiempo -= Time.deltaTime;
-        textoTimer.text = "" + tiempo.ToString();
+        textoTimer.text = "" + Mathf.Floor(tiempo).ToString();
         if(tiempo <= 0)
         {
             Debug.Log("perdiste-L-Bozo");
