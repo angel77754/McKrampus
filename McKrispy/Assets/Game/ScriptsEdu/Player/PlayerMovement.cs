@@ -6,7 +6,6 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float moveSpeed;
     private Camera mainCam;
     private Vector2 targetPos;
-    private bool isOnRange = false;
     private Vector2 screenBounds;
     private float playerHalfWidth;
     private float playerHalfHeight;
@@ -54,18 +53,5 @@ public class PlayerMovement : MonoBehaviour
             targetPos = mainCam.ScreenToWorldPoint(Input.mousePosition);
         }
         transform.position = Vector2.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
-    }
-
-    /// <summary>
-    /// Checks if Player is in range of the object in order to interact with it
-    /// </summary>
-    /// <param name="other"></param>
-    private void OnTriggerEnter2D(Collider2D other)
-    {
-        if (other.CompareTag("InteractableItem"))
-        {
-            isOnRange = true;
-            Debug.Log("He interactuado");
-        }
     }
 }
