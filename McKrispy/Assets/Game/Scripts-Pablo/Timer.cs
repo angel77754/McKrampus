@@ -1,21 +1,29 @@
 using UnityEngine;
-using UnityEngine.UI;
 using TMPro;
 
 public class Timer : MonoBehaviour
 {
-    public float tiempo = 10;
-public TextMeshProUGUI textoTimer;
+    private float tiempo;
 
+    public float maxTimer = 20;
+
+    public TextMeshProUGUI textoTimer;
+    private MenuTransition mT;
+    void Awake()
+    {
+        mT = GetComponent<MenuTransition>();
+        tiempo = maxTimer;
+    }
     public void Update()
     {
-
-        tiempo -= Time.deltaTime;
-        textoTimer.text = "" + Mathf.Floor(tiempo).ToString();
-        if(tiempo <= 0)
+        if (tiempo >= 0)
         {
-            Debug.Log("perdiste-L-Bozo");
-            Time.timeScale = 0f;
+            tiempo -= Time.deltaTime;
+            textoTimer.text = "" + Mathf.Ceil(tiempo).ToString();
+        }
+        else
+        {
+            mT.CheckCompleted();
         }
     }
 }

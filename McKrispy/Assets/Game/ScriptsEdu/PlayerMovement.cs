@@ -21,7 +21,7 @@ public class PlayerMovement : MonoBehaviour
         if (Input.GetMouseButtonDown(0))
         {
             targetPos = mainCam.ScreenToWorldPoint(Input.mousePosition);
-            targetPos.y = transform.position.y;
+            //targetPos.y = transform.position.y;
         }
         if ((Vector2)transform.position != targetPos)
         {

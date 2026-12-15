@@ -266,6 +266,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1210886258}
   - component: {fileID: 1210886259}
+  - component: {fileID: 1210886260}
   m_Layer: 0
   m_Name: Tiempo
   m_TagString: Untagged
@@ -295,13 +296,25 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1210886257}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ebb8c16be8fc10343b3c40e189b5ad29, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
-  tiempo: 10
+  maxTimer: 20
   textoTimer: {fileID: 563656829}
+--- !u!114 &1210886260
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1210886257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bf4a2736285e194e96061a873715ae1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuTransition
 --- !u!1 &1446182616
 GameObject:
   m_ObjectHideFlags: 0
@@ -507,8 +520,8 @@ Canvas:
   m_GameObject: {fileID: 1678727645}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
-  m_Camera: {fileID: 0}
+  m_RenderMode: 1
+  m_Camera: {fileID: 1446182618}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
