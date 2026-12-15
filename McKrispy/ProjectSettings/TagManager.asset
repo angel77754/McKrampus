@@ -4,8 +4,11 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - InteractableItem
   - Knife
+  - Child
+  - Fridge
+  - Table
+  - Oven
   layers:
   - Default
   - TransparentFX
