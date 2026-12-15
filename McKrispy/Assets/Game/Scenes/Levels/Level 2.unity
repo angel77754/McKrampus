@@ -302,7 +302,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
   maxTimer: 5
-  textoTimer: {fileID: 563656829}
+  textTimer: {fileID: 563656829}
 --- !u!114 &1210886260
 MonoBehaviour:
   m_ObjectHideFlags: 0
