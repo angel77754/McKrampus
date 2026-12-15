@@ -347,7 +347,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 82697113d8ccd194ca11cc2b2d617849, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SistemaInteraccion
-  distance: 50
+  objeto: {fileID: 1536786589}
+  colorHighlight: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
 --- !u!61 &832111153
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -573,7 +574,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 82697113d8ccd194ca11cc2b2d617849, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SistemaInteraccion
-  distance: 50
+  objeto: {fileID: 0}
+  colorHighlight: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
 --- !u!212 &1536786589
 SpriteRenderer:
   serializedVersion: 3
