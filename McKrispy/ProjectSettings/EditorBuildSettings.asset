@@ -15,6 +15,12 @@ EditorBuildSettings:
     path: Assets/Game/Scenes/Levels/Level 2.unity
     guid: 98344923927ce1e47aa415a22a24e3ff
   - enabled: 1
+    path: Assets/Game/Scenes/Levels/Level 3.unity
+    guid: 20714c4e77a2d884ea4976bc6d57db28
+  - enabled: 1
+    path: Assets/Game/Scenes/Levels/Level 4.unity
+    guid: 2d5c53376d6388f408c84b61783b6975
+  - enabled: 1
     path: Assets/Game/Scenes/Levels/TestMovement.unity
     guid: eccf0576852d6cc4999baad8fc3398c7
   - enabled: 1
