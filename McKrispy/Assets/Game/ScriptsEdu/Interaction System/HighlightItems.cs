@@ -1,9 +1,7 @@
 using UnityEngine;
 
-public class SistemaInteraccion : MonoBehaviour
+public class HighlightItems : MonoBehaviour
 {
-
-
     public SpriteRenderer itemSprite;
     public Color highlightedColor = Color.yellow;
     private Color originalColor = Color.white;
@@ -11,22 +9,16 @@ public class SistemaInteraccion : MonoBehaviour
     void Start()
     {
         itemSprite = GetComponentInChildren<SpriteRenderer>();
+        if (itemSprite != null) originalColor = itemSprite.color;
     }
 
-    private void OnMouseOver()
+    private void OnMouseEnter()
     {
-        itemSprite.material.color = highlightedColor;
+        if (itemSprite != null) itemSprite.color = highlightedColor;
     }
 
     private void OnMouseExit()
     {
-        itemSprite.material.color = originalColor;
+        if (itemSprite != null) itemSprite.color = originalColor;
     }
 }
-
-
-
-
-
-
-

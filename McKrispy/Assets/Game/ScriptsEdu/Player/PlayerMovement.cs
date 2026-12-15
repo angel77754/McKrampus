@@ -8,23 +8,28 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 screenBounds;
     private float playerHalfWidth;
     private float playerHalfHeight;
-    private bool isHoldingKnife = false;
+    public bool isHoldingKnife { get; private set; } = false;
 
     private GameObject clickedTarget;
-    private GameObject knife;
     void Start()
     {
         mainCam = Camera.main;
         targetPos = transform.position;
         screenBounds = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, Screen.height));
         GetPlayerHalfSize();
-        knife = GameObject.FindGameObjectWithTag("Knife");
-        knife.SetActive(false);
     }
 
     void Update()
     {
         MoveOnclick();
+    }
+
+    /// <summary>
+    /// Sets the holding knife boolean to true
+    /// </summary>
+    public void PickUpKnife()
+    {
+        isHoldingKnife = true;
     }
 
     /// <summary>
@@ -48,7 +53,7 @@ public class PlayerMovement : MonoBehaviour
     }
 
     /// <summary>
-    /// Controls Player movement on mouse click
+    /// Controls Player movement on mouse click and checks if items have been clicked on before moving
     /// </summary>
     private void MoveOnclick()
     {
@@ -71,6 +76,10 @@ public class PlayerMovement : MonoBehaviour
         transform.position = Vector2.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
     }
 
+    /// <summary>
+    /// If player clicks in the item, when player enters the collider range fires the interaction
+    /// </summary>
+    /// <param name="other"></param>
     private void OnTriggerEnter2D(Collider2D other)
     {
         TryInteraction(other);
@@ -93,54 +102,11 @@ public class PlayerMovement : MonoBehaviour
     {
         if (clickedTarget == null || other.gameObject != clickedTarget) return;
 
-        if (other.CompareTag("Knife"))
+        if (other.TryGetComponent(out IInteractable interactable))
         {
-            Debug.Log("You picked up the knife");
-            isHoldingKnife = true;
-            knife.SetActive(false);
-            // Aquí cambiaríamos el sprite del player por el del player+cuchillo
+            interactable.Interact(this);
             clickedTarget = null;
-        }
-
-        if (other.CompareTag("Child") && isHoldingKnife == false)
-        {
-            Debug.Log("Child killed you | Game Over");
-            GameManager.gmInstance.CheckCompleted();
-            clickedTarget = null;
-        }
-        else if (other.CompareTag("Child") && isHoldingKnife == true)
-        {
-            Debug.Log("You killed the child");
-            GameManager.gmInstance.CheckCompleted();
-            clickedTarget = null;
-        }
-
-        if (other.CompareTag("Fridge") && isHoldingKnife == false)
-        {
-            Debug.Log("The child is traumatized | Game Over");
-            GameManager.gmInstance.CheckCompleted();
-            clickedTarget = null;
-        }
-        else if (other.CompareTag("Fridge") && isHoldingKnife == true)
-        {
-            Debug.Log("The child is happy! | Level Completed");
-            GameManager.gmInstance.CheckCompleted();
-            clickedTarget = null;
-        }
-
-        if (other.CompareTag("Oven"))
-        {
-            Debug.Log("You turned on/off the oven");
-            // Hay que meter una función de toggle para encender o apagar el horno
-            clickedTarget = null;
-        }
-
-        if (other.CompareTag("Table"))
-        {
-            Debug.Log("You found the knife");
-            // Aquí se abriría el cajón y aparecería el sprite del cuchillo
-            knife.SetActive(true);
-            clickedTarget = null;
+            targetPos = transform.position;
         }
     }
 }
