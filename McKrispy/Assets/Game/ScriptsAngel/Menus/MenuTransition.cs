@@ -16,7 +16,7 @@ public class MenuTransition : MonoBehaviour
         yield return new WaitForSeconds(3);
         ++level;
         //esta condicion dice cuando empieza el bucle
-        if (level == 3) //el numero igualado es el ultimo indice de las escenas +1
+        if (level == 5) //el numero igualado es el ultimo indice de las escenas +1
         {
             level = 1;
         }
