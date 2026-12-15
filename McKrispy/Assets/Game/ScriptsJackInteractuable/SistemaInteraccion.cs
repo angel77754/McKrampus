@@ -4,44 +4,23 @@ public class SistemaInteraccion : MonoBehaviour
 {
 
 
-    public Renderer item;
-    public Color colorHighlight = Color.yellow;
-
-    private Material materialOriginal;
-    private Material materialHighlight;
-
-    private bool mouseHover = false;
+    public SpriteRenderer itemSprite;
+    public Color highlightedColor = Color.yellow;
+    private Color originalColor = Color.white;
 
     void Start()
     {
-        materialOriginal = item.material;
-
-        materialHighlight = new Material(materialOriginal);
-        materialHighlight.color = colorHighlight;
+        itemSprite = GetComponentInChildren<SpriteRenderer>();
     }
 
-    void OnMouseEnter()
+    private void OnMouseOver()
     {
-        mouseHover = true;
+        itemSprite.material.color = highlightedColor;
     }
 
-    void OnMouseExit()
+    private void OnMouseExit()
     {
-        mouseHover = false;
-    }
-
-    void Update()
-    {
-        // para hacer que el cursor destaque el objeto cuando este sobre el cursor
-        if (Input.GetMouseButton(0) && mouseHover)
-        {
-            item.material = materialHighlight;
-        }
-        else
-        {
-            item.material = materialOriginal;
-
-        }
+        itemSprite.material.color = originalColor;
     }
 }
 

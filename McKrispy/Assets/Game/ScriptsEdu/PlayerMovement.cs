@@ -21,7 +21,6 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         MoveOnclick();
-        CanPlayerInteract();
     }
 
     /// <summary>
@@ -66,21 +65,7 @@ public class PlayerMovement : MonoBehaviour
         if (other.CompareTag("InteractableItem"))
         {
             isOnRange = true;
-            Debug.Log("He colisionado");
-        }
-    }
-
-    /// <summary>
-    /// If in range, Player can press E to interact with the object
-    /// </summary>
-    private void CanPlayerInteract()
-    {
-        if (isOnRange == true)
-        {
-            if (Input.GetKeyDown(KeyCode.E))
-            {
-                Debug.Log("He interactuado");
-            }
+            Debug.Log("He interactuado");
         }
     }
 }
