@@ -8,13 +8,26 @@ public class Timer : MonoBehaviour
     public float maxTimer = 20;
 
     public TextMeshProUGUI textTimer;
-    private MenuTransition mT;
+    private GameManager gM;
     void Awake()
     {
-        mT = GetComponent<MenuTransition>();
+
         time = maxTimer;
     }
     public void Update()
+    {
+        FindThings();
+        Clock();
+    }
+
+    public void FindThings()
+    {
+        if (gM == null)
+        {
+            gM = FindAnyObjectByType<GameManager>();
+        }
+    }
+    public void Clock()
     {
         if (time >= 0)
         {
@@ -23,7 +36,7 @@ public class Timer : MonoBehaviour
         }
         else
         {
-            mT.CheckCompleted();
+            gM.CheckCompleted();
         }
     }
 }
