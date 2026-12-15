@@ -3,23 +3,23 @@ using TMPro;
 
 public class Timer : MonoBehaviour
 {
-    private float tiempo;
+    private float time;
 
     public float maxTimer = 20;
 
-    public TextMeshProUGUI textoTimer;
+    public TextMeshProUGUI textTimer;
     private MenuTransition mT;
     void Awake()
     {
         mT = GetComponent<MenuTransition>();
-        tiempo = maxTimer;
+        time = maxTimer;
     }
     public void Update()
     {
-        if (tiempo >= 0)
+        if (time >= 0)
         {
-            tiempo -= Time.deltaTime;
-            textoTimer.text = "" + Mathf.Ceil(tiempo).ToString();
+            time -= Time.deltaTime;
+            textTimer.text = "" + Mathf.Ceil(time).ToString();
         }
         else
         {

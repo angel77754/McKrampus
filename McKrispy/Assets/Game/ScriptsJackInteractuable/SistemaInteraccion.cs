@@ -2,19 +2,19 @@ using UnityEngine;
 
 public class SistemaInteraccion : MonoBehaviour
 {
-    
 
-    public Renderer objeto;
+
+    public Renderer item;
     public Color colorHighlight = Color.yellow;
 
     private Material materialOriginal;
     private Material materialHighlight;
 
-    private bool cursorEncima = false;
+    private bool mouseHover = false;
 
     void Start()
     {
-        materialOriginal = objeto.material;
+        materialOriginal = item.material;
 
         materialHighlight = new Material(materialOriginal);
         materialHighlight.color = colorHighlight;
@@ -22,30 +22,30 @@ public class SistemaInteraccion : MonoBehaviour
 
     void OnMouseEnter()
     {
-        cursorEncima = true;
+        mouseHover = true;
     }
 
     void OnMouseExit()
     {
-        cursorEncima = false;
+        mouseHover = false;
     }
 
     void Update()
     {
         // para hacer que el cursor destaque el objeto cuando este sobre el cursor
-        if (Input.GetMouseButton(0) && cursorEncima)
+        if (Input.GetMouseButton(0) && mouseHover)
         {
-            objeto.material = materialHighlight;
+            item.material = materialHighlight;
         }
         else
         {
-            objeto.material = materialOriginal;
-           
+            item.material = materialOriginal;
+
         }
     }
 }
 
-    
+
 
 
 
