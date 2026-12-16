@@ -11,7 +11,6 @@ public class Timer : MonoBehaviour
     private GameManager gM;
     void Awake()
     {
-
         time = maxTimer;
     }
     public void Update()
