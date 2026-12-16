@@ -36,7 +36,7 @@ public class Timer : MonoBehaviour
         }
         else
         {
-            gM.CheckCompleted(gM.levelDefeat);
+            gM.CheckCompleted();
         }
     }
 }
