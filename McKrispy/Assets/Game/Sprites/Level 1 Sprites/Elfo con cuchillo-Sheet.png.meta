@@ -1,0 +1,834 @@
+fileFormatVersion: 2
+guid: f6794fc8879f4ca4bac1f2ee1213e82a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5143614714866753026
+    second: Elfo con cuchillo-Sheet_0
+  - first:
+      213: -4973048112759617850
+    second: Elfo con cuchillo-Sheet_1
+  - first:
+      213: 267322473396608166
+    second: Elfo con cuchillo-Sheet_2
+  - first:
+      213: -8991329184207768324
+    second: Elfo con cuchillo-Sheet_3
+  - first:
+      213: -6051143868974847114
+    second: Elfo con cuchillo-Sheet_4
+  - first:
+      213: -7828194555381623595
+    second: Elfo con cuchillo-Sheet_5
+  - first:
+      213: 5407861581028431252
+    second: Elfo con cuchillo-Sheet_6
+  - first:
+      213: -4080531101498316054
+    second: Elfo con cuchillo-Sheet_7
+  - first:
+      213: -7015121414392231358
+    second: Elfo con cuchillo-Sheet_8
+  - first:
+      213: -2334505393986790690
+    second: Elfo con cuchillo-Sheet_9
+  - first:
+      213: 3018921343579551563
+    second: Elfo con cuchillo-Sheet_10
+  - first:
+      213: 6674956208787345660
+    second: Elfo con cuchillo-Sheet_11
+  - first:
+      213: -186269069633904634
+    second: Elfo con cuchillo-Sheet_12
+  - first:
+      213: -115845943975282886
+    second: Elfo con cuchillo-Sheet_13
+  - first:
+      213: 5628144168680579315
+    second: Elfo con cuchillo-Sheet_14
+  - first:
+      213: 4486420099749688825
+    second: Elfo con cuchillo-Sheet_15
+  - first:
+      213: 3331690074891341263
+    second: Elfo con cuchillo-Sheet_16
+  - first:
+      213: -8297596077955131026
+    second: Elfo con cuchillo-Sheet_17
+  - first:
+      213: 3554316747545766959
+    second: Elfo con cuchillo-Sheet_18
+  - first:
+      213: -7735880353915516506
+    second: Elfo con cuchillo-Sheet_19
+  - first:
+      213: 2259855199808053717
+    second: Elfo con cuchillo-Sheet_20
+  - first:
+      213: -15538815228313489
+    second: Elfo con cuchillo-Sheet_21
+  - first:
+      213: 3786746665286726548
+    second: Elfo con cuchillo-Sheet_22
+  - first:
+      213: 3630126355670885719
+    second: Elfo con cuchillo-Sheet_23
+  - first:
+      213: -4619160767746460677
+    second: Elfo con cuchillo-Sheet_24
+  - first:
+      213: -415981158342786032
+    second: Elfo con cuchillo-Sheet_25
+  - first:
+      213: -3792777397027761928
+    second: Elfo con cuchillo-Sheet_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20eda15c45ac16740800000000000000
+      internalID: 5143614714866753026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6490cf61f2cfab0800000000000000
+      internalID: -4973048112759617850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac984b8f58b5b300800000000000000
+      internalID: 267322473396608166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf471bcbeb1683380800000000000000
+      internalID: -8991329184207768324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ba8f426b4060ca0800000000000000
+      internalID: -6051143868974847114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4d4d5078aac5390800000000000000
+      internalID: -7828194555381623595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4959ea3b4759c0b40800000000000000
+      internalID: 5407861581028431252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea6240359a0f57c0800000000000000
+      internalID: -4080531101498316054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a4ae6cd3845ae90800000000000000
+      internalID: -7015121414392231358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda1f2186bb2a9fd0800000000000000
+      internalID: -2334505393986790690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4777e097fc55e920800000000000000
+      internalID: 3018921343579551563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0de047e4532ac50800000000000000
+      internalID: 6674956208787345660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60024df944d3a6df0800000000000000
+      internalID: -186269069633904634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37feac4abe646ef0800000000000000
+      internalID: -115845943975282886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f064ee5d4f2b1e40800000000000000
+      internalID: 5628144168680579315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5b0c68f47f24e30800000000000000
+      internalID: 4486420099749688825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdc797987a8c3e20800000000000000
+      internalID: 3331690074891341263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e695fc3645409dc80800000000000000
+      internalID: -8297596077955131026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2cefa41048735130800000000000000
+      internalID: 3554316747545766959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a941f7fdc1a4a490800000000000000
+      internalID: -7735880353915516506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1e06cb45e9c5f10800000000000000
+      internalID: 2259855199808053717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f600616a78bc8cff0800000000000000
+      internalID: -15538815228313489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4937fce670a3d8430800000000000000
+      internalID: 3786746665286726548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755eb8fefacc06230800000000000000
+      internalID: 3630126355670885719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf33d0e41c175efb0800000000000000
+      internalID: -4619160767746460677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01409b727532a3af0800000000000000
+      internalID: -415981158342786032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo con cuchillo-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0970a6d095d5bc0800000000000000
+      internalID: -3792777397027761928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Elfo con cuchillo-Sheet_0: 5143614714866753026
+      Elfo con cuchillo-Sheet_1: -4973048112759617850
+      Elfo con cuchillo-Sheet_10: 3018921343579551563
+      Elfo con cuchillo-Sheet_11: 6674956208787345660
+      Elfo con cuchillo-Sheet_12: -186269069633904634
+      Elfo con cuchillo-Sheet_13: -115845943975282886
+      Elfo con cuchillo-Sheet_14: 5628144168680579315
+      Elfo con cuchillo-Sheet_15: 4486420099749688825
+      Elfo con cuchillo-Sheet_16: 3331690074891341263
+      Elfo con cuchillo-Sheet_17: -8297596077955131026
+      Elfo con cuchillo-Sheet_18: 3554316747545766959
+      Elfo con cuchillo-Sheet_19: -7735880353915516506
+      Elfo con cuchillo-Sheet_2: 267322473396608166
+      Elfo con cuchillo-Sheet_20: 2259855199808053717
+      Elfo con cuchillo-Sheet_21: -15538815228313489
+      Elfo con cuchillo-Sheet_22: 3786746665286726548
+      Elfo con cuchillo-Sheet_23: 3630126355670885719
+      Elfo con cuchillo-Sheet_24: -4619160767746460677
+      Elfo con cuchillo-Sheet_25: -415981158342786032
+      Elfo con cuchillo-Sheet_26: -3792777397027761928
+      Elfo con cuchillo-Sheet_3: -8991329184207768324
+      Elfo con cuchillo-Sheet_4: -6051143868974847114
+      Elfo con cuchillo-Sheet_5: -7828194555381623595
+      Elfo con cuchillo-Sheet_6: 5407861581028431252
+      Elfo con cuchillo-Sheet_7: -4080531101498316054
+      Elfo con cuchillo-Sheet_8: -7015121414392231358
+      Elfo con cuchillo-Sheet_9: -2334505393986790690
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
