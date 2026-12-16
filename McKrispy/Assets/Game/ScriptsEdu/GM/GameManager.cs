@@ -5,7 +5,8 @@ using UnityEngine.SceneManagement;
 public class GameManager : MonoBehaviour
 {
     public static GameManager gmInstance;
-    private bool _isCompleted = false;
+    public int level1Succes = 1;
+    public int levelDefeat;
     private int level;
 
     void Awake()
@@ -23,7 +24,7 @@ public class GameManager : MonoBehaviour
     {
         SceneManager.LoadScene(scene);
     }
-    IEnumerator ChangeLevel()
+    IEnumerator ChangeLevel(int levelCompleted)
     {
         level = SceneManager.GetActiveScene().buildIndex; //esto recoge el indice de la escena actual IMPORTANTE: todas las escenas tienen que ir en sus respectivos indices
         yield return new WaitForSeconds(3);
@@ -31,15 +32,21 @@ public class GameManager : MonoBehaviour
         //esta condicion dice cuando empieza el bucle
         if (level == 5) //el numero igualado es el ultimo indice de las escenas +1
         {
-            level = 1;
+            switch (levelCompleted)
+            {
+                case 0:
+                    level = 1;
+                    break;
+                case 1:
+                    level = 2;
+                    break;
+            }
+
         }
         SceneChange("Level " + level);
     }
-    public void CheckCompleted()
+    public void CheckCompleted(int levelCompleted)
     {
-        if (!_isCompleted)
-        {
-            StartCoroutine("ChangeLevel");
-        }
+        StartCoroutine(ChangeLevel(levelCompleted));
     }
 }

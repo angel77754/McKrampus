@@ -14,6 +14,6 @@ public class ChildInteractable : MonoBehaviour, IInteractable
         else
             Debug.Log("Child killed you | Game Over");
 
-        GameManager.gmInstance.CheckCompleted();
+        GameManager.gmInstance.CheckCompleted(GameManager.gmInstance.levelDefeat);
     }
 }
