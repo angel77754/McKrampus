@@ -34,7 +34,7 @@ public class PlayerMovement : MonoBehaviour
     }
 
     /// <summary>
-    /// Sets the holding gun boolean to true
+    /// Toggle for holding or not the gun
     /// </summary>
     public bool PickUpGun()
     {
