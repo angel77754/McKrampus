@@ -8,7 +8,6 @@ public class Timer : MonoBehaviour
     public float maxTimer = 20;
 
     public TextMeshProUGUI textTimer;
-    private GameManager gM;
     void Awake()
     {
         time = maxTimer;
