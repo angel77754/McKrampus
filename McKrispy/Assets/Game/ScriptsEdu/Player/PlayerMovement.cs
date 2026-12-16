@@ -99,9 +99,17 @@ public class PlayerMovement : MonoBehaviour
             }
         }
 
+        SpriteAnimations();
         SetScreenBoundaries();
         transform.position = Vector2.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
 
+    }
+
+    /// <summary>
+    /// Controls the Player animations, flips depending on X direction, and run animation only when moving to targetPos
+    /// </summary>
+    private void SpriteAnimations()
+    {
         float directionX = targetPos.x - transform.position.x;
 
         if (directionX < -0.05f)
@@ -115,6 +123,7 @@ public class PlayerMovement : MonoBehaviour
 
         bool isMoving = Vector2.Distance(transform.position, targetPos) > 0.01f;
         animator.SetBool("isRunning", isMoving);
+
     }
 
     /// <summary>
