@@ -10,10 +10,14 @@ public class ChildInteractable : MonoBehaviour, IInteractable
     public void Interact(PlayerMovement player)
     {
         if (player.isHoldingKnife)
-            Debug.Log("You killed the child");
+        {
+            Debug.Log("You killed the child | Game Over");
+            GameManager.gmInstance.IsLevelFailed();
+        }
         else
+        {
             Debug.Log("Child killed you | Game Over");
-
-        GameManager.gmInstance.CheckCompleted(GameManager.gmInstance.levelDefeat);
+            GameManager.gmInstance.IsLevelFailed();
+        }
     }
 }

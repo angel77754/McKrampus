@@ -1,0 +1,834 @@
+fileFormatVersion: 2
+guid: ffcf9c55d906d274dbaed79d5726bb64
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 161642212709011310
+    second: Elfo_Idle-Sheet_0
+  - first:
+      213: 5247020566661938660
+    second: Elfo_Idle-Sheet_1
+  - first:
+      213: -8041564481710410657
+    second: Elfo_Idle-Sheet_2
+  - first:
+      213: 214676897198136514
+    second: Elfo_Idle-Sheet_3
+  - first:
+      213: 6762908645733831140
+    second: Elfo_Idle-Sheet_4
+  - first:
+      213: 3380350372732872500
+    second: Elfo_Idle-Sheet_5
+  - first:
+      213: 7248901029622696961
+    second: Elfo_Idle-Sheet_6
+  - first:
+      213: -559932896579263440
+    second: Elfo_Idle-Sheet_7
+  - first:
+      213: 1125807737504030874
+    second: Elfo_Idle-Sheet_8
+  - first:
+      213: 1944006707664902176
+    second: Elfo_Idle-Sheet_9
+  - first:
+      213: -5864369978237325033
+    second: Elfo_Idle-Sheet_10
+  - first:
+      213: 301503986314901035
+    second: Elfo_Idle-Sheet_11
+  - first:
+      213: 5909157921980237987
+    second: Elfo_Idle-Sheet_12
+  - first:
+      213: -447956052615921931
+    second: Elfo_Idle-Sheet_13
+  - first:
+      213: 2678193368706302537
+    second: Elfo_Idle-Sheet_14
+  - first:
+      213: -4394901259872022373
+    second: Elfo_Idle-Sheet_15
+  - first:
+      213: -534133624173676850
+    second: Elfo_Idle-Sheet_16
+  - first:
+      213: -4437100946805970434
+    second: Elfo_Idle-Sheet_17
+  - first:
+      213: -3843455950975751430
+    second: Elfo_Idle-Sheet_18
+  - first:
+      213: 1492954383250246794
+    second: Elfo_Idle-Sheet_19
+  - first:
+      213: -745311856409215062
+    second: Elfo_Idle-Sheet_20
+  - first:
+      213: -5777978670029945934
+    second: Elfo_Idle-Sheet_21
+  - first:
+      213: 7254704845303354541
+    second: Elfo_Idle-Sheet_22
+  - first:
+      213: -6698387180715976748
+    second: Elfo_Idle-Sheet_23
+  - first:
+      213: -6785604915965326387
+    second: Elfo_Idle-Sheet_24
+  - first:
+      213: 2401230529652506017
+    second: Elfo_Idle-Sheet_25
+  - first:
+      213: 2751037699675952915
+    second: Elfo_Idle-Sheet_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f8a3d6cb44e3200800000000000000
+      internalID: 161642212709011310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 0
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edbd0dc76921d840800000000000000
+      internalID: 5247020566661938660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54b04db5bf966090800000000000000
+      internalID: -8041564481710410657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 0
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc5af6208faaf200800000000000000
+      internalID: 214676897198136514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e11265f49daadd50800000000000000
+      internalID: 6762908645733831140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 0
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4372a1f01ca69ee20800000000000000
+      internalID: 3380350372732872500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 0
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ccf928415499460800000000000000
+      internalID: 7248901029622696961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 0
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03466594ff7ba38f0800000000000000
+      internalID: -559932896579263440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 0
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9060572c2caf9f00800000000000000
+      internalID: 1125807737504030874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 0
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028d7530dcf7afa10800000000000000
+      internalID: 1944006707664902176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711f2b753929d9ea0800000000000000
+      internalID: -5864369978237325033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 0
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26f9a237482f2400800000000000000
+      internalID: 301503986314901035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 0
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8415d62db810250800000000000000
+      internalID: 5909157921980237987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 0
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe77d0f75a88c9f0800000000000000
+      internalID: -447956052615921931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942cb8dddaada2520800000000000000
+      internalID: 2678193368706302537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 0
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90596ed69c2203c0800000000000000
+      internalID: -4394901259872022373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 0
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6398c7c406698f0800000000000000
+      internalID: -534133624173676850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 0
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9a41992304c62c0800000000000000
+      internalID: -4437100946805970434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afaaa341d2d49aac0800000000000000
+      internalID: -3843455950975751430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 0
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c4e7ff91a08b410800000000000000
+      internalID: 1492954383250246794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 0
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf77dfb0de18a5f0800000000000000
+      internalID: -745311856409215062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 0
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3c41d330f70dfa0800000000000000
+      internalID: -5777978670029945934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da49c96ae93eda460800000000000000
+      internalID: 7254704845303354541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 0
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7d465495c8a03a0800000000000000
+      internalID: -6698387180715976748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 0
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb0eb5d740b4d1a0800000000000000
+      internalID: -6785604915965326387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 0
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1adb2c7c172e25120800000000000000
+      internalID: 2401230529652506017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31794e45636ad2620800000000000000
+      internalID: 2751037699675952915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Elfo_Idle-Sheet_0: 161642212709011310
+      Elfo_Idle-Sheet_1: 5247020566661938660
+      Elfo_Idle-Sheet_10: -5864369978237325033
+      Elfo_Idle-Sheet_11: 301503986314901035
+      Elfo_Idle-Sheet_12: 5909157921980237987
+      Elfo_Idle-Sheet_13: -447956052615921931
+      Elfo_Idle-Sheet_14: 2678193368706302537
+      Elfo_Idle-Sheet_15: -4394901259872022373
+      Elfo_Idle-Sheet_16: -534133624173676850
+      Elfo_Idle-Sheet_17: -4437100946805970434
+      Elfo_Idle-Sheet_18: -3843455950975751430
+      Elfo_Idle-Sheet_19: 1492954383250246794
+      Elfo_Idle-Sheet_2: -8041564481710410657
+      Elfo_Idle-Sheet_20: -745311856409215062
+      Elfo_Idle-Sheet_21: -5777978670029945934
+      Elfo_Idle-Sheet_22: 7254704845303354541
+      Elfo_Idle-Sheet_23: -6698387180715976748
+      Elfo_Idle-Sheet_24: -6785604915965326387
+      Elfo_Idle-Sheet_25: 2401230529652506017
+      Elfo_Idle-Sheet_26: 2751037699675952915
+      Elfo_Idle-Sheet_3: 214676897198136514
+      Elfo_Idle-Sheet_4: 6762908645733831140
+      Elfo_Idle-Sheet_5: 3380350372732872500
+      Elfo_Idle-Sheet_6: 7248901029622696961
+      Elfo_Idle-Sheet_7: -559932896579263440
+      Elfo_Idle-Sheet_8: 1125807737504030874
+      Elfo_Idle-Sheet_9: 1944006707664902176
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

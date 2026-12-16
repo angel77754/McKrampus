@@ -1,0 +1,834 @@
+fileFormatVersion: 2
+guid: ce2e467011b0256408e90ab55ef6983a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8863831974716031798
+    second: Elfo_Idle_Pistola-Sheet_0
+  - first:
+      213: 3983024396669595704
+    second: Elfo_Idle_Pistola-Sheet_1
+  - first:
+      213: -2028003567011891617
+    second: Elfo_Idle_Pistola-Sheet_2
+  - first:
+      213: 3209250214842981676
+    second: Elfo_Idle_Pistola-Sheet_3
+  - first:
+      213: -6750053786034183130
+    second: Elfo_Idle_Pistola-Sheet_4
+  - first:
+      213: 8970327235440858010
+    second: Elfo_Idle_Pistola-Sheet_5
+  - first:
+      213: 63066362447004686
+    second: Elfo_Idle_Pistola-Sheet_6
+  - first:
+      213: 496936617119483225
+    second: Elfo_Idle_Pistola-Sheet_7
+  - first:
+      213: 1251241044628185715
+    second: Elfo_Idle_Pistola-Sheet_8
+  - first:
+      213: 7594420740002095309
+    second: Elfo_Idle_Pistola-Sheet_9
+  - first:
+      213: 6278994063254184348
+    second: Elfo_Idle_Pistola-Sheet_10
+  - first:
+      213: -2366212188257335039
+    second: Elfo_Idle_Pistola-Sheet_11
+  - first:
+      213: -2589808170614251255
+    second: Elfo_Idle_Pistola-Sheet_12
+  - first:
+      213: -6418459919907481297
+    second: Elfo_Idle_Pistola-Sheet_13
+  - first:
+      213: -4583802346035875829
+    second: Elfo_Idle_Pistola-Sheet_14
+  - first:
+      213: -924052934714971779
+    second: Elfo_Idle_Pistola-Sheet_15
+  - first:
+      213: 3453819365728303138
+    second: Elfo_Idle_Pistola-Sheet_16
+  - first:
+      213: 2198383049738562987
+    second: Elfo_Idle_Pistola-Sheet_17
+  - first:
+      213: -4682864962657619471
+    second: Elfo_Idle_Pistola-Sheet_18
+  - first:
+      213: -7674540020745494726
+    second: Elfo_Idle_Pistola-Sheet_19
+  - first:
+      213: -4396425887818096458
+    second: Elfo_Idle_Pistola-Sheet_20
+  - first:
+      213: 8424219934314540531
+    second: Elfo_Idle_Pistola-Sheet_21
+  - first:
+      213: -2907794696387671217
+    second: Elfo_Idle_Pistola-Sheet_22
+  - first:
+      213: 290410546337356148
+    second: Elfo_Idle_Pistola-Sheet_23
+  - first:
+      213: 3327173374904675655
+    second: Elfo_Idle_Pistola-Sheet_24
+  - first:
+      213: 229181130259772196
+    second: Elfo_Idle_Pistola-Sheet_25
+  - first:
+      213: -5237454255656591524
+    second: Elfo_Idle_Pistola-Sheet_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 0
+        width: 23
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633c2b9e738a20b70800000000000000
+      internalID: 8863831974716031798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 0
+        width: 23
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830b437f59b864730800000000000000
+      internalID: 3983024396669595704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 0
+        width: 23
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56f70920851bd3e0800000000000000
+      internalID: -2028003567011891617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 0
+        width: 23
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ddf0b211c898c20800000000000000
+      internalID: 3209250214842981676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 0
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624e6ac48ddf252a0800000000000000
+      internalID: -6750053786034183130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 0
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93d67308110d7c70800000000000000
+      internalID: 8970327235440858010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 0
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e040ee2c58e00e000800000000000000
+      internalID: 63066362447004686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 0
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9558a4b683975e600800000000000000
+      internalID: 496936617119483225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 0
+        width: 23
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372a379c91d4d5110800000000000000
+      internalID: 1251241044628185715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 0
+        width: 23
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc02fa21d6dc46960800000000000000
+      internalID: 7594420740002095309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 0
+        width: 23
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c916d0f35d7732750800000000000000
+      internalID: 6278994063254184348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 0
+        width: 23
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109c8bf2d86892fd0800000000000000
+      internalID: -2366212188257335039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 0
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9012222b0372f0cd0800000000000000
+      internalID: -2589808170614251255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 0
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2915d495bc0de6a0800000000000000
+      internalID: -6418459919907481297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 0
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00fde36d001360c0800000000000000
+      internalID: -4583802346035875829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 0
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7928a070ca1d23f0800000000000000
+      internalID: -924052934714971779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 0
+        width: 27
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228b99cf96e6eef20800000000000000
+      internalID: 3453819365728303138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 0
+        width: 27
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad28e77cb9328e10800000000000000
+      internalID: 2198383049738562987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 0
+        width: 27
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f17ba9902f130fb0800000000000000
+      internalID: -4682864962657619471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 0
+        width: 27
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f12f8338e8e7590800000000000000
+      internalID: -7674540020745494726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 0
+        width: 27
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b06543c2f1ccf2c0800000000000000
+      internalID: -4396425887818096458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 0
+        width: 27
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd25969567d8e470800000000000000
+      internalID: 8424219934314540531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 0
+        width: 27
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b4c0a312075a7d0800000000000000
+      internalID: -2907794696387671217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 0
+        width: 27
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479177d6adeb70400800000000000000
+      internalID: 290410546337356148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 0
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74da45d6e8e7c2e20800000000000000
+      internalID: 3327173374904675655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 0
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4233b5216073e2300800000000000000
+      internalID: 229181130259772196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Pistola-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 0
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f1b3c8a13d057b0800000000000000
+      internalID: -5237454255656591524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Elfo_Idle_Pistola-Sheet_0: 8863831974716031798
+      Elfo_Idle_Pistola-Sheet_1: 3983024396669595704
+      Elfo_Idle_Pistola-Sheet_10: 6278994063254184348
+      Elfo_Idle_Pistola-Sheet_11: -2366212188257335039
+      Elfo_Idle_Pistola-Sheet_12: -2589808170614251255
+      Elfo_Idle_Pistola-Sheet_13: -6418459919907481297
+      Elfo_Idle_Pistola-Sheet_14: -4583802346035875829
+      Elfo_Idle_Pistola-Sheet_15: -924052934714971779
+      Elfo_Idle_Pistola-Sheet_16: 3453819365728303138
+      Elfo_Idle_Pistola-Sheet_17: 2198383049738562987
+      Elfo_Idle_Pistola-Sheet_18: -4682864962657619471
+      Elfo_Idle_Pistola-Sheet_19: -7674540020745494726
+      Elfo_Idle_Pistola-Sheet_2: -2028003567011891617
+      Elfo_Idle_Pistola-Sheet_20: -4396425887818096458
+      Elfo_Idle_Pistola-Sheet_21: 8424219934314540531
+      Elfo_Idle_Pistola-Sheet_22: -2907794696387671217
+      Elfo_Idle_Pistola-Sheet_23: 290410546337356148
+      Elfo_Idle_Pistola-Sheet_24: 3327173374904675655
+      Elfo_Idle_Pistola-Sheet_25: 229181130259772196
+      Elfo_Idle_Pistola-Sheet_26: -5237454255656591524
+      Elfo_Idle_Pistola-Sheet_3: 3209250214842981676
+      Elfo_Idle_Pistola-Sheet_4: -6750053786034183130
+      Elfo_Idle_Pistola-Sheet_5: 8970327235440858010
+      Elfo_Idle_Pistola-Sheet_6: 63066362447004686
+      Elfo_Idle_Pistola-Sheet_7: 496936617119483225
+      Elfo_Idle_Pistola-Sheet_8: 1251241044628185715
+      Elfo_Idle_Pistola-Sheet_9: 7594420740002095309
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
