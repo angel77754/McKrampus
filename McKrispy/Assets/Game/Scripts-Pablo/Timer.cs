@@ -11,21 +11,11 @@ public class Timer : MonoBehaviour
     private GameManager gM;
     void Awake()
     {
-
         time = maxTimer;
     }
     public void Update()
     {
-        FindThings();
         Clock();
-    }
-
-    public void FindThings()
-    {
-        if (gM == null)
-        {
-            gM = FindAnyObjectByType<GameManager>();
-        }
     }
     public void Clock()
     {
@@ -36,7 +26,7 @@ public class Timer : MonoBehaviour
         }
         else
         {
-            gM.CheckCompleted();
+            GameManager.gmInstance.CheckCompleted();
         }
     }
 }

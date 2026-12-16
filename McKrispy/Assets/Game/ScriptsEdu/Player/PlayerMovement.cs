@@ -9,6 +9,8 @@ public class PlayerMovement : MonoBehaviour
     private float playerHalfWidth;
     private float playerHalfHeight;
     public bool isHoldingKnife { get; private set; } = false;
+    public bool isHoldingStick { get; private set; } = false;
+    public bool isHoldingGun { get; private set; } = false;
 
     private GameObject clickedTarget;
     void Start()
@@ -30,6 +32,26 @@ public class PlayerMovement : MonoBehaviour
     public void PickUpKnife()
     {
         isHoldingKnife = true;
+    }
+    public void PickUpStick()
+    {
+        isHoldingStick = true;
+    }
+
+    /// <summary>
+    /// Toggle for holding or not the gun
+    /// </summary>
+    public bool PickUpGun()
+    {
+        if (!isHoldingGun)
+        {
+            isHoldingGun = true;
+        }
+        else if (isHoldingGun == true)
+        {
+            isHoldingGun = false;
+        }
+        return isHoldingGun;
     }
 
     /// <summary>
