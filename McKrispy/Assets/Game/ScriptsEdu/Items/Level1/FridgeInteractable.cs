@@ -10,11 +10,15 @@ public class FridgeInteractable : MonoBehaviour, IInteractable
     public void Interact(PlayerMovement player)
     {
         if (player.isHoldingKnife)
+        {
             Debug.Log("The child is happy! | Level Completed");
+            GameManager.gmInstance.IsLevelSuccess();
+        }
         else
+        {
             Debug.Log("The child is traumatized | Game Over");
-
-        GameManager.gmInstance.CheckCompleted();
+            GameManager.gmInstance.IsLevelFailed();
+        }
     }
 }
 
