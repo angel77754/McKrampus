@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
@@ -9,10 +8,13 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 screenBounds;
     private float playerHalfWidth;
     private float playerHalfHeight;
+    public bool isHoldingKnife { get; private set; } = false;
+
+    private GameObject clickedTarget;
     void Start()
     {
         mainCam = Camera.main;
-        transform.position = targetPos;
+        targetPos = transform.position;
         screenBounds = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, Screen.height));
         GetPlayerHalfSize();
     }
@@ -20,6 +22,14 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         MoveOnclick();
+    }
+
+    /// <summary>
+    /// Sets the holding knife boolean to true
+    /// </summary>
+    public void PickUpKnife()
+    {
+        isHoldingKnife = true;
     }
 
     /// <summary>
@@ -43,15 +53,60 @@ public class PlayerMovement : MonoBehaviour
     }
 
     /// <summary>
-    /// Controls Player movement on mouse click
+    /// Controls Player movement on mouse click and checks if items have been clicked on before moving
     /// </summary>
     private void MoveOnclick()
     {
-        SetScreenBoundaries();
         if (Input.GetMouseButtonDown(0))
         {
-            targetPos = mainCam.ScreenToWorldPoint(Input.mousePosition);
+            Vector2 mouseWorldPos = mainCam.ScreenToWorldPoint(Input.mousePosition);
+            RaycastHit2D hit = Physics2D.Raycast(mouseWorldPos, Vector2.zero);
+            if (hit.collider != null)
+            {
+                clickedTarget = hit.collider.gameObject;
+                targetPos = hit.transform.position;
+            }
+            else
+            {
+                clickedTarget = null;
+                targetPos = mouseWorldPos;
+            }
         }
+        SetScreenBoundaries();
         transform.position = Vector2.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
+    }
+
+    /// <summary>
+    /// If player clicks in the item, when player enters the collider range fires the interaction
+    /// </summary>
+    /// <param name="other"></param>
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        TryInteraction(other);
+    }
+
+    /// <summary>
+    /// If player is already inside the item collider, fires the interaction if clicked on it
+    /// </summary>
+    /// <param name="other"></param>
+    private void OnTriggerStay2D(Collider2D other)
+    {
+        TryInteraction(other);
+    }
+
+    /// <summary>
+    /// Checks if Player is in range of the object in order to interact with it
+    /// </summary>
+    /// <param name="other"></param>
+    private void TryInteraction(Collider2D other)
+    {
+        if (clickedTarget == null || other.gameObject != clickedTarget) return;
+
+        if (other.TryGetComponent(out IInteractable interactable))
+        {
+            interactable.Interact(this);
+            clickedTarget = null;
+            targetPos = transform.position;
+        }
     }
 }
