@@ -1,0 +1,847 @@
+fileFormatVersion: 2
+guid: 6bdd1a23bdb0ad44388ca2ca4d4d2653
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7057317497309442387
+    second: Papa_Noel_Disparando-Sheet_0
+  - first:
+      213: 3518620208791559930
+    second: Papa_Noel_Disparando-Sheet_1
+  - first:
+      213: -8823422882959484742
+    second: Papa_Noel_Disparando-Sheet_2
+  - first:
+      213: -6675953913290963380
+    second: Papa_Noel_Disparando-Sheet_3
+  - first:
+      213: -6457090896059829132
+    second: Papa_Noel_Disparando-Sheet_4
+  - first:
+      213: -125506748379028738
+    second: Papa_Noel_Disparando-Sheet_5
+  - first:
+      213: 8998522718725323708
+    second: Papa_Noel_Disparando-Sheet_6
+  - first:
+      213: 6897936634983134804
+    second: Papa_Noel_Disparando-Sheet_7
+  - first:
+      213: -5885498997489888633
+    second: Papa_Noel_Disparando-Sheet_8
+  - first:
+      213: 8013519594069188556
+    second: Papa_Noel_Disparando-Sheet_9
+  - first:
+      213: 4747654107223306689
+    second: Papa_Noel_Disparando-Sheet_10
+  - first:
+      213: 7186750410928107577
+    second: Papa_Noel_Disparando-Sheet_11
+  - first:
+      213: 1405610731257256108
+    second: Papa_Noel_Disparando-Sheet_12
+  - first:
+      213: -5401972193588109721
+    second: Papa_Noel_Disparando-Sheet_13
+  - first:
+      213: -4019789554685053492
+    second: Papa_Noel_Disparando-Sheet_14
+  - first:
+      213: -679883761373880397
+    second: Papa_Noel_Disparando-Sheet_15
+  - first:
+      213: 6605732949869848126
+    second: Papa_Noel_Disparando-Sheet_16
+  - first:
+      213: 2639672238696370423
+    second: Papa_Noel_Disparando-Sheet_17
+  - first:
+      213: -3476823390269437257
+    second: Papa_Noel_Disparando-Sheet_18
+  - first:
+      213: 5187077871433911852
+    second: Papa_Noel_Disparando-Sheet_19
+  - first:
+      213: -1483857789527528681
+    second: Papa_Noel_Disparando-Sheet_20
+  - first:
+      213: -4497925176292811411
+    second: Papa_Noel_Disparando-Sheet_21
+  - first:
+      213: -5467671562112652248
+    second: Papa_Noel_Disparando-Sheet_22
+  - first:
+      213: -96445377775773403
+    second: Papa_Noel_Disparando-Sheet_23
+  - first:
+      213: -2586184177817229756
+    second: Papa_Noel_Disparando-Sheet_24
+  - first:
+      213: 5569214878064584782
+    second: Papa_Noel_Disparando-Sheet_25
+  - first:
+      213: 921124760860129604
+    second: Papa_Noel_Disparando-Sheet_26
+  - first:
+      213: -1923695383463007100
+    second: Papa_Noel_Disparando-Sheet_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 31
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daec8b1a02f5f0e90800000000000000
+      internalID: -7057317497309442387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 31
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe188cff66a4d030800000000000000
+      internalID: 3518620208791559930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 31
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8952ee2a7ec8580800000000000000
+      internalID: -8823422882959484742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 31
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46c96d594f3a53a0800000000000000
+      internalID: -6675953913290963380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 31
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474f1f98a0ec366a0800000000000000
+      internalID: -6457090896059829132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 31
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef224fdf64c124ef0800000000000000
+      internalID: -125506748379028738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 31
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbb7e88cbc21ec70800000000000000
+      internalID: 8998522718725323708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 31
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456b25b92d46abf50800000000000000
+      internalID: 6897936634983134804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78292b038d1825ea0800000000000000
+      internalID: -5885498997489888633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf50250d9db53f60800000000000000
+      internalID: 8013519594069188556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c13871a14e03e140800000000000000
+      internalID: 4747654107223306689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93033c4fb677cb360800000000000000
+      internalID: 7186750410928107577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8d019438bb18310800000000000000
+      internalID: 1405610731257256108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e94aa29e65805b0800000000000000
+      internalID: -5401972193588109721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5fb21a2b6d638c0800000000000000
+      internalID: -4019789554685053492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfd0ca32519096f0800000000000000
+      internalID: -679883761373880397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36e5168e174cab50800000000000000
+      internalID: 6605732949869848126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f015fe5aeff1a420800000000000000
+      internalID: 2639672238696370423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba883c2c87dfbfc0800000000000000
+      internalID: -3476823390269437257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 2462
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e8b1d77d33cf740800000000000000
+      internalID: 5187077871433911852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71be306c337486be0800000000000000
+      internalID: -1483857789527528681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 2718
+        y: 31
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6dd7c812e82491c0800000000000000
+      internalID: -4497925176292811411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 2820
+        y: 31
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c25c7eeadee14b0800000000000000
+      internalID: -5467671562112652248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 2945
+        y: 31
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529527d907b59aef0800000000000000
+      internalID: -96445377775773403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 3076
+        y: 31
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446e77541370c1cd0800000000000000
+      internalID: -2586184177817229756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 3201
+        y: 31
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e482cd4bc63d94d40800000000000000
+      internalID: 5569214878064584782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 3332
+        y: 31
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44972e4f61e78cc00800000000000000
+      internalID: 921124760860129604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 3457
+        y: 31
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ce0acad39ad45e0800000000000000
+      internalID: -1923695383463007100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Papa_Noel_Disparando-Sheet_0: -7057317497309442387
+      Papa_Noel_Disparando-Sheet_1: 3518620208791559930
+      Papa_Noel_Disparando-Sheet_10: 4747654107223306689
+      Papa_Noel_Disparando-Sheet_11: 7186750410928107577
+      Papa_Noel_Disparando-Sheet_12: 1405610731257256108
+      Papa_Noel_Disparando-Sheet_13: -5401972193588109721
+      Papa_Noel_Disparando-Sheet_14: -4019789554685053492
+      Papa_Noel_Disparando-Sheet_15: -679883761373880397
+      Papa_Noel_Disparando-Sheet_16: 6605732949869848126
+      Papa_Noel_Disparando-Sheet_17: 2639672238696370423
+      Papa_Noel_Disparando-Sheet_18: -3476823390269437257
+      Papa_Noel_Disparando-Sheet_19: 5187077871433911852
+      Papa_Noel_Disparando-Sheet_2: -8823422882959484742
+      Papa_Noel_Disparando-Sheet_20: -1483857789527528681
+      Papa_Noel_Disparando-Sheet_21: -4497925176292811411
+      Papa_Noel_Disparando-Sheet_22: -5467671562112652248
+      Papa_Noel_Disparando-Sheet_23: -96445377775773403
+      Papa_Noel_Disparando-Sheet_24: -2586184177817229756
+      Papa_Noel_Disparando-Sheet_25: 5569214878064584782
+      Papa_Noel_Disparando-Sheet_26: 921124760860129604
+      Papa_Noel_Disparando-Sheet_27: -1923695383463007100
+      Papa_Noel_Disparando-Sheet_3: -6675953913290963380
+      Papa_Noel_Disparando-Sheet_4: -6457090896059829132
+      Papa_Noel_Disparando-Sheet_5: -125506748379028738
+      Papa_Noel_Disparando-Sheet_6: 8998522718725323708
+      Papa_Noel_Disparando-Sheet_7: 6897936634983134804
+      Papa_Noel_Disparando-Sheet_8: -5885498997489888633
+      Papa_Noel_Disparando-Sheet_9: 8013519594069188556
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

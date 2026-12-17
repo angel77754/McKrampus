@@ -2,7 +2,13 @@ using UnityEngine;
 
 public class StairsInteractable : MonoBehaviour, IInteractable
 {
+    [SerializeField] private Animator stairsAnimator;
     private bool isGunOnStairs = false;
+
+    void Start()
+    {
+
+    }
     public void Interact(PlayerMovement player)
     {
         if (!player.isHoldingGun && !isGunOnStairs)
