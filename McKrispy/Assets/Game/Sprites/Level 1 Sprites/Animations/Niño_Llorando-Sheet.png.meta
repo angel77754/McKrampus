@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: dbfd59d0ff79f724caf87cfe85ff5e96
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3759303008643419807
+    second: "Ni\xF1o_Llorando-Sheet_0"
+  - first:
+      213: 5188989983810816571
+    second: "Ni\xF1o_Llorando-Sheet_1"
+  - first:
+      213: -889773355159473359
+    second: "Ni\xF1o_Llorando-Sheet_2"
+  - first:
+      213: -5395742356085406116
+    second: "Ni\xF1o_Llorando-Sheet_3"
+  - first:
+      213: 8434544871033925711
+    second: "Ni\xF1o_Llorando-Sheet_4"
+  - first:
+      213: -2188552225418293350
+    second: "Ni\xF1o_Llorando-Sheet_5"
+  - first:
+      213: -6221311253386430599
+    second: "Ni\xF1o_Llorando-Sheet_6"
+  - first:
+      213: 4869463500360158399
+    second: "Ni\xF1o_Llorando-Sheet_7"
+  - first:
+      213: 8927188861261991565
+    second: "Ni\xF1o_Llorando-Sheet_8"
+  - first:
+      213: -2812149384965251956
+    second: "Ni\xF1o_Llorando-Sheet_9"
+  - first:
+      213: -1679483200787117985
+    second: "Ni\xF1o_Llorando-Sheet_10"
+  - first:
+      213: 7540002629034338153
+    second: "Ni\xF1o_Llorando-Sheet_11"
+  - first:
+      213: -3401582749504440919
+    second: "Ni\xF1o_Llorando-Sheet_12"
+  - first:
+      213: -1903595903982286716
+    second: "Ni\xF1o_Llorando-Sheet_13"
+  - first:
+      213: 6357144896262212750
+    second: "Ni\xF1o_Llorando-Sheet_14"
+  - first:
+      213: -5866359130680817649
+    second: "Ni\xF1o_Llorando-Sheet_15"
+  - first:
+      213: -3597765699254029561
+    second: "Ni\xF1o_Llorando-Sheet_16"
+  - first:
+      213: -699130305265457045
+    second: "Ni\xF1o_Llorando-Sheet_17"
+  - first:
+      213: -5984377551164819618
+    second: "Ni\xF1o_Llorando-Sheet_18"
+  - first:
+      213: 2130610136861058928
+    second: "Ni\xF1o_Llorando-Sheet_19"
+  - first:
+      213: 7486206450282495306
+    second: "Ni\xF1o_Llorando-Sheet_20"
+  - first:
+      213: -6387351445332904074
+    second: "Ni\xF1o_Llorando-Sheet_21"
+  - first:
+      213: -7849483052261103243
+    second: "Ni\xF1o_Llorando-Sheet_22"
+  - first:
+      213: 4926728411251906412
+    second: "Ni\xF1o_Llorando-Sheet_23"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 8
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e8f313b2abb2430800000000000000
+      internalID: 3759303008643419807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_1"
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a8a18d5eef20840800000000000000
+      internalID: 5188989983810816571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_2"
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 0
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133bc1309d3e6a3f0800000000000000
+      internalID: -889773355159473359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_3"
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 0
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56000e3ae87e15b0800000000000000
+      internalID: -5395742356085406116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_4"
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 0
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40f1104fd58d0570800000000000000
+      internalID: 8434544871033925711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_5"
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 0
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f4d8fa853b0a1e0800000000000000
+      internalID: -2188552225418293350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_6"
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 0
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977f2c0806679a9a0800000000000000
+      internalID: -6221311253386430599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_7"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc82b9014fc39340800000000000000
+      internalID: 4869463500360158399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_8"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e485698feb3eb70800000000000000
+      internalID: 8927188861261991565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_9"
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c10d5a80d39f8d0800000000000000
+      internalID: -2812149384965251956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_10"
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 0
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5809da5de641b8e0800000000000000
+      internalID: -1679483200787117985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_11"
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9676a15417873a860800000000000000
+      internalID: 7540002629034338153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_12"
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 0
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5f0bdf2862bc0d0800000000000000
+      internalID: -3401582749504440919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_13"
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 0
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4884f3b6c911595e0800000000000000
+      internalID: -1903595903982286716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_14"
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 0
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c856ff99d193850800000000000000
+      internalID: 6357144896262212750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_15"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0886e2b371869ea0800000000000000
+      internalID: -5866359130680817649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_16"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703f0e6882b221ec0800000000000000
+      internalID: -3597765699254029561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_17"
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6821f601b03c46f0800000000000000
+      internalID: -699130305265457045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_18"
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57bff4e25833fca0800000000000000
+      internalID: -5984377551164819618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_19"
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077237a81a2719d10800000000000000
+      internalID: 2130610136861058928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_20"
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d73585a1954e760800000000000000
+      internalID: 7486206450282495306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_21"
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677ba5db3b19b57a0800000000000000
+      internalID: -6387351445332904074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_22"
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579278790c8011390800000000000000
+      internalID: -7849483052261103243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ni\xF1o_Llorando-Sheet_23"
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c679e7913614f5440800000000000000
+      internalID: 4926728411251906412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Ni\xF1o_Llorando-Sheet_0": 3759303008643419807
+      "Ni\xF1o_Llorando-Sheet_1": 5188989983810816571
+      "Ni\xF1o_Llorando-Sheet_10": -1679483200787117985
+      "Ni\xF1o_Llorando-Sheet_11": 7540002629034338153
+      "Ni\xF1o_Llorando-Sheet_12": -3401582749504440919
+      "Ni\xF1o_Llorando-Sheet_13": -1903595903982286716
+      "Ni\xF1o_Llorando-Sheet_14": 6357144896262212750
+      "Ni\xF1o_Llorando-Sheet_15": -5866359130680817649
+      "Ni\xF1o_Llorando-Sheet_16": -3597765699254029561
+      "Ni\xF1o_Llorando-Sheet_17": -699130305265457045
+      "Ni\xF1o_Llorando-Sheet_18": -5984377551164819618
+      "Ni\xF1o_Llorando-Sheet_19": 2130610136861058928
+      "Ni\xF1o_Llorando-Sheet_2": -889773355159473359
+      "Ni\xF1o_Llorando-Sheet_20": 7486206450282495306
+      "Ni\xF1o_Llorando-Sheet_21": -6387351445332904074
+      "Ni\xF1o_Llorando-Sheet_22": -7849483052261103243
+      "Ni\xF1o_Llorando-Sheet_23": 4926728411251906412
+      "Ni\xF1o_Llorando-Sheet_3": -5395742356085406116
+      "Ni\xF1o_Llorando-Sheet_4": 8434544871033925711
+      "Ni\xF1o_Llorando-Sheet_5": -2188552225418293350
+      "Ni\xF1o_Llorando-Sheet_6": -6221311253386430599
+      "Ni\xF1o_Llorando-Sheet_7": 4869463500360158399
+      "Ni\xF1o_Llorando-Sheet_8": 8927188861261991565
+      "Ni\xF1o_Llorando-Sheet_9": -2812149384965251956
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

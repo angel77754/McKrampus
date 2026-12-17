@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: e5a724a428eac0d458cf3083b327d0e3
+guid: 1784a68e12951174ebd270b06f760fb5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6760355888881139677
-    second: "Maniqu\xED con cartel de ropa_0"
-  - first:
-      213: -4829196181241154004
-    second: "Maniqu\xED con cartel de ropa_1"
+      213: -4784138219378510888
+    second: nevera-export_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -118,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Maniqu\xED con cartel de ropa_0"
+      name: nevera-export_0
       rect:
         serializedVersion: 2
-        x: 194
-        y: 2
-        width: 40
-        height: 69
+        x: 0
+        y: 79
+        width: 81
+        height: 582
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -133,30 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ddffaffecdb91dd50800000000000000
-      internalID: 6760355888881139677
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Maniqu\xED con cartel de ropa_1"
-      rect:
-        serializedVersion: 2
-        x: 236
-        y: 2
-        width: 40
-        height: 59
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c26b27ac8af3bfcb0800000000000000
-      internalID: -4829196181241154004
+      spriteID: 8d3f29d03a35b9db0800000000000000
+      internalID: -4784138219378510888
       vertices: []
       indices: 
       edges: []
@@ -175,8 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Maniqu\xED con cartel de ropa_0": 6760355888881139677
-      "Maniqu\xED con cartel de ropa_1": -4829196181241154004
+      nevera-export_0: -4784138219378510888
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
