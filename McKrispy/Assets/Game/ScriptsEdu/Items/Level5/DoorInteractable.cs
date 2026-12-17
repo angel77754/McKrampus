@@ -1,16 +1,10 @@
 using UnityEngine;
 
-public class DoorInteractable : MonoBehaviour
+public class DoorInteractable : MonoBehaviour, IInteractable
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] private GameObject badEnding;
+    public void Interact(PlayerMovement player)
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+        badEnding.SetActive(true);
     }
 }
