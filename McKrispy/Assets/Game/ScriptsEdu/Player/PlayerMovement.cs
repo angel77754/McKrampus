@@ -121,8 +121,16 @@ public class PlayerMovement : MonoBehaviour
             playerSprite.flipX = true;
         }
 
-        bool isMoving = Vector2.Distance(transform.position, targetPos) > 0.01f;
-        animator.SetBool("isRunning", isMoving);
+        if (!isHoldingKnife)
+        {
+            bool isMoving = Vector2.Distance(transform.position, targetPos) > 0.01f;
+            animator.SetBool("isRunning", isMoving);
+        }
+        else if (isHoldingKnife == true)
+        {
+            bool isMovingWithKnife = Vector2.Distance(transform.position, targetPos) > 0.01f;
+            animator.SetBool("isKnifeRunning", isMovingWithKnife);
+        }
 
     }
 
