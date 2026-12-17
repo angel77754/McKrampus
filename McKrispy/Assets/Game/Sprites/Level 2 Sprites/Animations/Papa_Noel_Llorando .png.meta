@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: 40c9e47d45bdcf248aec3e34e3001fed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 409759077016949881
+    second: Papa_Noel_Llorando _0
+  - first:
+      213: -6789943783403592339
+    second: Papa_Noel_Llorando _1
+  - first:
+      213: -3508805816258577770
+    second: Papa_Noel_Llorando _2
+  - first:
+      213: -3261793305193394883
+    second: Papa_Noel_Llorando _3
+  - first:
+      213: -2146457277028269149
+    second: Papa_Noel_Llorando _4
+  - first:
+      213: -6359049318979865808
+    second: Papa_Noel_Llorando _5
+  - first:
+      213: 7850970832635022416
+    second: Papa_Noel_Llorando _6
+  - first:
+      213: 8685122195375474577
+    second: Papa_Noel_Llorando _7
+  - first:
+      213: -7729477950597189549
+    second: Papa_Noel_Llorando _8
+  - first:
+      213: -9074826509461646642
+    second: Papa_Noel_Llorando _9
+  - first:
+      213: 5201337154608889527
+    second: Papa_Noel_Llorando _10
+  - first:
+      213: 3592425337978669921
+    second: Papa_Noel_Llorando _11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 31
+        width: 31
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9745615a5b1cfa500800000000000000
+      internalID: 409759077016949881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 31
+        width: 31
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d656b598a1645c1a0800000000000000
+      internalID: -6789943783403592339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 31
+        width: 30
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a351853b73e4fc0800000000000000
+      internalID: -3508805816258577770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 31
+        width: 30
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d43394548cbb2d0800000000000000
+      internalID: -3261793305193394883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _4
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 31
+        width: 31
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a38d2d9a704632e0800000000000000
+      internalID: -2146457277028269149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _5
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 31
+        width: 31
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033f309065e10c7a0800000000000000
+      internalID: -6359049318979865808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _6
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 31
+        width: 30
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05cc925406044fc60800000000000000
+      internalID: 7850970832635022416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _7
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 31
+        width: 30
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1974736fe90c78870800000000000000
+      internalID: 8685122195375474577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _8
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 31
+        width: 31
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350b077a1c06bb490800000000000000
+      internalID: -7729477950597189549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _9
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 31
+        width: 31
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec29d31ce5dbf0280800000000000000
+      internalID: -9074826509461646642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _10
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 31
+        width: 31
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bef081959cde2840800000000000000
+      internalID: 5201337154608889527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Llorando _11
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 31
+        width: 31
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bc458bfcbdad130800000000000000
+      internalID: 3592425337978669921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Papa_Noel_Llorando _0: 409759077016949881
+      Papa_Noel_Llorando _1: -6789943783403592339
+      Papa_Noel_Llorando _10: 5201337154608889527
+      Papa_Noel_Llorando _11: 3592425337978669921
+      Papa_Noel_Llorando _2: -3508805816258577770
+      Papa_Noel_Llorando _3: -3261793305193394883
+      Papa_Noel_Llorando _4: -2146457277028269149
+      Papa_Noel_Llorando _5: -6359049318979865808
+      Papa_Noel_Llorando _6: 7850970832635022416
+      Papa_Noel_Llorando _7: 8685122195375474577
+      Papa_Noel_Llorando _8: -7729477950597189549
+      Papa_Noel_Llorando _9: -9074826509461646642
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
