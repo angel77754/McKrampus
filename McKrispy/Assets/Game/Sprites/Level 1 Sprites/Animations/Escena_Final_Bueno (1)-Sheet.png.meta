@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 6eea2e0fc5a67ed47abdbfa9239cb117
+guid: c9a27d575cc444e4ca58cf1bb123342d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6574758511841942971
-    second: Escena_Final_Bueno-Sheet_0
+      213: 4853728764216340182
+    second: Escena_Final_Bueno (1)-Sheet_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Escena_Final_Bueno-Sheet_0
+      name: Escena_Final_Bueno (1)-Sheet_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 18000
-        height: 150
+        width: 9000
+        height: 4500
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5426fa1d7f3c1c4a0800000000000000
-      internalID: -6574758511841942971
+      spriteID: 6dee53b4898eb5340800000000000000
+      internalID: 4853728764216340182
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Escena_Final_Bueno-Sheet_0: -6574758511841942971
+      Escena_Final_Bueno (1)-Sheet_0: 4853728764216340182
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

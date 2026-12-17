@@ -2,7 +2,11 @@ using UnityEngine;
 
 public class FridgeInteractable : MonoBehaviour, IInteractable
 {
-
+    [SerializeField] private GameObject badEnding;
+    void Awake()
+    {
+        badEnding.SetActive(false);
+    }
     /// <summary>
     /// If player clicks on it, checks if the knife is being held and interacts depending on that
     /// </summary>
@@ -17,6 +21,7 @@ public class FridgeInteractable : MonoBehaviour, IInteractable
         else
         {
             Debug.Log("The child is traumatized | Game Over");
+            badEnding.SetActive(true);
             GameManager.gmInstance.IsLevelFailed();
         }
     }
