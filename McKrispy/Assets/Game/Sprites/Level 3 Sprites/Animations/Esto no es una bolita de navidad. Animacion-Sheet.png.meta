@@ -238,7 +238,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -275,10 +275,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 16384
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -319,12 +319,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_0
       rect:
         serializedVersion: 2
-        x: 156
-        y: 21
-        width: 10
-        height: 42
+        x: 0
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -341,12 +341,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_1
       rect:
         serializedVersion: 2
-        x: 168
-        y: 21
-        width: 33
-        height: 53
+        x: 300
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -363,12 +363,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_2
       rect:
         serializedVersion: 2
-        x: 456
-        y: 21
-        width: 16
-        height: 42
+        x: 600
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -385,12 +385,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_3
       rect:
         serializedVersion: 2
-        x: 468
-        y: 21
-        width: 33
-        height: 53
+        x: 900
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -407,12 +407,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_4
       rect:
         serializedVersion: 2
-        x: 756
-        y: 21
-        width: 45
-        height: 53
+        x: 1200
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -429,12 +429,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_5
       rect:
         serializedVersion: 2
-        x: 1052
-        y: 21
-        width: 49
-        height: 53
+        x: 1500
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -451,12 +451,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_6
       rect:
         serializedVersion: 2
-        x: 1356
-        y: 21
-        width: 45
-        height: 53
+        x: 1800
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -473,12 +473,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_7
       rect:
         serializedVersion: 2
-        x: 1652
-        y: 21
-        width: 49
-        height: 53
+        x: 2100
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -495,12 +495,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_8
       rect:
         serializedVersion: 2
-        x: 1956
-        y: 21
-        width: 45
-        height: 53
+        x: 2400
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -517,12 +517,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_9
       rect:
         serializedVersion: 2
-        x: 2252
-        y: 21
-        width: 49
-        height: 53
+        x: 2700
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -539,12 +539,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_10
       rect:
         serializedVersion: 2
-        x: 2556
-        y: 21
-        width: 45
-        height: 53
+        x: 3000
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -561,12 +561,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_11
       rect:
         serializedVersion: 2
-        x: 2856
-        y: 21
-        width: 17
-        height: 42
+        x: 3300
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -583,12 +583,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_12
       rect:
         serializedVersion: 2
-        x: 2868
-        y: 21
-        width: 33
-        height: 53
+        x: 3600
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -605,12 +605,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_13
       rect:
         serializedVersion: 2
-        x: 3156
-        y: 21
-        width: 17
-        height: 42
+        x: 3900
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -627,12 +627,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_14
       rect:
         serializedVersion: 2
-        x: 3168
-        y: 21
-        width: 33
-        height: 53
+        x: 4200
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -649,12 +649,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_15
       rect:
         serializedVersion: 2
-        x: 3456
-        y: 21
-        width: 17
-        height: 42
+        x: 4500
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -671,12 +671,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_16
       rect:
         serializedVersion: 2
-        x: 3468
-        y: 21
-        width: 33
-        height: 53
+        x: 4800
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -693,12 +693,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_17
       rect:
         serializedVersion: 2
-        x: 3756
-        y: 21
-        width: 17
-        height: 42
+        x: 5100
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -715,12 +715,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_18
       rect:
         serializedVersion: 2
-        x: 3768
-        y: 21
-        width: 33
-        height: 53
+        x: 5400
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -737,12 +737,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_19
       rect:
         serializedVersion: 2
-        x: 4056
-        y: 21
-        width: 17
-        height: 42
+        x: 5700
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -759,12 +759,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_20
       rect:
         serializedVersion: 2
-        x: 4068
-        y: 21
-        width: 33
-        height: 53
+        x: 6000
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -781,12 +781,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_21
       rect:
         serializedVersion: 2
-        x: 4356
-        y: 21
-        width: 17
-        height: 42
+        x: 6300
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -803,12 +803,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_22
       rect:
         serializedVersion: 2
-        x: 4368
-        y: 21
-        width: 33
-        height: 53
+        x: 6600
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -825,12 +825,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_23
       rect:
         serializedVersion: 2
-        x: 4652
-        y: 21
-        width: 21
-        height: 38
+        x: 6900
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -844,257 +844,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_24
-      rect:
-        serializedVersion: 2
-        x: 4668
-        y: 21
-        width: 33
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0e3c8b79bffac0610800000000000000
-      internalID: 1588838263672062944
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_25
-      rect:
-        serializedVersion: 2
-        x: 4948
-        y: 21
-        width: 25
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9068e96e14b24a9d0800000000000000
-      internalID: -2764036709256624631
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_26
-      rect:
-        serializedVersion: 2
-        x: 4968
-        y: 21
-        width: 33
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5886e1b2c942ec3b0800000000000000
-      internalID: -5490410642561144699
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_27
-      rect:
-        serializedVersion: 2
-        x: 5248
-        y: 21
-        width: 25
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce86f9d319265cd70800000000000000
-      internalID: 9062758201096628460
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_28
-      rect:
-        serializedVersion: 2
-        x: 5268
-        y: 21
-        width: 33
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f5e65dec93057b820800000000000000
-      internalID: 2933901891468619359
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_29
-      rect:
-        serializedVersion: 2
-        x: 5548
-        y: 21
-        width: 25
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 10aa28c669b1f53d0800000000000000
-      internalID: -3215821276039697919
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_30
-      rect:
-        serializedVersion: 2
-        x: 5568
-        y: 21
-        width: 33
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bca3bc18d1d8a94e0800000000000000
-      internalID: -1974110328777393461
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_31
-      rect:
-        serializedVersion: 2
-        x: 5848
-        y: 21
-        width: 25
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ab70964bb0f768b10800000000000000
-      internalID: 1983412374151432122
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_32
-      rect:
-        serializedVersion: 2
-        x: 5868
-        y: 21
-        width: 33
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b484b6922ea56b910800000000000000
-      internalID: 1852768224113543243
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_33
-      rect:
-        serializedVersion: 2
-        x: 6148
-        y: 21
-        width: 25
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c3ed40fffff51b8e0800000000000000
-      internalID: -1679455632932676036
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_34
-      rect:
-        serializedVersion: 2
-        x: 6168
-        y: 21
-        width: 33
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 717c6e5e90d3a4530800000000000000
-      internalID: 3839948745007875863
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Esto no es una bolita de navidad. Animacion-Sheet_35
       rect:
         serializedVersion: 2
-        x: 6443
+        x: 10500
         y: 0
-        width: 70
-        height: 74
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1111,12 +869,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_36
       rect:
         serializedVersion: 2
-        x: 6721
+        x: 10800
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1133,12 +891,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_37
       rect:
         serializedVersion: 2
-        x: 7021
+        x: 11100
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1155,12 +913,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_38
       rect:
         serializedVersion: 2
-        x: 7321
+        x: 11400
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1177,12 +935,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_39
       rect:
         serializedVersion: 2
-        x: 7621
+        x: 11700
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1199,12 +957,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_40
       rect:
         serializedVersion: 2
-        x: 7921
+        x: 12000
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1221,12 +979,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_41
       rect:
         serializedVersion: 2
-        x: 8221
+        x: 12300
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1243,12 +1001,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_42
       rect:
         serializedVersion: 2
-        x: 8521
+        x: 12600
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1265,12 +1023,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_43
       rect:
         serializedVersion: 2
-        x: 8821
+        x: 12900
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1287,12 +1045,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_44
       rect:
         serializedVersion: 2
-        x: 9121
+        x: 13200
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1309,12 +1067,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_45
       rect:
         serializedVersion: 2
-        x: 9421
+        x: 13500
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1331,12 +1089,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_46
       rect:
         serializedVersion: 2
-        x: 9721
+        x: 13800
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1353,12 +1111,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_47
       rect:
         serializedVersion: 2
-        x: 10021
+        x: 14100
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1375,12 +1133,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_48
       rect:
         serializedVersion: 2
-        x: 10321
+        x: 14400
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1397,12 +1155,12 @@ TextureImporter:
       name: Esto no es una bolita de navidad. Animacion-Sheet_49
       rect:
         serializedVersion: 2
-        x: 10621
+        x: 14700
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1416,397 +1174,243 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_50
+      name: Esto no es una bolita de navidad. Animacion-Sheet_24
       rect:
         serializedVersion: 2
-        x: 10921
+        x: 7200
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bdd2b8a2bb37e3850800000000000000
-      internalID: 6358646971603561947
+      spriteID: bb9b19c827630874597b9df4c43ae9f4
+      internalID: 1588838263672062944
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_51
+      name: Esto no es una bolita de navidad. Animacion-Sheet_25
       rect:
         serializedVersion: 2
-        x: 11221
+        x: 7500
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2bfad03c5c39c9b30800000000000000
-      internalID: 4295470622194905010
+      spriteID: c21337bb575fcb94eb33175b3fddb496
+      internalID: -2764036709256624631
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_52
+      name: Esto no es una bolita de navidad. Animacion-Sheet_26
       rect:
         serializedVersion: 2
-        x: 11521
+        x: 7800
         y: 0
-        width: 124
-        height: 88
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 318ce7ad5fb5df2a0800000000000000
-      internalID: -6702099558966573037
+      spriteID: 73d110ffc4a5d5443a14f3ecf2a2fb35
+      internalID: -5490410642561144699
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_53
+      name: Esto no es una bolita de navidad. Animacion-Sheet_27
       rect:
         serializedVersion: 2
-        x: 11843
+        x: 8100
         y: 0
-        width: 70
-        height: 74
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 652d331879704e340800000000000000
-      internalID: 4892043442520314454
+      spriteID: 44556c1bf23674b4a92d3a0e6b8c5f8f
+      internalID: 9062758201096628460
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_54
+      name: Esto no es una bolita de navidad. Animacion-Sheet_28
       rect:
         serializedVersion: 2
-        x: 12156
-        y: 21
-        width: 17
-        height: 42
+        x: 8400
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 05bd2c3283251f5a0800000000000000
-      internalID: -6489315186992555184
+      spriteID: 3df2f1f56ee58d94d951d38ff0314a9b
+      internalID: 2933901891468619359
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_55
+      name: Esto no es una bolita de navidad. Animacion-Sheet_29
       rect:
         serializedVersion: 2
-        x: 12168
-        y: 21
-        width: 33
-        height: 53
+        x: 8700
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e96940b3949aa7130800000000000000
-      internalID: 3565348187005032094
+      spriteID: 91ed489d1dcad24418edcd5c3b7a1b92
+      internalID: -3215821276039697919
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_56
+      name: Esto no es una bolita de navidad. Animacion-Sheet_30
       rect:
         serializedVersion: 2
-        x: 12456
-        y: 21
-        width: 10
-        height: 42
+        x: 9000
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d4213e1b280f80880800000000000000
-      internalID: -8644395040616803763
+      spriteID: 8a4c4d6bf18070a4d975bde640c1ce84
+      internalID: -1974110328777393461
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_57
+      name: Esto no es una bolita de navidad. Animacion-Sheet_31
       rect:
         serializedVersion: 2
-        x: 12468
-        y: 21
-        width: 33
-        height: 53
+        x: 9300
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3724b25456af9b7f0800000000000000
-      internalID: -596170162790776205
+      spriteID: 72bd3ac13ec53ae4ab0fb80e826a10c8
+      internalID: 1983412374151432122
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_58
+      name: Esto no es una bolita de navidad. Animacion-Sheet_32
       rect:
         serializedVersion: 2
-        x: 12748
-        y: 21
-        width: 18
-        height: 42
+        x: 9600
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2b179d49780bc7990800000000000000
-      internalID: -7386835192430104142
+      spriteID: f406f12d9a793ce41ae8d44667613f87
+      internalID: 1852768224113543243
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_59
+      name: Esto no es una bolita de navidad. Animacion-Sheet_33
       rect:
         serializedVersion: 2
-        x: 12768
-        y: 21
-        width: 33
-        height: 53
+        x: 9900
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 47fb88251e67194a0800000000000000
-      internalID: -6588354069741912204
+      spriteID: ef8e83fdceb39b749acdbe7a2c4df47a
+      internalID: -1679455632932676036
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_60
+      name: Esto no es una bolita de navidad. Animacion-Sheet_34
       rect:
         serializedVersion: 2
-        x: 13056
-        y: 21
-        width: 10
-        height: 42
+        x: 10200
+        y: 0
+        width: 300
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d4c276b843886a830800000000000000
-      internalID: 4082099871516404813
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_61
-      rect:
-        serializedVersion: 2
-        x: 13068
-        y: 21
-        width: 33
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7bbf7b7db0d49c520800000000000000
-      internalID: 2722792162981313463
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_62
-      rect:
-        serializedVersion: 2
-        x: 13356
-        y: 21
-        width: 45
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 28dc30565394e4dd0800000000000000
-      internalID: -2499980249467204222
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_63
-      rect:
-        serializedVersion: 2
-        x: 13656
-        y: 21
-        width: 66
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: df590e5c8a074c200800000000000000
-      internalID: 199408153687791101
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_64
-      rect:
-        serializedVersion: 2
-        x: 13956
-        y: 21
-        width: 94
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bc1d1761ef1d19560800000000000000
-      internalID: 7318861758682223051
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_65
-      rect:
-        serializedVersion: 2
-        x: 14256
-        y: 21
-        width: 117
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b7e4ac6bc079a8ab0800000000000000
-      internalID: -5005021955006771589
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_66
-      rect:
-        serializedVersion: 2
-        x: 14556
-        y: 21
-        width: 133
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 189518eee6f857430800000000000000
-      internalID: 3780085168858028417
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Esto no es una bolita de navidad. Animacion-Sheet_67
-      rect:
-        serializedVersion: 2
-        x: 14856
-        y: 21
-        width: 45
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 271dbc1c798483180800000000000000
-      internalID: -9135472027492429454
+      spriteID: 118e3d540f2b9424082f1dde81d54620
+      internalID: 3839948745007875863
       vertices: []
       indices: 
       edges: []
@@ -1815,7 +1419,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 8357bd62916ebb447b8231aac439837e
     internalID: 0
     vertices: []
     indices: 
@@ -1823,7 +1427,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":50.0,"y":1.0},"gridSpriteSize":{"x":300.0,"y":150.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Esto no es una bolita de navidad. Animacion-Sheet_0: 1944162349289667410
       Esto no es una bolita de navidad. Animacion-Sheet_1: 1627465556759884813
@@ -1871,25 +1477,7 @@ TextureImporter:
       Esto no es una bolita de navidad. Animacion-Sheet_48: 4320948688364148940
       Esto no es una bolita de navidad. Animacion-Sheet_49: -4724595422451530223
       Esto no es una bolita de navidad. Animacion-Sheet_5: 6042075471898937292
-      Esto no es una bolita de navidad. Animacion-Sheet_50: 6358646971603561947
-      Esto no es una bolita de navidad. Animacion-Sheet_51: 4295470622194905010
-      Esto no es una bolita de navidad. Animacion-Sheet_52: -6702099558966573037
-      Esto no es una bolita de navidad. Animacion-Sheet_53: 4892043442520314454
-      Esto no es una bolita de navidad. Animacion-Sheet_54: -6489315186992555184
-      Esto no es una bolita de navidad. Animacion-Sheet_55: 3565348187005032094
-      Esto no es una bolita de navidad. Animacion-Sheet_56: -8644395040616803763
-      Esto no es una bolita de navidad. Animacion-Sheet_57: -596170162790776205
-      Esto no es una bolita de navidad. Animacion-Sheet_58: -7386835192430104142
-      Esto no es una bolita de navidad. Animacion-Sheet_59: -6588354069741912204
       Esto no es una bolita de navidad. Animacion-Sheet_6: -7350097010732307871
-      Esto no es una bolita de navidad. Animacion-Sheet_60: 4082099871516404813
-      Esto no es una bolita de navidad. Animacion-Sheet_61: 2722792162981313463
-      Esto no es una bolita de navidad. Animacion-Sheet_62: -2499980249467204222
-      Esto no es una bolita de navidad. Animacion-Sheet_63: 199408153687791101
-      Esto no es una bolita de navidad. Animacion-Sheet_64: 7318861758682223051
-      Esto no es una bolita de navidad. Animacion-Sheet_65: -5005021955006771589
-      Esto no es una bolita de navidad. Animacion-Sheet_66: 3780085168858028417
-      Esto no es una bolita de navidad. Animacion-Sheet_67: -9135472027492429454
       Esto no es una bolita de navidad. Animacion-Sheet_7: 7702518618221008718
       Esto no es una bolita de navidad. Animacion-Sheet_8: -2239301581792385703
       Esto no es una bolita de navidad. Animacion-Sheet_9: -7782703828351568211

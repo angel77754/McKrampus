@@ -65,7 +65,7 @@ public class GameManager : MonoBehaviour
     }
     IEnumerator ChangeLevel()
     {
-        yield return new WaitForSeconds(10f);
+        yield return new WaitForSeconds(6f);
         currentLevelIndex++;
 
         if (currentLevelIndex >= levels.Count)

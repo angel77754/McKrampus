@@ -109,7 +109,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -149,7 +149,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -192,10 +192,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 146
-        height: 211
+        width: 160
+        height: 265
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -212,12 +212,12 @@ TextureImporter:
       name: Cazador Idle-Sheet (1)_1
       rect:
         serializedVersion: 2
-        x: 59
-        y: 199
-        width: 47
-        height: 47
+        x: 160
+        y: 0
+        width: 160
+        height: 265
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -234,12 +234,12 @@ TextureImporter:
       name: Cazador Idle-Sheet (1)_2
       rect:
         serializedVersion: 2
-        x: 159
+        x: 320
         y: 0
-        width: 147
-        height: 211
+        width: 160
+        height: 265
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -256,12 +256,12 @@ TextureImporter:
       name: Cazador Idle-Sheet (1)_3
       rect:
         serializedVersion: 2
-        x: 219
-        y: 199
-        width: 47
-        height: 47
+        x: 480
+        y: 0
+        width: 160
+        height: 265
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -278,12 +278,12 @@ TextureImporter:
       name: Cazador Idle-Sheet (1)_4
       rect:
         serializedVersion: 2
-        x: 319
+        x: 640
         y: 0
-        width: 147
-        height: 211
+        width: 160
+        height: 265
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -300,12 +300,12 @@ TextureImporter:
       name: Cazador Idle-Sheet (1)_5
       rect:
         serializedVersion: 2
-        x: 379
-        y: 199
-        width: 47
-        height: 47
+        x: 800
+        y: 0
+        width: 160
+        height: 265
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -322,12 +322,12 @@ TextureImporter:
       name: Cazador Idle-Sheet (1)_6
       rect:
         serializedVersion: 2
-        x: 479
+        x: 960
         y: 0
-        width: 147
-        height: 211
+        width: 160
+        height: 265
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -344,12 +344,12 @@ TextureImporter:
       name: Cazador Idle-Sheet (1)_7
       rect:
         serializedVersion: 2
-        x: 539
-        y: 199
-        width: 47
-        height: 47
+        x: 1120
+        y: 0
+        width: 160
+        height: 265
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -366,12 +366,12 @@ TextureImporter:
       name: Cazador Idle-Sheet (1)_8
       rect:
         serializedVersion: 2
-        x: 639
+        x: 1280
         y: 0
-        width: 147
-        height: 211
+        width: 160
+        height: 265
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -388,12 +388,12 @@ TextureImporter:
       name: Cazador Idle-Sheet (1)_9
       rect:
         serializedVersion: 2
-        x: 699
-        y: 199
-        width: 47
-        height: 47
+        x: 1440
+        y: 0
+        width: 160
+        height: 265
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -406,341 +406,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_10
-      rect:
-        serializedVersion: 2
-        x: 799
-        y: 0
-        width: 147
-        height: 211
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 544f09115fb6cd8a0800000000000000
-      internalID: -6279025080155442107
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_11
-      rect:
-        serializedVersion: 2
-        x: 919
-        y: 174
-        width: 42
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9b85b520982232a30800000000000000
-      internalID: 4189230050230098105
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_12
-      rect:
-        serializedVersion: 2
-        x: 959
-        y: 0
-        width: 147
-        height: 211
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4059296786d8d8960800000000000000
-      internalID: 7605890825504068868
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_13
-      rect:
-        serializedVersion: 2
-        x: 1079
-        y: 174
-        width: 42
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8bf1669b3cc98ce10800000000000000
-      internalID: 2218195180923002808
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_14
-      rect:
-        serializedVersion: 2
-        x: 1119
-        y: 0
-        width: 147
-        height: 211
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2ab36c626369a5460800000000000000
-      internalID: 7231257311019678626
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_15
-      rect:
-        serializedVersion: 2
-        x: 1239
-        y: 174
-        width: 42
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cc87ff0de77d2fb60800000000000000
-      internalID: 7778516446094522572
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_16
-      rect:
-        serializedVersion: 2
-        x: 1279
-        y: 0
-        width: 147
-        height: 211
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 046f8071fbd8b26c0800000000000000
-      internalID: -4167081178336528832
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_17
-      rect:
-        serializedVersion: 2
-        x: 1399
-        y: 174
-        width: 42
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 155fe88cf794e2300800000000000000
-      internalID: 229201444216960337
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_18
-      rect:
-        serializedVersion: 2
-        x: 1439
-        y: 0
-        width: 147
-        height: 211
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b3a79e7a073051ca0800000000000000
-      internalID: -6046923142286706117
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_19
-      rect:
-        serializedVersion: 2
-        x: 1559
-        y: 174
-        width: 41
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a480dfbc0083dc960800000000000000
-      internalID: 7623811320281630794
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_20
-      rect:
-        serializedVersion: 2
-        x: 904
-        y: 119
-        width: 47
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 42809886132c6c720800000000000000
-      internalID: 2866191730330896420
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_21
-      rect:
-        serializedVersion: 2
-        x: 1064
-        y: 119
-        width: 47
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 28993e3f9943f8980800000000000000
-      internalID: -8534544933017380478
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_22
-      rect:
-        serializedVersion: 2
-        x: 1224
-        y: 119
-        width: 47
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 650020ee491eafb60800000000000000
-      internalID: 7780779336000471126
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_23
-      rect:
-        serializedVersion: 2
-        x: 1384
-        y: 119
-        width: 47
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1aa816bbfc3901ad0800000000000000
-      internalID: -2733522453402645855
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Cazador Idle-Sheet (1)_24
-      rect:
-        serializedVersion: 2
-        x: 1544
-        y: 119
-        width: 47
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4de8c776b12ec2370800000000000000
-      internalID: 8299256820665192148
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 1b453c72cc8d1ee4a947231ba4f253a5
     internalID: 0
     vertices: []
     indices: 
@@ -748,26 +418,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":10.0,"y":1.0},"gridSpriteSize":{"x":160.0,"y":265.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Cazador Idle-Sheet (1)_0: -8929089434010510262
       Cazador Idle-Sheet (1)_1: 4353218322136337335
-      Cazador Idle-Sheet (1)_10: -6279025080155442107
-      Cazador Idle-Sheet (1)_11: 4189230050230098105
-      Cazador Idle-Sheet (1)_12: 7605890825504068868
-      Cazador Idle-Sheet (1)_13: 2218195180923002808
-      Cazador Idle-Sheet (1)_14: 7231257311019678626
-      Cazador Idle-Sheet (1)_15: 7778516446094522572
-      Cazador Idle-Sheet (1)_16: -4167081178336528832
-      Cazador Idle-Sheet (1)_17: 229201444216960337
-      Cazador Idle-Sheet (1)_18: -6046923142286706117
-      Cazador Idle-Sheet (1)_19: 7623811320281630794
       Cazador Idle-Sheet (1)_2: -1613266471166048921
-      Cazador Idle-Sheet (1)_20: 2866191730330896420
-      Cazador Idle-Sheet (1)_21: -8534544933017380478
-      Cazador Idle-Sheet (1)_22: 7780779336000471126
-      Cazador Idle-Sheet (1)_23: -2733522453402645855
-      Cazador Idle-Sheet (1)_24: 8299256820665192148
       Cazador Idle-Sheet (1)_3: -1420310591375449051
       Cazador Idle-Sheet (1)_4: 8191229101463903758
       Cazador Idle-Sheet (1)_5: 7624774787806363885
