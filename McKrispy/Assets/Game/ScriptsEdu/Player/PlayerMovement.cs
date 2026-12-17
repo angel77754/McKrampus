@@ -125,7 +125,7 @@ public class PlayerMovement : MonoBehaviour
         }
 
         bool isMoving = Vector2.Distance(transform.position, targetPos) > 0.01f;
-        if (!isHoldingKnife && !isHoldingGun)
+        if (!isHoldingKnife && !isHoldingGun && !isHoldingStick)
         {
             animator.SetBool("isRunning", isMoving);
         }
@@ -136,6 +136,10 @@ public class PlayerMovement : MonoBehaviour
         else if (isHoldingGun)
         {
             animator.SetBool("isGunRunning", isMoving);
+        }
+        else if (isHoldingStick)
+        {
+            animator.SetBool("isStickRunning", isMoving);
         }
 
     }

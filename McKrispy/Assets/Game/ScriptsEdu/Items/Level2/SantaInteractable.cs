@@ -2,7 +2,8 @@ using UnityEngine;
 
 public class SantaInteractable : MonoBehaviour, IInteractable
 {
-    [SerializeField] private Animator animator;
+    [SerializeField] private Animator santaAnimator;
+    [SerializeField] private Animator guardAnimator;
     public void Interact(PlayerMovement player)
     {
         if (!player.isHoldingGun)
@@ -13,7 +14,8 @@ public class SantaInteractable : MonoBehaviour, IInteractable
         {
             Debug.Log("You gave Santa the gun | Level Completed");
             player.PickUpGun();
-            animator.SetBool("hasGun", true);
+            santaAnimator.SetBool("hasGun", true);
+            guardAnimator.SetBool("isShot", true);
             GameManager.gmInstance.IsLevelSuccess();
         }
     }
