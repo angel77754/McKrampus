@@ -6,5 +6,6 @@ public class LastTreeInteractable : MonoBehaviour, IInteractable
     public void Interact(PlayerMovement player)
     {
         badEnding.SetActive(true);
+        GameManager.gmInstance.IsLevelSuccess();
     }
 }

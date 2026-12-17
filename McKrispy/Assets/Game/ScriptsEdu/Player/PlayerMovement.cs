@@ -13,6 +13,7 @@ public class PlayerMovement : MonoBehaviour
     public bool isHoldingKnife { get; private set; } = false;
     public bool isHoldingStick { get; private set; } = false;
     public bool isHoldingGun { get; private set; } = false;
+    public bool isHoldingKey { get; private set; } = false;
 
     private GameObject clickedTarget;
     void Start()
@@ -58,6 +59,10 @@ public class PlayerMovement : MonoBehaviour
             animator.SetBool("isHoldingGun", isHoldingGun);
         }
         return isHoldingGun;
+    }
+    public void PickUpKey()
+    {
+        isHoldingKey = true;
     }
 
     /// <summary>
