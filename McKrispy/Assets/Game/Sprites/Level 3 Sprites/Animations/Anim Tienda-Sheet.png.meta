@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 77bc7a61e452f404d818afe51f130c74
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 484469934087898673
+    second: Anim Tienda-Sheet_0
+  - first:
+      213: 4260978375770581074
+    second: Anim Tienda-Sheet_1
+  - first:
+      213: -1467749020896479026
+    second: Anim Tienda-Sheet_2
+  - first:
+      213: -3354243562610170895
+    second: Anim Tienda-Sheet_3
+  - first:
+      213: 6799714750863220727
+    second: Anim Tienda-Sheet_4
+  - first:
+      213: 7760397620524424093
+    second: Anim Tienda-Sheet_5
+  - first:
+      213: -1529433429207315215
+    second: Anim Tienda-Sheet_6
+  - first:
+      213: -7184341192288035547
+    second: Anim Tienda-Sheet_7
+  - first:
+      213: 5371882178478778415
+    second: Anim Tienda-Sheet_8
+  - first:
+      213: -1835034860260937219
+    second: Anim Tienda-Sheet_9
+  - first:
+      213: 3704297992157002852
+    second: Anim Tienda-Sheet_10
+  - first:
+      213: 2383292911839489363
+    second: Anim Tienda-Sheet_11
+  - first:
+      213: -5597434378249024770
+    second: Anim Tienda-Sheet_12
+  - first:
+      213: -1766313944592270842
+    second: Anim Tienda-Sheet_13
+  - first:
+      213: 6316888425163050895
+    second: Anim Tienda-Sheet_14
+  - first:
+      213: -291907528573840119
+    second: Anim Tienda-Sheet_15
+  - first:
+      213: -6772980745185189999
+    second: Anim Tienda-Sheet_16
+  - first:
+      213: -109241450343884719
+    second: Anim Tienda-Sheet_17
+  - first:
+      213: 5132292427238838806
+    second: Anim Tienda-Sheet_18
+  - first:
+      213: 8887669630614843848
+    second: Anim Tienda-Sheet_19
+  - first:
+      213: 2211082623537531150
+    second: Anim Tienda-Sheet_20
+  - first:
+      213: -999279275505625166
+    second: Anim Tienda-Sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 14
+        width: 217
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1368aa596de29b600800000000000000
+      internalID: 484469934087898673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 14
+        width: 227
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2582d63d149022b30800000000000000
+      internalID: 4260978375770581074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 19
+        width: 217
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8b90eba0281abe0800000000000000
+      internalID: -1467749020896479026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 9
+        width: 217
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3ea7850455371d0800000000000000
+      internalID: -3354243562610170895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 99
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff9f2b1a807d5e50800000000000000
+      internalID: 6799714750863220727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 9
+        width: 217
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b152ff48872bb60800000000000000
+      internalID: 7760397620524424093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 74
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc8d70466c56cae0800000000000000
+      internalID: -1529433429207315215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 79
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d1778ffb71c4c90800000000000000
+      internalID: -7184341192288035547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 64
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28aa7f3162cc8a40800000000000000
+      internalID: 5371882178478778415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 64
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df130bb5485a886e0800000000000000
+      internalID: -1835034860260937219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 64
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46cf5bcc56f486330800000000000000
+      internalID: 3704297992157002852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 69
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d26eda648231120800000000000000
+      internalID: 2383292911839489363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 49
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa48e6e61be152b0800000000000000
+      internalID: -5597434378249024770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 44
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a32c263dacc77e0800000000000000
+      internalID: -1766313944592270842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 4
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fce9bed881aa750800000000000000
+      internalID: 6316888425163050895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 0
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905181c36afe2fbf0800000000000000
+      internalID: -291907528573840119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 9
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f1da4a5e98102a0800000000000000
+      internalID: -6772980745185189999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 14
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158118dca75eb7ef0800000000000000
+      internalID: -109241450343884719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 4
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6129ff045c0993740800000000000000
+      internalID: 5132292427238838806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c133dda078575b70800000000000000
+      internalID: 8887669630614843848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e094ef86ee75fae10800000000000000
+      internalID: 2211082623537531150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Tienda-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7d3181bc8d122f0800000000000000
+      internalID: -999279275505625166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Anim Tienda-Sheet_0: 484469934087898673
+      Anim Tienda-Sheet_1: 4260978375770581074
+      Anim Tienda-Sheet_10: 3704297992157002852
+      Anim Tienda-Sheet_11: 2383292911839489363
+      Anim Tienda-Sheet_12: -5597434378249024770
+      Anim Tienda-Sheet_13: -1766313944592270842
+      Anim Tienda-Sheet_14: 6316888425163050895
+      Anim Tienda-Sheet_15: -291907528573840119
+      Anim Tienda-Sheet_16: -6772980745185189999
+      Anim Tienda-Sheet_17: -109241450343884719
+      Anim Tienda-Sheet_18: 5132292427238838806
+      Anim Tienda-Sheet_19: 8887669630614843848
+      Anim Tienda-Sheet_2: -1467749020896479026
+      Anim Tienda-Sheet_20: 2211082623537531150
+      Anim Tienda-Sheet_21: -999279275505625166
+      Anim Tienda-Sheet_3: -3354243562610170895
+      Anim Tienda-Sheet_4: 6799714750863220727
+      Anim Tienda-Sheet_5: 7760397620524424093
+      Anim Tienda-Sheet_6: -1529433429207315215
+      Anim Tienda-Sheet_7: -7184341192288035547
+      Anim Tienda-Sheet_8: 5371882178478778415
+      Anim Tienda-Sheet_9: -1835034860260937219
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

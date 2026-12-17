@@ -1,0 +1,392 @@
+fileFormatVersion: 2
+guid: 9eb2ff08649f91f4fb80398b59edd5f5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1854341063852481043
+    second: Anim Arbol-Sheet (1)_0
+  - first:
+      213: 2405303873448092626
+    second: Anim Arbol-Sheet (1)_1
+  - first:
+      213: 769426729274869111
+    second: Anim Arbol-Sheet (1)_2
+  - first:
+      213: 7004591725917663175
+    second: Anim Arbol-Sheet (1)_3
+  - first:
+      213: -1849286809402352125
+    second: Anim Arbol-Sheet (1)_4
+  - first:
+      213: 5969543309267516163
+    second: Anim Arbol-Sheet (1)_5
+  - first:
+      213: -701933520630809618
+    second: Anim Arbol-Sheet (1)_6
+  - first:
+      213: -8801300350607188725
+    second: Anim Arbol-Sheet (1)_7
+  - first:
+      213: 1625136456694052107
+    second: Anim Arbol-Sheet (1)_8
+  - first:
+      213: -3192393358797815298
+    second: Anim Arbol-Sheet (1)_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Anim Arbol-Sheet (1)_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 24
+        width: 157
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de527ac80ae0446e0800000000000000
+      internalID: -1854341063852481043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Arbol-Sheet (1)_1
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 24
+        width: 157
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3aeb9012b516120800000000000000
+      internalID: 2405303873448092626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Arbol-Sheet (1)_2
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 24
+        width: 157
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7758e1f988d8daa00800000000000000
+      internalID: 769426729274869111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Arbol-Sheet (1)_3
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 24
+        width: 157
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf66f3101f453160800000000000000
+      internalID: 7004591725917663175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Arbol-Sheet (1)_4
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 24
+        width: 157
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ed1cdd1730656e0800000000000000
+      internalID: -1849286809402352125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Arbol-Sheet (1)_5
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 24
+        width: 157
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b3334030418d250800000000000000
+      internalID: 5969543309267516163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Arbol-Sheet (1)_6
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 24
+        width: 157
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb7cd69e2b3246f0800000000000000
+      internalID: -701933520630809618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Arbol-Sheet (1)_7
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 24
+        width: 157
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d998066ff7bd580800000000000000
+      internalID: -8801300350607188725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Arbol-Sheet (1)_8
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 24
+        width: 157
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0539cc3ff4ad8610800000000000000
+      internalID: 1625136456694052107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim Arbol-Sheet (1)_9
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 24
+        width: 157
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef14a89772752b3d0800000000000000
+      internalID: -3192393358797815298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Anim Arbol-Sheet (1)_0: -1854341063852481043
+      Anim Arbol-Sheet (1)_1: 2405303873448092626
+      Anim Arbol-Sheet (1)_2: 769426729274869111
+      Anim Arbol-Sheet (1)_3: 7004591725917663175
+      Anim Arbol-Sheet (1)_4: -1849286809402352125
+      Anim Arbol-Sheet (1)_5: 5969543309267516163
+      Anim Arbol-Sheet (1)_6: -701933520630809618
+      Anim Arbol-Sheet (1)_7: -8801300350607188725
+      Anim Arbol-Sheet (1)_8: 1625136456694052107
+      Anim Arbol-Sheet (1)_9: -3192393358797815298
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
