@@ -2444,7 +2444,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TreeInteractable
   animator: {fileID: 0}
   BadEnding: {fileID: 1285212034}
-  playerSprite: {fileID: 0}
+  playerSprite: {fileID: 1890822825}
 --- !u!114 &1769317905
 MonoBehaviour:
   m_ObjectHideFlags: 0
