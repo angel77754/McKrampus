@@ -3,6 +3,7 @@ using UnityEngine;
 public class OvenInteractable : MonoBehaviour, IInteractable
 {
     private bool isOn = false;
+    [SerializeField] private Animator animator;
 
     /// <summary>
     /// When clicked on it, toggles between on and off
@@ -11,7 +12,16 @@ public class OvenInteractable : MonoBehaviour, IInteractable
     public void Interact(PlayerMovement player)
     {
         isOn = !isOn;
-        Debug.Log(isOn ? "You turned on the oven" : "You turned off the oven");
+        if (isOn)
+        {
+            animator.SetBool("Failed", true);
+            GameManager.gmInstance.IsLevelFailed();
+        }
+        else
+        {
+            animator.SetBool("Failed", false);
+
+        }
     }
 }
 

@@ -142,12 +142,12 @@ TextureImporter:
       name: Hornilla-Sheet_0
       rect:
         serializedVersion: 2
-        x: 229
-        y: 4
-        width: 217
-        height: 162
+        x: 0
+        y: 0
+        width: 225
+        height: 200
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -164,12 +164,12 @@ TextureImporter:
       name: Hornilla-Sheet_1
       rect:
         serializedVersion: 2
-        x: 454
-        y: 4
-        width: 217
-        height: 162
+        x: 225
+        y: 0
+        width: 225
+        height: 200
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -186,12 +186,12 @@ TextureImporter:
       name: Hornilla-Sheet_2
       rect:
         serializedVersion: 2
-        x: 679
-        y: 4
-        width: 217
-        height: 167
+        x: 450
+        y: 0
+        width: 225
+        height: 200
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -208,12 +208,12 @@ TextureImporter:
       name: Hornilla-Sheet_3
       rect:
         serializedVersion: 2
-        x: 719
-        y: 164
-        width: 12
-        height: 12
+        x: 675
+        y: 0
+        width: 225
+        height: 200
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -230,12 +230,12 @@ TextureImporter:
       name: Hornilla-Sheet_4
       rect:
         serializedVersion: 2
-        x: 904
-        y: 4
-        width: 217
-        height: 167
+        x: 900
+        y: 0
+        width: 225
+        height: 200
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -252,12 +252,12 @@ TextureImporter:
       name: Hornilla-Sheet_5
       rect:
         serializedVersion: 2
-        x: 944
-        y: 164
-        width: 12
-        height: 12
+        x: 1125
+        y: 0
+        width: 225
+        height: 200
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -274,12 +274,12 @@ TextureImporter:
       name: Hornilla-Sheet_6
       rect:
         serializedVersion: 2
-        x: 4
-        y: 4
-        width: 217
-        height: 147
+        x: 1350
+        y: 0
+        width: 225
+        height: 200
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -292,55 +292,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Hornilla-Sheet_7
-      rect:
-        serializedVersion: 2
-        x: 1129
-        y: 4
-        width: 217
-        height: 147
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bd42bd76d7c6b7e60800000000000000
-      internalID: 7961076052176610523
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Hornilla-Sheet_8
-      rect:
-        serializedVersion: 2
-        x: 1354
-        y: 4
-        width: 217
-        height: 147
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ea11ed954f4b1ff50800000000000000
-      internalID: 6913505864563167662
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 8029af185b5f8914fb53c3128ee7f276
     internalID: 0
     vertices: []
     indices: 
@@ -348,7 +304,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":7.0,"y":1.0},"gridSpriteSize":{"x":225.0,"y":200.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Hornilla-Sheet_0: -9139536229183991119
       Hornilla-Sheet_1: 7500063183292435903
@@ -357,8 +315,6 @@ TextureImporter:
       Hornilla-Sheet_4: -4572143532363593401
       Hornilla-Sheet_5: 1061504079163227465
       Hornilla-Sheet_6: 7742048179967577506
-      Hornilla-Sheet_7: 7961076052176610523
-      Hornilla-Sheet_8: 6913505864563167662
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
