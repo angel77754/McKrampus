@@ -3,6 +3,8 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] private float moveSpeed;
+    [SerializeField] private Animator animator;
+    private SpriteRenderer playerSprite;
     private Camera mainCam;
     private Vector2 targetPos;
     private Vector2 screenBounds;
@@ -19,6 +21,7 @@ public class PlayerMovement : MonoBehaviour
         targetPos = transform.position;
         screenBounds = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, Screen.height));
         GetPlayerHalfSize();
+        playerSprite = GetComponentInChildren<SpriteRenderer>();
     }
 
     void Update()
@@ -79,6 +82,7 @@ public class PlayerMovement : MonoBehaviour
     /// </summary>
     private void MoveOnclick()
     {
+
         if (Input.GetMouseButtonDown(0))
         {
             Vector2 mouseWorldPos = mainCam.ScreenToWorldPoint(Input.mousePosition);
@@ -94,8 +98,32 @@ public class PlayerMovement : MonoBehaviour
                 targetPos = mouseWorldPos;
             }
         }
+
+        SpriteAnimations();
         SetScreenBoundaries();
         transform.position = Vector2.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
+
+    }
+
+    /// <summary>
+    /// Controls the Player animations, flips depending on X direction, and run animation only when moving to targetPos
+    /// </summary>
+    private void SpriteAnimations()
+    {
+        float directionX = targetPos.x - transform.position.x;
+
+        if (directionX < -0.05f)
+        {
+            playerSprite.flipX = false;
+        }
+        else if (directionX > 0.05f)
+        {
+            playerSprite.flipX = true;
+        }
+
+        bool isMoving = Vector2.Distance(transform.position, targetPos) > 0.01f;
+        animator.SetBool("isRunning", isMoving);
+
     }
 
     /// <summary>
@@ -126,9 +154,13 @@ public class PlayerMovement : MonoBehaviour
 
         if (other.TryGetComponent(out IInteractable interactable))
         {
-            interactable.Interact(this);
             clickedTarget = null;
             targetPos = transform.position;
+
+            animator.SetBool("isRunning", false);
+            animator.SetTrigger("touch");
+
+            interactable.Interact(this);
         }
     }
 }
