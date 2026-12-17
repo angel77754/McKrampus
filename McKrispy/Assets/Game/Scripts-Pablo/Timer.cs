@@ -25,7 +25,7 @@ public class Timer : MonoBehaviour
         }
         else
         {
-            GameManager.gmInstance.CheckCompleted();
+            GameManager.gmInstance.Transitioning();
         }
     }
 }

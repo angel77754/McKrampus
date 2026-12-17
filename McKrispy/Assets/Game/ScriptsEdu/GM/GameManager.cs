@@ -91,7 +91,7 @@ public class GameManager : MonoBehaviour
         {
             levels[currentLevelIndex].isCompleted = true;
         }
-        CheckCompleted();
+        Transitioning();
     }
 
     public void IsLevelFailed()
@@ -103,7 +103,7 @@ public class GameManager : MonoBehaviour
         {
             levels[currentLevelIndex].isCompleted = false;
         }
-        CheckCompleted();
+        Transitioning();
     }
     public void SceneChange(string scene)
     {
@@ -143,7 +143,7 @@ public class GameManager : MonoBehaviour
 
         SceneChange(levels[currentLevelIndex].sceneName);
     }
-    public void CheckCompleted()
+    public void Transitioning()
     {
         if (!_isTransitioning)
         {
