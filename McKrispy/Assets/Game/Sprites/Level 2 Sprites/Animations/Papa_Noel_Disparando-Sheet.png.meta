@@ -1,82 +1,91 @@
 fileFormatVersion: 2
-guid: 0047c0c14eb900548b9502f20fd28d4d
+guid: 6bdd1a23bdb0ad44388ca2ca4d4d2653
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -143871755114520903
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_0"
+      213: -7057317497309442387
+    second: Papa_Noel_Disparando-Sheet_0
   - first:
-      213: -1669933647189049625
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_1"
+      213: 3518620208791559930
+    second: Papa_Noel_Disparando-Sheet_1
   - first:
-      213: -6421898992437492971
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_2"
+      213: -8823422882959484742
+    second: Papa_Noel_Disparando-Sheet_2
   - first:
-      213: 2110169806906902498
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_3"
+      213: -6675953913290963380
+    second: Papa_Noel_Disparando-Sheet_3
   - first:
-      213: -5470493821189116784
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_4"
+      213: -6457090896059829132
+    second: Papa_Noel_Disparando-Sheet_4
   - first:
-      213: -1625163028080482875
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_5"
+      213: -125506748379028738
+    second: Papa_Noel_Disparando-Sheet_5
   - first:
-      213: -8208940522452231350
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_6"
+      213: 8998522718725323708
+    second: Papa_Noel_Disparando-Sheet_6
   - first:
-      213: -8963194654475072650
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_7"
+      213: 6897936634983134804
+    second: Papa_Noel_Disparando-Sheet_7
   - first:
-      213: -651109923987751145
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_8"
+      213: -5885498997489888633
+    second: Papa_Noel_Disparando-Sheet_8
   - first:
-      213: -5231714867800413576
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_9"
+      213: 8013519594069188556
+    second: Papa_Noel_Disparando-Sheet_9
   - first:
-      213: 4010292850375204242
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_10"
+      213: 4747654107223306689
+    second: Papa_Noel_Disparando-Sheet_10
   - first:
-      213: -4439190088885353988
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_11"
+      213: 7186750410928107577
+    second: Papa_Noel_Disparando-Sheet_11
   - first:
-      213: 6975070845556665470
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_12"
+      213: 1405610731257256108
+    second: Papa_Noel_Disparando-Sheet_12
   - first:
-      213: -3961099755559156269
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_13"
+      213: -5401972193588109721
+    second: Papa_Noel_Disparando-Sheet_13
   - first:
-      213: -2762414794019476677
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_14"
+      213: -4019789554685053492
+    second: Papa_Noel_Disparando-Sheet_14
   - first:
-      213: -1041340931592654412
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_15"
+      213: -679883761373880397
+    second: Papa_Noel_Disparando-Sheet_15
   - first:
-      213: 2196231301677705454
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_16"
+      213: 6605732949869848126
+    second: Papa_Noel_Disparando-Sheet_16
   - first:
-      213: 990905580224336735
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_17"
+      213: 2639672238696370423
+    second: Papa_Noel_Disparando-Sheet_17
   - first:
-      213: 8788869347991163336
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_18"
+      213: -3476823390269437257
+    second: Papa_Noel_Disparando-Sheet_18
   - first:
-      213: -3848855210017503262
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_19"
+      213: 5187077871433911852
+    second: Papa_Noel_Disparando-Sheet_19
   - first:
-      213: 2564033066646405723
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_20"
+      213: -1483857789527528681
+    second: Papa_Noel_Disparando-Sheet_20
   - first:
-      213: 3472215376018979527
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_21"
+      213: -4497925176292811411
+    second: Papa_Noel_Disparando-Sheet_21
   - first:
-      213: 1028776313815773104
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_22"
+      213: -5467671562112652248
+    second: Papa_Noel_Disparando-Sheet_22
   - first:
-      213: 8988651325455498177
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_23"
+      213: -96445377775773403
+    second: Papa_Noel_Disparando-Sheet_23
   - first:
-      213: 2869703288919354532
-    second: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_24"
+      213: -2586184177817229756
+    second: Papa_Noel_Disparando-Sheet_24
+  - first:
+      213: 5569214878064584782
+    second: Papa_Noel_Disparando-Sheet_25
+  - first:
+      213: 921124760860129604
+    second: Papa_Noel_Disparando-Sheet_26
+  - first:
+      213: -1923695383463007100
+    second: Papa_Noel_Disparando-Sheet_27
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -109,7 +118,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -123,7 +132,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 20
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -146,10 +155,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 16384
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -170,30 +179,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_0"
+      name: Papa_Noel_Disparando-Sheet_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 4
-        width: 82
-        height: 59
+        x: 32
+        y: 31
+        width: 34
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -202,20 +198,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9bedf27a66dd00ef0800000000000000
-      internalID: -143871755114520903
+      spriteID: daec8b1a02f5f0e90800000000000000
+      internalID: -7057317497309442387
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_1"
+      name: Papa_Noel_Disparando-Sheet_1
       rect:
         serializedVersion: 2
-        x: 100
-        y: 4
-        width: 82
-        height: 56
+        x: 160
+        y: 31
+        width: 34
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -224,20 +220,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7eef2d0123433d8e0800000000000000
-      internalID: -1669933647189049625
+      spriteID: afe188cff66a4d030800000000000000
+      internalID: 3518620208791559930
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_2"
+      name: Papa_Noel_Disparando-Sheet_2
       rect:
         serializedVersion: 2
-        x: 195
-        y: 4
-        width: 82
-        height: 43
+        x: 288
+        y: 31
+        width: 34
+        height: 61
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -246,20 +242,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 513035c14e4d0e6a0800000000000000
-      internalID: -6421898992437492971
+      spriteID: ab8952ee2a7ec8580800000000000000
+      internalID: -8823422882959484742
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_3"
+      name: Papa_Noel_Disparando-Sheet_3
       rect:
         serializedVersion: 2
-        x: 290
-        y: 4
-        width: 82
-        height: 46
+        x: 416
+        y: 31
+        width: 34
+        height: 61
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -268,20 +264,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2e7c07c5244d84d10800000000000000
-      internalID: 2110169806906902498
+      spriteID: c46c96d594f3a53a0800000000000000
+      internalID: -6675953913290963380
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_4"
+      name: Papa_Noel_Disparando-Sheet_4
       rect:
         serializedVersion: 2
-        x: 385
-        y: 4
-        width: 82
-        height: 41
+        x: 544
+        y: 31
+        width: 34
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -290,20 +286,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 09cad028ad6e414b0800000000000000
-      internalID: -5470493821189116784
+      spriteID: 474f1f98a0ec366a0800000000000000
+      internalID: -6457090896059829132
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_5"
+      name: Papa_Noel_Disparando-Sheet_5
       rect:
         serializedVersion: 2
-        x: 480
-        y: 4
-        width: 82
-        height: 39
+        x: 672
+        y: 31
+        width: 34
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -312,20 +308,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5c52a2126d24279e0800000000000000
-      internalID: -1625163028080482875
+      spriteID: ef224fdf64c124ef0800000000000000
+      internalID: -125506748379028738
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_6"
+      name: Papa_Noel_Disparando-Sheet_6
       rect:
         serializedVersion: 2
-        x: 575
-        y: 4
-        width: 82
-        height: 35
+        x: 800
+        y: 31
+        width: 34
+        height: 61
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -334,20 +330,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a4bdce0761cf31e80800000000000000
-      internalID: -8208940522452231350
+      spriteID: cbbb7e88cbc21ec70800000000000000
+      internalID: 8998522718725323708
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_7"
+      name: Papa_Noel_Disparando-Sheet_7
       rect:
         serializedVersion: 2
-        x: 670
-        y: 4
-        width: 82
-        height: 31
+        x: 928
+        y: 31
+        width: 34
+        height: 61
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -356,20 +352,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 67b455763f55c9380800000000000000
-      internalID: -8963194654475072650
+      spriteID: 456b25b92d46abf50800000000000000
+      internalID: 6897936634983134804
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_8"
+      name: Papa_Noel_Disparando-Sheet_8
       rect:
         serializedVersion: 2
-        x: 699
-        y: 32
-        width: 10
-        height: 9
+        x: 1054
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -378,20 +374,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 71f7afe49fac6f6f0800000000000000
-      internalID: -651109923987751145
+      spriteID: 78292b038d1825ea0800000000000000
+      internalID: -5885498997489888633
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_9"
+      name: Papa_Noel_Disparando-Sheet_9
       rect:
         serializedVersion: 2
-        x: 708
-        y: 34
-        width: 9
-        height: 7
+        x: 1182
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -400,20 +396,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 87a60aaeb073567b0800000000000000
-      internalID: -5231714867800413576
+      spriteID: ccf50250d9db53f60800000000000000
+      internalID: 8013519594069188556
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_10"
+      name: Papa_Noel_Disparando-Sheet_10
       rect:
         serializedVersion: 2
-        x: 714
-        y: 28
-        width: 7
-        height: 8
+        x: 1310
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -422,20 +418,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 29d17e7991c67a730800000000000000
-      internalID: 4010292850375204242
+      spriteID: 1c13871a14e03e140800000000000000
+      internalID: 4747654107223306689
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_11"
+      name: Papa_Noel_Disparando-Sheet_11
       rect:
         serializedVersion: 2
-        x: 765
-        y: 4
-        width: 82
-        height: 37
+        x: 1438
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -444,20 +440,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cf1cd8d4224d462c0800000000000000
-      internalID: -4439190088885353988
+      spriteID: 93033c4fb677cb360800000000000000
+      internalID: 7186750410928107577
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_12"
+      name: Papa_Noel_Disparando-Sheet_12
       rect:
         serializedVersion: 2
-        x: 886
-        y: 25
-        width: 23
-        height: 27
+        x: 1566
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -466,20 +462,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e7ca6908afd6cc060800000000000000
-      internalID: 6975070845556665470
+      spriteID: ca8d019438bb18310800000000000000
+      internalID: 1405610731257256108
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_13"
+      name: Papa_Noel_Disparando-Sheet_13
       rect:
         serializedVersion: 2
-        x: 977
-        y: 23
-        width: 29
-        height: 33
+        x: 1694
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -488,20 +484,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3d5820652c85709c0800000000000000
-      internalID: -3961099755559156269
+      spriteID: 76e94aa29e65805b0800000000000000
+      internalID: -5401972193588109721
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_14"
+      name: Papa_Noel_Disparando-Sheet_14
       rect:
         serializedVersion: 2
-        x: 1069
-        y: 33
-        width: 36
-        height: 34
+        x: 1822
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -510,20 +506,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b3b6f28716ee9a9d0800000000000000
-      internalID: -2762414794019476677
+      spriteID: cc5fb21a2b6d638c0800000000000000
+      internalID: -4019789554685053492
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_15"
+      name: Papa_Noel_Disparando-Sheet_15
       rect:
         serializedVersion: 2
-        x: 1171
-        y: 28
-        width: 31
-        height: 27
+        x: 1950
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -532,20 +528,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4b17852a0f96c81f0800000000000000
-      internalID: -1041340931592654412
+      spriteID: 3bfd0ca32519096f0800000000000000
+      internalID: -679883761373880397
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_16"
+      name: Papa_Noel_Disparando-Sheet_16
       rect:
         serializedVersion: 2
-        x: 1261
-        y: 23
-        width: 30
-        height: 32
+        x: 2078
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -554,20 +550,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ee8e7159bb49a7e10800000000000000
-      internalID: 2196231301677705454
+      spriteID: e36e5168e174cab50800000000000000
+      internalID: 6605732949869848126
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_17"
+      name: Papa_Noel_Disparando-Sheet_17
       rect:
         serializedVersion: 2
-        x: 1335
-        y: 4
-        width: 82
-        height: 44
+        x: 2206
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -576,20 +572,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f53593b006760cd00800000000000000
-      internalID: 990905580224336735
+      spriteID: 7f015fe5aeff1a420800000000000000
+      internalID: 2639672238696370423
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_18"
+      name: Papa_Noel_Disparando-Sheet_18
       rect:
         serializedVersion: 2
-        x: 1430
-        y: 4
-        width: 82
-        height: 35
+        x: 2334
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -598,20 +594,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8c115584b1658f970800000000000000
-      internalID: 8788869347991163336
+      spriteID: 7ba883c2c87dfbfc0800000000000000
+      internalID: -3476823390269437257
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_19"
+      name: Papa_Noel_Disparando-Sheet_19
       rect:
         serializedVersion: 2
-        x: 860
-        y: 4
-        width: 82
-        height: 19
+        x: 2462
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -620,20 +616,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2e7cefe149e169ac0800000000000000
-      internalID: -3848855210017503262
+      spriteID: c2e8b1d77d33cf740800000000000000
+      internalID: 5187077871433911852
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_20"
+      name: Papa_Noel_Disparando-Sheet_20
       rect:
         serializedVersion: 2
-        x: 955
-        y: 4
-        width: 82
-        height: 19
+        x: 2590
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -642,20 +638,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b5280d14d76459320800000000000000
-      internalID: 2564033066646405723
+      spriteID: 71be306c337486be0800000000000000
+      internalID: -1483857789527528681
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_21"
+      name: Papa_Noel_Disparando-Sheet_21
       rect:
         serializedVersion: 2
-        x: 1050
-        y: 4
-        width: 82
-        height: 19
+        x: 2718
+        y: 31
+        width: 33
+        height: 77
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -664,20 +660,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7cab247ec79cf2030800000000000000
-      internalID: 3472215376018979527
+      spriteID: d6dd7c812e82491c0800000000000000
+      internalID: -4497925176292811411
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_22"
+      name: Papa_Noel_Disparando-Sheet_22
       rect:
         serializedVersion: 2
-        x: 1145
-        y: 4
-        width: 82
-        height: 19
+        x: 2820
+        y: 31
+        width: 60
+        height: 58
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -686,20 +682,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0bf23525b92f64e00800000000000000
-      internalID: 1028776313815773104
+      spriteID: 82c25c7eeadee14b0800000000000000
+      internalID: -5467671562112652248
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_23"
+      name: Papa_Noel_Disparando-Sheet_23
       rect:
         serializedVersion: 2
-        x: 1240
-        y: 4
-        width: 82
-        height: 19
+        x: 2945
+        y: 31
+        width: 63
+        height: 58
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -708,20 +704,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1cb7e9fa1ca1ebc70800000000000000
-      internalID: 8988651325455498177
+      spriteID: 529527d907b59aef0800000000000000
+      internalID: -96445377775773403
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Elfo siendo triturado por escalera mec\xE1nica-Sheet_24"
+      name: Papa_Noel_Disparando-Sheet_24
       rect:
         serializedVersion: 2
-        x: 1525
-        y: 4
-        width: 82
-        height: 19
+        x: 3076
+        y: 31
+        width: 60
+        height: 58
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -730,8 +726,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4aceecadfeb33d720800000000000000
-      internalID: 2869703288919354532
+      spriteID: 446e77541370c1cd0800000000000000
+      internalID: -2586184177817229756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 3201
+        y: 31
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e482cd4bc63d94d40800000000000000
+      internalID: 5569214878064584782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 3332
+        y: 31
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44972e4f61e78cc00800000000000000
+      internalID: 921124760860129604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Papa_Noel_Disparando-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 3457
+        y: 31
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ce0acad39ad45e0800000000000000
+      internalID: -1923695383463007100
       vertices: []
       indices: 
       edges: []
@@ -750,31 +812,34 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_0": -143871755114520903
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_1": -1669933647189049625
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_10": 4010292850375204242
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_11": -4439190088885353988
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_12": 6975070845556665470
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_13": -3961099755559156269
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_14": -2762414794019476677
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_15": -1041340931592654412
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_16": 2196231301677705454
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_17": 990905580224336735
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_18": 8788869347991163336
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_19": -3848855210017503262
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_2": -6421898992437492971
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_20": 2564033066646405723
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_21": 3472215376018979527
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_22": 1028776313815773104
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_23": 8988651325455498177
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_24": 2869703288919354532
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_3": 2110169806906902498
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_4": -5470493821189116784
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_5": -1625163028080482875
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_6": -8208940522452231350
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_7": -8963194654475072650
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_8": -651109923987751145
-      "Elfo siendo triturado por escalera mec\xE1nica-Sheet_9": -5231714867800413576
+      Papa_Noel_Disparando-Sheet_0: -7057317497309442387
+      Papa_Noel_Disparando-Sheet_1: 3518620208791559930
+      Papa_Noel_Disparando-Sheet_10: 4747654107223306689
+      Papa_Noel_Disparando-Sheet_11: 7186750410928107577
+      Papa_Noel_Disparando-Sheet_12: 1405610731257256108
+      Papa_Noel_Disparando-Sheet_13: -5401972193588109721
+      Papa_Noel_Disparando-Sheet_14: -4019789554685053492
+      Papa_Noel_Disparando-Sheet_15: -679883761373880397
+      Papa_Noel_Disparando-Sheet_16: 6605732949869848126
+      Papa_Noel_Disparando-Sheet_17: 2639672238696370423
+      Papa_Noel_Disparando-Sheet_18: -3476823390269437257
+      Papa_Noel_Disparando-Sheet_19: 5187077871433911852
+      Papa_Noel_Disparando-Sheet_2: -8823422882959484742
+      Papa_Noel_Disparando-Sheet_20: -1483857789527528681
+      Papa_Noel_Disparando-Sheet_21: -4497925176292811411
+      Papa_Noel_Disparando-Sheet_22: -5467671562112652248
+      Papa_Noel_Disparando-Sheet_23: -96445377775773403
+      Papa_Noel_Disparando-Sheet_24: -2586184177817229756
+      Papa_Noel_Disparando-Sheet_25: 5569214878064584782
+      Papa_Noel_Disparando-Sheet_26: 921124760860129604
+      Papa_Noel_Disparando-Sheet_27: -1923695383463007100
+      Papa_Noel_Disparando-Sheet_3: -6675953913290963380
+      Papa_Noel_Disparando-Sheet_4: -6457090896059829132
+      Papa_Noel_Disparando-Sheet_5: -125506748379028738
+      Papa_Noel_Disparando-Sheet_6: 8998522718725323708
+      Papa_Noel_Disparando-Sheet_7: 6897936634983134804
+      Papa_Noel_Disparando-Sheet_8: -5885498997489888633
+      Papa_Noel_Disparando-Sheet_9: 8013519594069188556
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

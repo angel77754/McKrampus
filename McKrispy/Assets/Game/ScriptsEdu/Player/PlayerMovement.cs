@@ -22,6 +22,7 @@ public class PlayerMovement : MonoBehaviour
         screenBounds = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, Screen.height));
         GetPlayerHalfSize();
         playerSprite = GetComponentInChildren<SpriteRenderer>();
+        isHoldingGun = false;
     }
 
     void Update()
@@ -49,10 +50,12 @@ public class PlayerMovement : MonoBehaviour
         if (!isHoldingGun)
         {
             isHoldingGun = true;
+            animator.SetBool("isHoldingGun", isHoldingGun);
         }
         else if (isHoldingGun == true)
         {
             isHoldingGun = false;
+            animator.SetBool("isHoldingGun", isHoldingGun);
         }
         return isHoldingGun;
     }
@@ -121,15 +124,22 @@ public class PlayerMovement : MonoBehaviour
             playerSprite.flipX = true;
         }
 
-        if (!isHoldingKnife)
+        bool isMoving = Vector2.Distance(transform.position, targetPos) > 0.01f;
+        if (!isHoldingKnife && !isHoldingGun && !isHoldingStick)
         {
-            bool isMoving = Vector2.Distance(transform.position, targetPos) > 0.01f;
             animator.SetBool("isRunning", isMoving);
         }
         else if (isHoldingKnife == true)
         {
-            bool isMovingWithKnife = Vector2.Distance(transform.position, targetPos) > 0.01f;
-            animator.SetBool("isKnifeRunning", isMovingWithKnife);
+            animator.SetBool("isKnifeRunning", isMoving);
+        }
+        else if (isHoldingGun)
+        {
+            animator.SetBool("isGunRunning", isMoving);
+        }
+        else if (isHoldingStick)
+        {
+            animator.SetBool("isStickRunning", isMoving);
         }
 
     }

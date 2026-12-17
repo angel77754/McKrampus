@@ -1,0 +1,739 @@
+fileFormatVersion: 2
+guid: 86579908bbcdbd64ab63ca10e7c3157d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -792574423704345642
+    second: Elfo quemandose en la hogera-Sheet 1_0
+  - first:
+      213: 4230336412514645092
+    second: Elfo quemandose en la hogera-Sheet 1_1
+  - first:
+      213: -6410614573218008709
+    second: Elfo quemandose en la hogera-Sheet 1_2
+  - first:
+      213: -3807205084376075722
+    second: Elfo quemandose en la hogera-Sheet 1_3
+  - first:
+      213: 5307483061830770799
+    second: Elfo quemandose en la hogera-Sheet 1_4
+  - first:
+      213: 5946311998740541610
+    second: Elfo quemandose en la hogera-Sheet 1_5
+  - first:
+      213: -5251605877707844855
+    second: Elfo quemandose en la hogera-Sheet 1_6
+  - first:
+      213: -3172390364445526003
+    second: Elfo quemandose en la hogera-Sheet 1_7
+  - first:
+      213: -8346690624959516673
+    second: Elfo quemandose en la hogera-Sheet 1_8
+  - first:
+      213: 3883268046801425283
+    second: Elfo quemandose en la hogera-Sheet 1_9
+  - first:
+      213: 2513175805938786005
+    second: Elfo quemandose en la hogera-Sheet 1_10
+  - first:
+      213: 2407543601405065234
+    second: Elfo quemandose en la hogera-Sheet 1_11
+  - first:
+      213: 3231568717157056671
+    second: Elfo quemandose en la hogera-Sheet 1_12
+  - first:
+      213: -7192821713624315221
+    second: Elfo quemandose en la hogera-Sheet 1_13
+  - first:
+      213: -3701162128008431724
+    second: Elfo quemandose en la hogera-Sheet 1_14
+  - first:
+      213: -4458709419066119719
+    second: Elfo quemandose en la hogera-Sheet 1_15
+  - first:
+      213: 4602652781763582509
+    second: Elfo quemandose en la hogera-Sheet 1_16
+  - first:
+      213: 8571008277253760763
+    second: Elfo quemandose en la hogera-Sheet 1_17
+  - first:
+      213: -4566408542130071472
+    second: Elfo quemandose en la hogera-Sheet 1_18
+  - first:
+      213: 1554921126012108163
+    second: Elfo quemandose en la hogera-Sheet 1_19
+  - first:
+      213: -5891973617210746252
+    second: Elfo quemandose en la hogera-Sheet 1_20
+  - first:
+      213: -5153443937741694130
+    second: Elfo quemandose en la hogera-Sheet 1_21
+  - first:
+      213: 2415322910953139986
+    second: Elfo quemandose en la hogera-Sheet 1_22
+  - first:
+      213: -5190858695808813592
+    second: Elfo quemandose en la hogera-Sheet 1_23
+  - first:
+      213: -1563850190027342238
+    second: Elfo quemandose en la hogera-Sheet 1_24
+  - first:
+      213: -3711457261894315572
+    second: Elfo quemandose en la hogera-Sheet 1_25
+  - first:
+      213: -8015052300251217920
+    second: Elfo quemandose en la hogera-Sheet 1_26
+  - first:
+      213: -8540068860045330019
+    second: Elfo quemandose en la hogera-Sheet 1_27
+  - first:
+      213: 1632677229923977279
+    second: Elfo quemandose en la hogera-Sheet 1_28
+  - first:
+      213: 1265372350641505701
+    second: Elfo quemandose en la hogera-Sheet 1_29
+  - first:
+      213: 1348505768603276719
+    second: Elfo quemandose en la hogera-Sheet 1_30
+  - first:
+      213: -1771407151801373363
+    second: Elfo quemandose en la hogera-Sheet 1_31
+  - first:
+      213: -5126715346046556848
+    second: Elfo quemandose en la hogera-Sheet 1_32
+  - first:
+      213: 5939792578709354975
+    second: Elfo quemandose en la hogera-Sheet 1_33
+  - first:
+      213: -9175435234495429876
+    second: Elfo quemandose en la hogera-Sheet 1_34
+  - first:
+      213: 77843235605744802
+    second: Elfo quemandose en la hogera-Sheet 1_35
+  - first:
+      213: -6564162300934169870
+    second: Elfo quemandose en la hogera-Sheet 1_36
+  - first:
+      213: -5407418769759728003
+    second: Elfo quemandose en la hogera-Sheet 1_37
+  - first:
+      213: -1549134389420839410
+    second: Elfo quemandose en la hogera-Sheet 1_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 18
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_0
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 6
+        width: 8
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3ea09c2c53005f0800000000000000
+      internalID: -792574423704345642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_1
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 6
+        width: 8
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464f55ccd8c25ba30800000000000000
+      internalID: 4230336412514645092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_2
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 7
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71f563b20ce807a0800000000000000
+      internalID: -6410614573218008709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_3
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 9
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632f3bea5271a2bc0800000000000000
+      internalID: -3807205084376075722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_4
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 13
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6063d779b7f7a940800000000000000
+      internalID: 5307483061830770799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_5
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 10
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0b298024b858250800000000000000
+      internalID: 5946311998740541610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_7
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 16
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d083a5685c769f3d0800000000000000
+      internalID: -3172390364445526003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_8
+      rect:
+        serializedVersion: 2
+        x: 2236
+        y: 9
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff643969199a2c80800000000000000
+      internalID: -8346690624959516673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_9
+      rect:
+        serializedVersion: 2
+        x: 2537
+        y: 0
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3835931d6b324e530800000000000000
+      internalID: 3883268046801425283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_10
+      rect:
+        serializedVersion: 2
+        x: 2837
+        y: 0
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de5613841890e220800000000000000
+      internalID: 2513175805938786005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_12
+      rect:
+        serializedVersion: 2
+        x: 4027
+        y: 0
+        width: 50
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90496d60a6d8dc20800000000000000
+      internalID: 3231568717157056671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_14
+      rect:
+        serializedVersion: 2
+        x: 4623
+        y: 1
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497bde777a4d2acc0800000000000000
+      internalID: -3701162128008431724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_16
+      rect:
+        serializedVersion: 2
+        x: 4919
+        y: 0
+        width: 60
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a5b71b158efdf30800000000000000
+      internalID: 4602652781763582509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_18
+      rect:
+        serializedVersion: 2
+        x: 5526
+        y: 2
+        width: 55
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0581703ff9bd0a0c0800000000000000
+      internalID: -4566408542130071472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_19
+      rect:
+        serializedVersion: 2
+        x: 6125
+        y: 1
+        width: 51
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38db3b99680349510800000000000000
+      internalID: 1554921126012108163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_23
+      rect:
+        serializedVersion: 2
+        x: 3132
+        y: 0
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a85cb92a98c142a46847f8d6d30e9d6b
+      internalID: -1018308664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_24
+      rect:
+        serializedVersion: 2
+        x: 3425
+        y: 0
+        width: 49
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84297d02110367c4e8bd9be2ec4e747a
+      internalID: 1918028065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_26
+      rect:
+        serializedVersion: 2
+        x: 3729
+        y: 0
+        width: 45
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96a27adb706fbd5438f1644d7a8b5237
+      internalID: 106985266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_31
+      rect:
+        serializedVersion: 2
+        x: 4324
+        y: 1
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56ca728632090684c98ed214e8bd16d9
+      internalID: -407235136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_34
+      rect:
+        serializedVersion: 2
+        x: 5218
+        y: 2
+        width: 63
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b72917b8ae554b240acf93271f2f0b65
+      internalID: -128238132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo quemandose en la hogera-Sheet 1_37
+      rect:
+        serializedVersion: 2
+        x: 5827
+        y: 1
+        width: 47
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bebc80103a10614488ce73bdb52b4a0
+      internalID: -90032062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0925ac661ad026d41ad6f68c120962cf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":21.0,"y":1.0},"gridSpriteSize":{"x":300.0,"y":150.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Elfo quemandose en la hogera-Sheet 1_0: -792574423704345642
+      Elfo quemandose en la hogera-Sheet 1_1: 4230336412514645092
+      Elfo quemandose en la hogera-Sheet 1_10: 2513175805938786005
+      Elfo quemandose en la hogera-Sheet 1_11: 2407543601405065234
+      Elfo quemandose en la hogera-Sheet 1_12: 3231568717157056671
+      Elfo quemandose en la hogera-Sheet 1_13: -7192821713624315221
+      Elfo quemandose en la hogera-Sheet 1_14: -3701162128008431724
+      Elfo quemandose en la hogera-Sheet 1_15: -4458709419066119719
+      Elfo quemandose en la hogera-Sheet 1_16: 4602652781763582509
+      Elfo quemandose en la hogera-Sheet 1_17: 8571008277253760763
+      Elfo quemandose en la hogera-Sheet 1_18: -4566408542130071472
+      Elfo quemandose en la hogera-Sheet 1_19: 1554921126012108163
+      Elfo quemandose en la hogera-Sheet 1_2: -6410614573218008709
+      Elfo quemandose en la hogera-Sheet 1_20: -5891973617210746252
+      Elfo quemandose en la hogera-Sheet 1_21: 2048152611
+      Elfo quemandose en la hogera-Sheet 1_22: -1340613034
+      Elfo quemandose en la hogera-Sheet 1_23: -1018308664
+      Elfo quemandose en la hogera-Sheet 1_24: 1918028065
+      Elfo quemandose en la hogera-Sheet 1_25: -1250626276
+      Elfo quemandose en la hogera-Sheet 1_26: 106985266
+      Elfo quemandose en la hogera-Sheet 1_27: -535085026
+      Elfo quemandose en la hogera-Sheet 1_28: 252303852
+      Elfo quemandose en la hogera-Sheet 1_29: -1286653713
+      Elfo quemandose en la hogera-Sheet 1_3: -3807205084376075722
+      Elfo quemandose en la hogera-Sheet 1_30: 75384678
+      Elfo quemandose en la hogera-Sheet 1_31: -407235136
+      Elfo quemandose en la hogera-Sheet 1_32: -1564321563
+      Elfo quemandose en la hogera-Sheet 1_33: 949925171
+      Elfo quemandose en la hogera-Sheet 1_34: -128238132
+      Elfo quemandose en la hogera-Sheet 1_35: 382038164
+      Elfo quemandose en la hogera-Sheet 1_36: 1299375350
+      Elfo quemandose en la hogera-Sheet 1_37: -90032062
+      Elfo quemandose en la hogera-Sheet 1_38: -1758991826
+      Elfo quemandose en la hogera-Sheet 1_4: 5307483061830770799
+      Elfo quemandose en la hogera-Sheet 1_5: 5946311998740541610
+      Elfo quemandose en la hogera-Sheet 1_6: -5251605877707844855
+      Elfo quemandose en la hogera-Sheet 1_7: -3172390364445526003
+      Elfo quemandose en la hogera-Sheet 1_8: -8346690624959516673
+      Elfo quemandose en la hogera-Sheet 1_9: 3883268046801425283
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

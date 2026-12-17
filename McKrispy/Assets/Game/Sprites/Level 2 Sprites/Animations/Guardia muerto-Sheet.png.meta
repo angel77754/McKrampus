@@ -1,115 +1,112 @@
 fileFormatVersion: 2
-guid: ade69d98b3354204588b08f42fdf4183
+guid: cbfb7738bbd1e0944b892ac9182d5028
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1527845061415945376
-    second: Dos randoms-Sheet_0
+      213: 5069742200968100595
+    second: Guardia muerto-Sheet_0
   - first:
-      213: -807346474552066152
-    second: Dos randoms-Sheet_1
+      213: -3678150909700178875
+    second: Guardia muerto-Sheet_1
   - first:
-      213: -5236586679050090769
-    second: Dos randoms-Sheet_2
+      213: -6937785910246791314
+    second: Guardia muerto-Sheet_2
   - first:
-      213: -1881022409082720766
-    second: Dos randoms-Sheet_3
+      213: 6169679342424436281
+    second: Guardia muerto-Sheet_3
   - first:
-      213: 9193380972738589529
-    second: Dos randoms-Sheet_4
+      213: 7920924494904761781
+    second: Guardia muerto-Sheet_4
   - first:
-      213: 2541745940464702822
-    second: Dos randoms-Sheet_5
+      213: 996099511014666923
+    second: Guardia muerto-Sheet_5
   - first:
-      213: 4107879578949299398
-    second: Dos randoms-Sheet_6
+      213: 8299504758464062112
+    second: Guardia muerto-Sheet_6
   - first:
-      213: -194105450460216391
-    second: Dos randoms-Sheet_7
+      213: -1892339076584440528
+    second: Guardia muerto-Sheet_7
   - first:
-      213: 5696744518937265529
-    second: Dos randoms-Sheet_8
+      213: 6854328532297775352
+    second: Guardia muerto-Sheet_8
   - first:
-      213: 1975619385223368440
-    second: Dos randoms-Sheet_9
+      213: -6591683698183825990
+    second: Guardia muerto-Sheet_9
   - first:
-      213: 5155648519658520168
-    second: Dos randoms-Sheet_10
+      213: 5893788375616558130
+    second: Guardia muerto-Sheet_10
   - first:
-      213: -4022576075671981922
-    second: Dos randoms-Sheet_11
+      213: 7643292023151831730
+    second: Guardia muerto-Sheet_11
   - first:
-      213: 4185576372019825223
-    second: Dos randoms-Sheet_12
+      213: -935596733186996845
+    second: Guardia muerto-Sheet_12
   - first:
-      213: 6285334068648763062
-    second: Dos randoms-Sheet_13
+      213: -3935917749540961356
+    second: Guardia muerto-Sheet_13
   - first:
-      213: 7404831730102541323
-    second: Dos randoms-Sheet_14
+      213: 7669163348823250162
+    second: Guardia muerto-Sheet_14
   - first:
-      213: 3724006472342258538
-    second: Dos randoms-Sheet_15
+      213: -5951234936189386120
+    second: Guardia muerto-Sheet_15
   - first:
-      213: 4281538974774431598
-    second: Dos randoms-Sheet_16
+      213: 5524216515828310713
+    second: Guardia muerto-Sheet_16
   - first:
-      213: 4726236700501123464
-    second: Dos randoms-Sheet_17
+      213: 7098702174357885999
+    second: Guardia muerto-Sheet_17
   - first:
-      213: 2972605845199567569
-    second: Dos randoms-Sheet_18
+      213: 6061489345509194115
+    second: Guardia muerto-Sheet_18
   - first:
-      213: -6727799168695820413
-    second: Dos randoms-Sheet_19
+      213: -1958978915037723455
+    second: Guardia muerto-Sheet_19
   - first:
-      213: -3779184097142124272
-    second: Dos randoms-Sheet_20
+      213: 765730521070238144
+    second: Guardia muerto-Sheet_20
   - first:
-      213: -3750459835125860625
-    second: Dos randoms-Sheet_21
+      213: -1303315149503923919
+    second: Guardia muerto-Sheet_21
   - first:
-      213: -8250107554660904367
-    second: Dos randoms-Sheet_22
+      213: 7563031707364436088
+    second: Guardia muerto-Sheet_22
   - first:
-      213: 7484366496150785658
-    second: Dos randoms-Sheet_23
+      213: 8798997806590171917
+    second: Guardia muerto-Sheet_23
   - first:
-      213: 8528644527272938298
-    second: Dos randoms-Sheet_24
+      213: -8988498448408934738
+    second: Guardia muerto-Sheet_24
   - first:
-      213: 2993681896586109858
-    second: Dos randoms-Sheet_25
+      213: -3451473748950456129
+    second: Guardia muerto-Sheet_25
   - first:
-      213: 651958551710580078
-    second: Dos randoms-Sheet_26
+      213: 7509213775839836787
+    second: Guardia muerto-Sheet_26
   - first:
-      213: -7873216362627127454
-    second: Dos randoms-Sheet_27
+      213: 2019697297701239054
+    second: Guardia muerto-Sheet_27
   - first:
-      213: -6817890652302268070
-    second: Dos randoms-Sheet_28
+      213: -775004269996183323
+    second: Guardia muerto-Sheet_28
   - first:
-      213: 8046769224003655231
-    second: Dos randoms-Sheet_29
+      213: -4029208869140102464
+    second: Guardia muerto-Sheet_29
   - first:
-      213: -5058300487629439014
-    second: Dos randoms-Sheet_30
+      213: -4370663469322324866
+    second: Guardia muerto-Sheet_30
   - first:
-      213: 8075850482675160223
-    second: Dos randoms-Sheet_31
+      213: 6415873610408383276
+    second: Guardia muerto-Sheet_31
   - first:
-      213: -731405305954208795
-    second: Dos randoms-Sheet_32
+      213: 7480635007759375561
+    second: Guardia muerto-Sheet_32
   - first:
-      213: 6946685299704392327
-    second: Dos randoms-Sheet_33
+      213: 4851343051629910482
+    second: Guardia muerto-Sheet_33
   - first:
-      213: 8690769264921342893
-    second: Dos randoms-Sheet_34
-  - first:
-      213: 5552780975935839105
-    second: Dos randoms-Sheet_35
+      213: 3152843567266976566
+    second: Guardia muerto-Sheet_34
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -142,7 +139,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -156,7 +153,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -182,7 +179,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -203,30 +200,83 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Dos randoms-Sheet_0
+      name: Guardia muerto-Sheet_0
       rect:
         serializedVersion: 2
-        x: 30
+        x: 12
+        y: 5
+        width: 23
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fab28fcba75b5640800000000000000
+      internalID: 5069742200968100595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardia muerto-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 5
+        width: 23
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c7a0d3c3594fcc0800000000000000
+      internalID: -3678150909700178875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardia muerto-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 5
+        width: 14
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67a70cf87808bf90800000000000000
+      internalID: -6937785910246791314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardia muerto-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 163
         y: 5
         width: 22
-        height: 67
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -235,20 +285,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 06bb772f2010ccae0800000000000000
-      internalID: -1527845061415945376
+      spriteID: 93e264f6caa1f9550800000000000000
+      internalID: 6169679342424436281
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_1
+      name: Guardia muerto-Sheet_4
       rect:
         serializedVersion: 2
-        x: 61
+        x: 213
         y: 5
         width: 22
-        height: 63
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -257,20 +307,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 89ff8ada8aabbc4f0800000000000000
-      internalID: -807346474552066152
+      spriteID: 5bd1d7b7cd6cced60800000000000000
+      internalID: 7920924494904761781
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_2
+      name: Guardia muerto-Sheet_5
       rect:
         serializedVersion: 2
-        x: 130
+        x: 252
         y: 5
-        width: 27
-        height: 65
+        width: 35
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -279,20 +329,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fe64da7f828e357b0800000000000000
-      internalID: -5236586679050090769
+      spriteID: ba238fa4a3bd2dd00800000000000000
+      internalID: 996099511014666923
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_3
+      name: Guardia muerto-Sheet_6
       rect:
         serializedVersion: 2
-        x: 161
+        x: 302
         y: 5
-        width: 22
-        height: 63
+        width: 35
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -301,20 +351,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 20e2314c51445e5e0800000000000000
-      internalID: -1881022409082720766
+      spriteID: 0a22aebea93cd2370800000000000000
+      internalID: 8299504758464062112
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_4
+      name: Guardia muerto-Sheet_7
       rect:
         serializedVersion: 2
-        x: 230
+        x: 364
         y: 5
-        width: 29
-        height: 61
+        width: 20
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -323,20 +373,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9533bec3943759f70800000000000000
-      internalID: 9193380972738589529
+      spriteID: 03df799c2af0db5e0800000000000000
+      internalID: -1892339076584440528
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_5
+      name: Guardia muerto-Sheet_8
       rect:
         serializedVersion: 2
-        x: 261
+        x: 414
         y: 5
-        width: 22
-        height: 63
+        width: 20
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -345,20 +395,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 66590b25778164320800000000000000
-      internalID: 2541745940464702822
+      spriteID: 8f8fe6dfb777f1f50800000000000000
+      internalID: 6854328532297775352
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_6
+      name: Guardia muerto-Sheet_9
       rect:
         serializedVersion: 2
-        x: 330
+        x: 464
         y: 5
-        width: 27
-        height: 65
+        width: 20
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -367,20 +417,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6ccaa5b66be120930800000000000000
-      internalID: 4107879578949299398
+      spriteID: ab5150ac992a584a0800000000000000
+      internalID: -6591683698183825990
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_7
+      name: Guardia muerto-Sheet_10
       rect:
         serializedVersion: 2
-        x: 361
+        x: 514
         y: 5
-        width: 22
-        height: 63
+        width: 20
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -389,20 +439,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9b30a580f166e4df0800000000000000
-      internalID: -194105450460216391
+      spriteID: 23493fd0d41fac150800000000000000
+      internalID: 5893788375616558130
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_8
+      name: Guardia muerto-Sheet_11
       rect:
         serializedVersion: 2
-        x: 430
+        x: 564
         y: 5
-        width: 22
-        height: 67
+        width: 20
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -411,20 +461,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 975c86315f6ee0f40800000000000000
-      internalID: 5696744518937265529
+      spriteID: 2baaa82699d621a60800000000000000
+      internalID: 7643292023151831730
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_9
+      name: Guardia muerto-Sheet_12
       rect:
         serializedVersion: 2
-        x: 461
+        x: 614
         y: 5
-        width: 22
-        height: 63
+        width: 20
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -433,20 +483,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8fe4d931d5fca6b10800000000000000
-      internalID: 1975619385223368440
+      spriteID: 3958f596ab71403f0800000000000000
+      internalID: -935596733186996845
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_10
+      name: Guardia muerto-Sheet_13
       rect:
         serializedVersion: 2
-        x: 530
+        x: 664
         y: 5
-        width: 27
-        height: 65
+        width: 20
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -455,20 +505,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 86eb309430b8c8740800000000000000
-      internalID: 5155648519658520168
+      spriteID: 4b3c47109afc069c0800000000000000
+      internalID: -3935917749540961356
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_11
+      name: Guardia muerto-Sheet_14
       rect:
         serializedVersion: 2
-        x: 561
+        x: 714
         y: 5
-        width: 22
-        height: 63
+        width: 20
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -477,20 +527,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e9036972f50fc28c0800000000000000
-      internalID: -4022576075671981922
+      spriteID: 2f41e0bce675e6a60800000000000000
+      internalID: 7669163348823250162
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_12
+      name: Guardia muerto-Sheet_15
       rect:
         serializedVersion: 2
-        x: 630
+        x: 764
         y: 5
-        width: 29
-        height: 61
+        width: 20
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -499,20 +549,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 74a8282c887261a30800000000000000
-      internalID: 4185576372019825223
+      spriteID: 87289854b57f86da0800000000000000
+      internalID: -5951234936189386120
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_13
+      name: Guardia muerto-Sheet_16
       rect:
         serializedVersion: 2
-        x: 661
+        x: 814
         y: 5
-        width: 22
-        height: 63
+        width: 20
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -521,20 +571,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6be5878c80ef93750800000000000000
-      internalID: 6285334068648763062
+      spriteID: 9b2ea4017a5f9ac40800000000000000
+      internalID: 5524216515828310713
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_14
+      name: Guardia muerto-Sheet_17
       rect:
         serializedVersion: 2
-        x: 730
+        x: 864
         y: 5
-        width: 27
-        height: 65
+        width: 20
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -543,20 +593,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b0c9d4ed93f33c660800000000000000
-      internalID: 7404831730102541323
+      spriteID: f2415ec5408a38260800000000000000
+      internalID: 7098702174357885999
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_15
+      name: Guardia muerto-Sheet_18
       rect:
         serializedVersion: 2
-        x: 761
+        x: 914
         y: 5
-        width: 22
-        height: 63
+        width: 20
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -565,20 +615,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a63473de7245ea330800000000000000
-      internalID: 3724006472342258538
+      spriteID: 389f3e0d17cbe1450800000000000000
+      internalID: 6061489345509194115
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_16
+      name: Guardia muerto-Sheet_19
       rect:
         serializedVersion: 2
-        x: 830
+        x: 964
         y: 5
-        width: 22
-        height: 67
+        width: 20
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -587,20 +637,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e6f8b6353051b6b30800000000000000
-      internalID: 4281538974774431598
+      spriteID: 1c442be4e0f40d4e0800000000000000
+      internalID: -1958978915037723455
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_17
+      name: Guardia muerto-Sheet_20
       rect:
         serializedVersion: 2
-        x: 861
+        x: 1014
         y: 5
-        width: 22
-        height: 63
+        width: 20
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -609,20 +659,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 881a8c90d37f69140800000000000000
-      internalID: 4726236700501123464
+      spriteID: 0c9f0161adb60aa00800000000000000
+      internalID: 765730521070238144
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_18
+      name: Guardia muerto-Sheet_21
       rect:
         serializedVersion: 2
-        x: 930
+        x: 1064
         y: 5
-        width: 27
-        height: 65
+        width: 20
+        height: 66
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -631,20 +681,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1dabe544441d04920800000000000000
-      internalID: 2972605845199567569
+      spriteID: 139fe6bd6c1b9ede0800000000000000
+      internalID: -1303315149503923919
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_19
+      name: Guardia muerto-Sheet_22
       rect:
         serializedVersion: 2
-        x: 961
+        x: 1114
         y: 5
-        width: 22
-        height: 63
+        width: 20
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -653,20 +703,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 38f97bd2d4e02a2a0800000000000000
-      internalID: -6727799168695820413
+      spriteID: 8782976644945f860800000000000000
+      internalID: 7563031707364436088
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_20
+      name: Guardia muerto-Sheet_23
       rect:
         serializedVersion: 2
-        x: 1030
+        x: 1164
         y: 5
-        width: 29
-        height: 61
+        width: 20
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -675,20 +725,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 011d90d2614ad8bc0800000000000000
-      internalID: -3779184097142124272
+      spriteID: d0b9f31d2e15c1a70800000000000000
+      internalID: 8798997806590171917
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_21
+      name: Guardia muerto-Sheet_24
       rect:
         serializedVersion: 2
-        x: 1061
+        x: 1203
         y: 5
-        width: 22
-        height: 63
+        width: 31
+        height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -697,20 +747,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fe6f3f696a0b3fbc0800000000000000
-      internalID: -3750459835125860625
+      spriteID: ea68f66c840724380800000000000000
+      internalID: -8988498448408934738
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_22
+      name: Guardia muerto-Sheet_25
       rect:
         serializedVersion: 2
-        x: 1130
+        x: 1253
         y: 5
-        width: 27
-        height: 65
+        width: 31
+        height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -719,20 +769,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1529ba5d3eab18d80800000000000000
-      internalID: -8250107554660904367
+      spriteID: fb8e83a79e6e910d0800000000000000
+      internalID: -3451473748950456129
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_23
+      name: Guardia muerto-Sheet_26
       rect:
         serializedVersion: 2
-        x: 1161
+        x: 1303
         y: 5
-        width: 22
-        height: 63
+        width: 31
+        height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -741,20 +791,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a7e07e3acafcdd760800000000000000
-      internalID: 7484366496150785658
+      spriteID: 37a3763c426163860800000000000000
+      internalID: 7509213775839836787
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_24
+      name: Guardia muerto-Sheet_27
       rect:
         serializedVersion: 2
-        x: 1230
+        x: 1353
         y: 5
-        width: 22
-        height: 67
+        width: 31
+        height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -763,20 +813,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a3bcea7c205db5670800000000000000
-      internalID: 8528644527272938298
+      spriteID: e097c4fcdf7670c10800000000000000
+      internalID: 2019697297701239054
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_25
+      name: Guardia muerto-Sheet_28
       rect:
         serializedVersion: 2
-        x: 1261
+        x: 1403
         y: 5
-        width: 22
-        height: 63
+        width: 32
+        height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -785,20 +835,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2a36880e2d1bb8920800000000000000
-      internalID: 2993681896586109858
+      spriteID: 5e0777bf8b1ae35f0800000000000000
+      internalID: -775004269996183323
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_26
+      name: Guardia muerto-Sheet_29
       rect:
         serializedVersion: 2
-        x: 1330
+        x: 1453
         y: 5
-        width: 22
-        height: 67
+        width: 32
+        height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -807,20 +857,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e6dbcfa39d83c0900800000000000000
-      internalID: 651958551710580078
+      spriteID: 0c20d0591ef5518c0800000000000000
+      internalID: -4029208869140102464
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_27
+      name: Guardia muerto-Sheet_30
       rect:
         serializedVersion: 2
-        x: 1361
+        x: 1503
         y: 5
-        width: 22
-        height: 63
+        width: 31
+        height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -829,20 +879,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 26721d9ae67bcb290800000000000000
-      internalID: -7873216362627127454
+      spriteID: e74344e3bb84853c0800000000000000
+      internalID: -4370663469322324866
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_28
+      name: Guardia muerto-Sheet_31
       rect:
         serializedVersion: 2
-        x: 1430
+        x: 1553
         y: 5
-        width: 22
-        height: 67
+        width: 31
+        height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -851,20 +901,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a592110139cf161a0800000000000000
-      internalID: -6817890652302268070
+      spriteID: c23d1305e03c90950800000000000000
+      internalID: 6415873610408383276
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_29
+      name: Guardia muerto-Sheet_32
       rect:
         serializedVersion: 2
-        x: 1461
-        y: 5
-        width: 22
-        height: 63
+        x: 1603
+        y: 1
+        width: 48
+        height: 17
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -873,20 +923,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f369842c9fddbaf60800000000000000
-      internalID: 8046769224003655231
+      spriteID: 9cc59dbc7ed80d760800000000000000
+      internalID: 7480635007759375561
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_30
+      name: Guardia muerto-Sheet_33
       rect:
         serializedVersion: 2
-        x: 1530
-        y: 5
-        width: 22
-        height: 67
+        x: 1653
+        y: 1
+        width: 48
+        height: 17
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -895,20 +945,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: adf79aba18e4dc9b0800000000000000
-      internalID: -5058300487629439014
+      spriteID: 2d9d5fb4dce635340800000000000000
+      internalID: 4851343051629910482
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dos randoms-Sheet_31
+      name: Guardia muerto-Sheet_34
       rect:
         serializedVersion: 2
-        x: 1561
-        y: 5
-        width: 22
-        height: 63
+        x: 1703
+        y: 1
+        width: 47
+        height: 17
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -917,96 +967,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f94150fe93f231070800000000000000
-      internalID: 8075850482675160223
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dos randoms-Sheet_32
-      rect:
-        serializedVersion: 2
-        x: 1630
-        y: 5
-        width: 22
-        height: 67
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5e373c7dfb689d5f0800000000000000
-      internalID: -731405305954208795
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dos randoms-Sheet_33
-      rect:
-        serializedVersion: 2
-        x: 1661
-        y: 5
-        width: 22
-        height: 63
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 78aee479975976060800000000000000
-      internalID: 6946685299704392327
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dos randoms-Sheet_34
-      rect:
-        serializedVersion: 2
-        x: 1730
-        y: 5
-        width: 22
-        height: 67
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: da3f48cc990db9870800000000000000
-      internalID: 8690769264921342893
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dos randoms-Sheet_35
-      rect:
-        serializedVersion: 2
-        x: 1761
-        y: 5
-        width: 22
-        height: 63
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 18bd332b0e07f0d40800000000000000
-      internalID: 5552780975935839105
+      spriteID: 633d25b158621cb20800000000000000
+      internalID: 3152843567266976566
       vertices: []
       indices: 
       edges: []
@@ -1025,42 +987,41 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Dos randoms-Sheet_0: -1527845061415945376
-      Dos randoms-Sheet_1: -807346474552066152
-      Dos randoms-Sheet_10: 5155648519658520168
-      Dos randoms-Sheet_11: -4022576075671981922
-      Dos randoms-Sheet_12: 4185576372019825223
-      Dos randoms-Sheet_13: 6285334068648763062
-      Dos randoms-Sheet_14: 7404831730102541323
-      Dos randoms-Sheet_15: 3724006472342258538
-      Dos randoms-Sheet_16: 4281538974774431598
-      Dos randoms-Sheet_17: 4726236700501123464
-      Dos randoms-Sheet_18: 2972605845199567569
-      Dos randoms-Sheet_19: -6727799168695820413
-      Dos randoms-Sheet_2: -5236586679050090769
-      Dos randoms-Sheet_20: -3779184097142124272
-      Dos randoms-Sheet_21: -3750459835125860625
-      Dos randoms-Sheet_22: -8250107554660904367
-      Dos randoms-Sheet_23: 7484366496150785658
-      Dos randoms-Sheet_24: 8528644527272938298
-      Dos randoms-Sheet_25: 2993681896586109858
-      Dos randoms-Sheet_26: 651958551710580078
-      Dos randoms-Sheet_27: -7873216362627127454
-      Dos randoms-Sheet_28: -6817890652302268070
-      Dos randoms-Sheet_29: 8046769224003655231
-      Dos randoms-Sheet_3: -1881022409082720766
-      Dos randoms-Sheet_30: -5058300487629439014
-      Dos randoms-Sheet_31: 8075850482675160223
-      Dos randoms-Sheet_32: -731405305954208795
-      Dos randoms-Sheet_33: 6946685299704392327
-      Dos randoms-Sheet_34: 8690769264921342893
-      Dos randoms-Sheet_35: 5552780975935839105
-      Dos randoms-Sheet_4: 9193380972738589529
-      Dos randoms-Sheet_5: 2541745940464702822
-      Dos randoms-Sheet_6: 4107879578949299398
-      Dos randoms-Sheet_7: -194105450460216391
-      Dos randoms-Sheet_8: 5696744518937265529
-      Dos randoms-Sheet_9: 1975619385223368440
+      Guardia muerto-Sheet_0: 5069742200968100595
+      Guardia muerto-Sheet_1: -3678150909700178875
+      Guardia muerto-Sheet_10: 5893788375616558130
+      Guardia muerto-Sheet_11: 7643292023151831730
+      Guardia muerto-Sheet_12: -935596733186996845
+      Guardia muerto-Sheet_13: -3935917749540961356
+      Guardia muerto-Sheet_14: 7669163348823250162
+      Guardia muerto-Sheet_15: -5951234936189386120
+      Guardia muerto-Sheet_16: 5524216515828310713
+      Guardia muerto-Sheet_17: 7098702174357885999
+      Guardia muerto-Sheet_18: 6061489345509194115
+      Guardia muerto-Sheet_19: -1958978915037723455
+      Guardia muerto-Sheet_2: -6937785910246791314
+      Guardia muerto-Sheet_20: 765730521070238144
+      Guardia muerto-Sheet_21: -1303315149503923919
+      Guardia muerto-Sheet_22: 7563031707364436088
+      Guardia muerto-Sheet_23: 8798997806590171917
+      Guardia muerto-Sheet_24: -8988498448408934738
+      Guardia muerto-Sheet_25: -3451473748950456129
+      Guardia muerto-Sheet_26: 7509213775839836787
+      Guardia muerto-Sheet_27: 2019697297701239054
+      Guardia muerto-Sheet_28: -775004269996183323
+      Guardia muerto-Sheet_29: -4029208869140102464
+      Guardia muerto-Sheet_3: 6169679342424436281
+      Guardia muerto-Sheet_30: -4370663469322324866
+      Guardia muerto-Sheet_31: 6415873610408383276
+      Guardia muerto-Sheet_32: 7480635007759375561
+      Guardia muerto-Sheet_33: 4851343051629910482
+      Guardia muerto-Sheet_34: 3152843567266976566
+      Guardia muerto-Sheet_4: 7920924494904761781
+      Guardia muerto-Sheet_5: 996099511014666923
+      Guardia muerto-Sheet_6: 8299504758464062112
+      Guardia muerto-Sheet_7: -1892339076584440528
+      Guardia muerto-Sheet_8: 6854328532297775352
+      Guardia muerto-Sheet_9: -6591683698183825990
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

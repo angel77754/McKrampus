@@ -1,0 +1,1890 @@
+fileFormatVersion: 2
+guid: adcc632626c05944d98250b20be7c9e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2804369763473703043
+    second: "Maniqu\xED con arma-Sheet_0"
+  - first:
+      213: -3568118514681689668
+    second: "Maniqu\xED con arma-Sheet_1"
+  - first:
+      213: -3174123417872736213
+    second: "Maniqu\xED con arma-Sheet_2"
+  - first:
+      213: 3829181868284104685
+    second: "Maniqu\xED con arma-Sheet_3"
+  - first:
+      213: -5208151036992002698
+    second: "Maniqu\xED con arma-Sheet_4"
+  - first:
+      213: -2062830920558870148
+    second: "Maniqu\xED con arma-Sheet_5"
+  - first:
+      213: -659268978017529772
+    second: "Maniqu\xED con arma-Sheet_6"
+  - first:
+      213: 4794141821873370397
+    second: "Maniqu\xED con arma-Sheet_7"
+  - first:
+      213: 896634767608571772
+    second: "Maniqu\xED con arma-Sheet_8"
+  - first:
+      213: -507420819481634950
+    second: "Maniqu\xED con arma-Sheet_9"
+  - first:
+      213: -7478322957393133293
+    second: "Maniqu\xED con arma-Sheet_10"
+  - first:
+      213: -3694619758238719107
+    second: "Maniqu\xED con arma-Sheet_11"
+  - first:
+      213: -574151894619641978
+    second: "Maniqu\xED con arma-Sheet_12"
+  - first:
+      213: -6248736026072536607
+    second: "Maniqu\xED con arma-Sheet_13"
+  - first:
+      213: -2872829964091361507
+    second: "Maniqu\xED con arma-Sheet_14"
+  - first:
+      213: 2696071809639076279
+    second: "Maniqu\xED con arma-Sheet_15"
+  - first:
+      213: 3283753177153920308
+    second: "Maniqu\xED con arma-Sheet_16"
+  - first:
+      213: 6170349745293508460
+    second: "Maniqu\xED con arma-Sheet_17"
+  - first:
+      213: 3300240976454446578
+    second: "Maniqu\xED con arma-Sheet_18"
+  - first:
+      213: 4719714123471130529
+    second: "Maniqu\xED con arma-Sheet_19"
+  - first:
+      213: 3082833302012199409
+    second: "Maniqu\xED con arma-Sheet_20"
+  - first:
+      213: -3225437683110474103
+    second: "Maniqu\xED con arma-Sheet_21"
+  - first:
+      213: 6935964995437702806
+    second: "Maniqu\xED con arma-Sheet_22"
+  - first:
+      213: -5828959484665387636
+    second: "Maniqu\xED con arma-Sheet_23"
+  - first:
+      213: -1454234034446803293
+    second: "Maniqu\xED con arma-Sheet_24"
+  - first:
+      213: 6310260074184812483
+    second: "Maniqu\xED con arma-Sheet_25"
+  - first:
+      213: -7329013090287725359
+    second: "Maniqu\xED con arma-Sheet_26"
+  - first:
+      213: -2838182085601913412
+    second: "Maniqu\xED con arma-Sheet_27"
+  - first:
+      213: 7622180212925085844
+    second: "Maniqu\xED con arma-Sheet_28"
+  - first:
+      213: -5088940413835442594
+    second: "Maniqu\xED con arma-Sheet_29"
+  - first:
+      213: -6433606732231119719
+    second: "Maniqu\xED con arma-Sheet_30"
+  - first:
+      213: 6692825177204109096
+    second: "Maniqu\xED con arma-Sheet_31"
+  - first:
+      213: -728802733153407200
+    second: "Maniqu\xED con arma-Sheet_32"
+  - first:
+      213: -2619091055454454260
+    second: "Maniqu\xED con arma-Sheet_33"
+  - first:
+      213: -2364931039370165113
+    second: "Maniqu\xED con arma-Sheet_34"
+  - first:
+      213: 6611194153552861956
+    second: "Maniqu\xED con arma-Sheet_35"
+  - first:
+      213: 5746501189433741932
+    second: "Maniqu\xED con arma-Sheet_36"
+  - first:
+      213: 1615272121608390642
+    second: "Maniqu\xED con arma-Sheet_37"
+  - first:
+      213: -6712516421079190130
+    second: "Maniqu\xED con arma-Sheet_38"
+  - first:
+      213: -3502340805877511011
+    second: "Maniqu\xED con arma-Sheet_39"
+  - first:
+      213: -7578510294371117855
+    second: "Maniqu\xED con arma-Sheet_40"
+  - first:
+      213: 1395565744511830144
+    second: "Maniqu\xED con arma-Sheet_41"
+  - first:
+      213: 1351532720550577113
+    second: "Maniqu\xED con arma-Sheet_42"
+  - first:
+      213: 2184064619935952028
+    second: "Maniqu\xED con arma-Sheet_43"
+  - first:
+      213: -4657518297340719725
+    second: "Maniqu\xED con arma-Sheet_44"
+  - first:
+      213: -1335605457484682837
+    second: "Maniqu\xED con arma-Sheet_45"
+  - first:
+      213: -2999774687865900829
+    second: "Maniqu\xED con arma-Sheet_46"
+  - first:
+      213: -5608193733547338465
+    second: "Maniqu\xED con arma-Sheet_47"
+  - first:
+      213: -7339220070775323983
+    second: "Maniqu\xED con arma-Sheet_48"
+  - first:
+      213: 4042082800640620581
+    second: "Maniqu\xED con arma-Sheet_49"
+  - first:
+      213: -6668569059958983256
+    second: "Maniqu\xED con arma-Sheet_50"
+  - first:
+      213: 2569544014109097062
+    second: "Maniqu\xED con arma-Sheet_51"
+  - first:
+      213: 20140880392350602
+    second: "Maniqu\xED con arma-Sheet_52"
+  - first:
+      213: -4420486840616781108
+    second: "Maniqu\xED con arma-Sheet_53"
+  - first:
+      213: 6950699161205686657
+    second: "Maniqu\xED con arma-Sheet_54"
+  - first:
+      213: -9002268672427496603
+    second: "Maniqu\xED con arma-Sheet_55"
+  - first:
+      213: 4456705158205276629
+    second: "Maniqu\xED con arma-Sheet_56"
+  - first:
+      213: 2397501531964460630
+    second: "Maniqu\xED con arma-Sheet_57"
+  - first:
+      213: -7282505067805964312
+    second: "Maniqu\xED con arma-Sheet_58"
+  - first:
+      213: -7886269489995909377
+    second: "Maniqu\xED con arma-Sheet_59"
+  - first:
+      213: -5506039108106014857
+    second: "Maniqu\xED con arma-Sheet_60"
+  - first:
+      213: -7867584313209357628
+    second: "Maniqu\xED con arma-Sheet_61"
+  - first:
+      213: 1943306777316101668
+    second: "Maniqu\xED con arma-Sheet_62"
+  - first:
+      213: 140204685398841030
+    second: "Maniqu\xED con arma-Sheet_63"
+  - first:
+      213: 8322663898074268147
+    second: "Maniqu\xED con arma-Sheet_64"
+  - first:
+      213: -3993702948900784294
+    second: "Maniqu\xED con arma-Sheet_65"
+  - first:
+      213: 3238920163667984940
+    second: "Maniqu\xED con arma-Sheet_66"
+  - first:
+      213: 1144313166210999924
+    second: "Maniqu\xED con arma-Sheet_67"
+  - first:
+      213: 8765014806175396822
+    second: "Maniqu\xED con arma-Sheet_68"
+  - first:
+      213: -4332810257231472436
+    second: "Maniqu\xED con arma-Sheet_69"
+  - first:
+      213: -8279466856985596044
+    second: "Maniqu\xED con arma-Sheet_70"
+  - first:
+      213: -3071515441060614577
+    second: "Maniqu\xED con arma-Sheet_71"
+  - first:
+      213: -7010234384869668307
+    second: "Maniqu\xED con arma-Sheet_72"
+  - first:
+      213: 5480420859710815804
+    second: "Maniqu\xED con arma-Sheet_73"
+  - first:
+      213: -7214015905771740530
+    second: "Maniqu\xED con arma-Sheet_74"
+  - first:
+      213: 5887729717599013640
+    second: "Maniqu\xED con arma-Sheet_75"
+  - first:
+      213: -1627954426191710527
+    second: "Maniqu\xED con arma-Sheet_76"
+  - first:
+      213: -8718485678145006102
+    second: "Maniqu\xED con arma-Sheet_77"
+  - first:
+      213: 2525881476956625347
+    second: "Maniqu\xED con arma-Sheet_78"
+  - first:
+      213: 7139397387862158811
+    second: "Maniqu\xED con arma-Sheet_79"
+  - first:
+      213: -3984105331420578290
+    second: "Maniqu\xED con arma-Sheet_80"
+  - first:
+      213: -997149734795709318
+    second: "Maniqu\xED con arma-Sheet_81"
+  - first:
+      213: -4367083977354207180
+    second: "Maniqu\xED con arma-Sheet_82"
+  - first:
+      213: 2707779950478623891
+    second: "Maniqu\xED con arma-Sheet_83"
+  - first:
+      213: -2358792323103591177
+    second: "Maniqu\xED con arma-Sheet_84"
+  - first:
+      213: -1776658292380287803
+    second: "Maniqu\xED con arma-Sheet_85"
+  - first:
+      213: -1135944699680693220
+    second: "Maniqu\xED con arma-Sheet_86"
+  - first:
+      213: -1310155745741552095
+    second: "Maniqu\xED con arma-Sheet_87"
+  - first:
+      213: 207223612243152432
+    second: "Maniqu\xED con arma-Sheet_88"
+  - first:
+      213: -3802520562966027858
+    second: "Maniqu\xED con arma-Sheet_89"
+  - first:
+      213: 2592284819585952693
+    second: "Maniqu\xED con arma-Sheet_90"
+  - first:
+      213: -5506727305042133343
+    second: "Maniqu\xED con arma-Sheet_91"
+  - first:
+      213: 5321129644479421716
+    second: "Maniqu\xED con arma-Sheet_92"
+  - first:
+      213: -4450342649003417210
+    second: "Maniqu\xED con arma-Sheet_93"
+  - first:
+      213: -1520727897896457482
+    second: "Maniqu\xED con arma-Sheet_94"
+  - first:
+      213: -2563665080816979515
+    second: "Maniqu\xED con arma-Sheet_95"
+  - first:
+      213: 3483422616548506359
+    second: "Maniqu\xED con arma-Sheet_96"
+  - first:
+      213: 9080178569104064052
+    second: "Maniqu\xED con arma-Sheet_97"
+  - first:
+      213: -5279035998934998944
+    second: "Maniqu\xED con arma-Sheet_98"
+  - first:
+      213: -4228899074206217495
+    second: "Maniqu\xED con arma-Sheet_99"
+  - first:
+      213: -7145884280333136221
+    second: "Maniqu\xED con arma-Sheet_100"
+  - first:
+      213: 2060100222939022316
+    second: "Maniqu\xED con arma-Sheet_101"
+  - first:
+      213: 1394535064188949500
+    second: "Maniqu\xED con arma-Sheet_102"
+  - first:
+      213: -2609327016124369687
+    second: "Maniqu\xED con arma-Sheet_103"
+  - first:
+      213: -4670424141253914059
+    second: "Maniqu\xED con arma-Sheet_104"
+  - first:
+      213: -2169301253325499440
+    second: "Maniqu\xED con arma-Sheet_105"
+  - first:
+      213: 1064562394899039782
+    second: "Maniqu\xED con arma-Sheet_106"
+  - first:
+      213: -4152987034744223895
+    second: "Maniqu\xED con arma-Sheet_107"
+  - first:
+      213: -8093473891175373792
+    second: "Maniqu\xED con arma-Sheet_108"
+  - first:
+      213: -4815248489754765895
+    second: "Maniqu\xED con arma-Sheet_109"
+  - first:
+      213: -1201423091629248168
+    second: "Maniqu\xED con arma-Sheet_110"
+  - first:
+      213: 2783957880371096118
+    second: "Maniqu\xED con arma-Sheet_111"
+  - first:
+      213: 2800585582662107084
+    second: "Maniqu\xED con arma-Sheet_112"
+  - first:
+      213: 7651681827930859700
+    second: "Maniqu\xED con arma-Sheet_113"
+  - first:
+      213: -7778437430491805877
+    second: "Maniqu\xED con arma-Sheet_114"
+  - first:
+      213: -4459713159148206081
+    second: "Maniqu\xED con arma-Sheet_115"
+  - first:
+      213: 4691311134633804395
+    second: "Maniqu\xED con arma-Sheet_116"
+  - first:
+      213: 4170770088048616707
+    second: "Maniqu\xED con arma-Sheet_117"
+  - first:
+      213: -8834084219538539771
+    second: "Maniqu\xED con arma-Sheet_118"
+  - first:
+      213: -877736755302088701
+    second: "Maniqu\xED con arma-Sheet_119"
+  - first:
+      213: 6456235230847298288
+    second: "Maniqu\xED con arma-Sheet_120"
+  - first:
+      213: 664921443398242591
+    second: "Maniqu\xED con arma-Sheet_121"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 26
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38042b2117f1be620800000000000000
+      internalID: 2804369763473703043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_1"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb947e79d1f7b7ec0800000000000000
+      internalID: -3568118514681689668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_2"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b206274919f33f3d0800000000000000
+      internalID: -3174123417872736213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_3"
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defc07f0f9cf32530800000000000000
+      internalID: 3829181868284104685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_4"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675628fc93ee8b7b0800000000000000
+      internalID: -5208151036992002698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_5"
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c718564053a5f53e0800000000000000
+      internalID: -2062830920558870148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_6"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45094d18b5ec9d6f0800000000000000
+      internalID: -659268978017529772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_7"
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d153b972696388240800000000000000
+      internalID: 4794141821873370397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_8"
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77e290129c717c00800000000000000
+      internalID: 896634767608571772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_9"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77d82ff37745f8f0800000000000000
+      internalID: -507420819481634950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_10"
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3110fe064e8a73890800000000000000
+      internalID: -7478322957393133293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_11"
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73aa02a7e21abcc0800000000000000
+      internalID: -3694619758238719107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_12"
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6872412d4e33808f0800000000000000
+      internalID: -574151894619641978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_13"
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9a2c601b70849a0800000000000000
+      internalID: -6248736026072536607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_14"
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d177c3a5e58a128d0800000000000000
+      internalID: -2872829964091361507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_15"
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b15b76c60f5a6520800000000000000
+      internalID: 2696071809639076279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_16"
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43dd156dd1c329d20800000000000000
+      internalID: 3283753177153920308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_17"
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f3424c66c71a550800000000000000
+      internalID: 6170349745293508460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_18"
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd61c2ceafcccd20800000000000000
+      internalID: 3300240976454446578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_19"
+      rect:
+        serializedVersion: 2
+        x: 2432
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af04ea3dfacf7140800000000000000
+      internalID: 4719714123471130529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_20"
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f18e2cfd8c68ca20800000000000000
+      internalID: 3082833302012199409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_21"
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e8a0d2481fc33d0800000000000000
+      internalID: -3225437683110474103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_22"
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69eab9f3a6f714060800000000000000
+      internalID: 6935964995437702806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_23"
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85206a5b306b1fa0800000000000000
+      internalID: -5828959484665387636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_24"
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aed38cb9d581dbe0800000000000000
+      internalID: -1454234034446803293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_25"
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7ad12ba1c829750800000000000000
+      internalID: 6310260074184812483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_26"
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d45637dc6d1a4a90800000000000000
+      internalID: -7329013090287725359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_27"
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb512d33e60cc98d0800000000000000
+      internalID: -2838182085601913412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_28"
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4983965058c67c960800000000000000
+      internalID: 7622180212925085844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_29"
+      rect:
+        serializedVersion: 2
+        x: 3712
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56853ee7a37069b0800000000000000
+      internalID: -5088940413835442594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_30"
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c6dc483cc37b6a0800000000000000
+      internalID: -6433606732231119719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_31"
+      rect:
+        serializedVersion: 2
+        x: 3968
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82faa0fd901b1ec50800000000000000
+      internalID: 6692825177204109096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_32"
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fae0b86c5c2e5f0800000000000000
+      internalID: -728802733153407200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_33"
+      rect:
+        serializedVersion: 2
+        x: 4224
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0efb35cf8e17abd0800000000000000
+      internalID: -2619091055454454260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_34"
+      rect:
+        serializedVersion: 2
+        x: 4352
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784cb08efb31e2fd0800000000000000
+      internalID: -2364931039370165113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_35"
+      rect:
+        serializedVersion: 2
+        x: 4480
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b58a71e0eafbb50800000000000000
+      internalID: 6611194153552861956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_36"
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62de81b26cafbf40800000000000000
+      internalID: 5746501189433741932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_37"
+      rect:
+        serializedVersion: 2
+        x: 4736
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f74f00cf699a6610800000000000000
+      internalID: 1615272121608390642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_38"
+      rect:
+        serializedVersion: 2
+        x: 4864
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85399421e958d2a0800000000000000
+      internalID: -6712516421079190130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_39"
+      rect:
+        serializedVersion: 2
+        x: 4992
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cc05fd79f256fc0800000000000000
+      internalID: -3502340805877511011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_40"
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e45e593a09b3d690800000000000000
+      internalID: -7578510294371117855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_41"
+      rect:
+        serializedVersion: 2
+        x: 5248
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088c45e86ab0e5310800000000000000
+      internalID: 1395565744511830144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_42"
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d30cbe39db91c210800000000000000
+      internalID: 1351532720550577113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_43"
+      rect:
+        serializedVersion: 2
+        x: 5504
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ce7cd333b5f4e10800000000000000
+      internalID: 2184064619935952028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_44"
+      rect:
+        serializedVersion: 2
+        x: 5632
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39dcf1009cb2d5fb0800000000000000
+      internalID: -4657518297340719725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_45"
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba96d8aa9e9f67de0800000000000000
+      internalID: -1335605457484682837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_46"
+      rect:
+        serializedVersion: 2
+        x: 5888
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e07b8b90d8ae56d0800000000000000
+      internalID: -2999774687865900829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_47"
+      rect:
+        serializedVersion: 2
+        x: 6016
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15d6584381bb22b0800000000000000
+      internalID: -5608193733547338465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_48"
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b205010b3ad52a90800000000000000
+      internalID: -7339220070775323983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_49"
+      rect:
+        serializedVersion: 2
+        x: 6272
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52876ec24ec581830800000000000000
+      internalID: 4042082800640620581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_50"
+      rect:
+        serializedVersion: 2
+        x: 6400
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5fbf485cb7473a0800000000000000
+      internalID: -6668569059958983256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_51"
+      rect:
+        serializedVersion: 2
+        x: 6528
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c34b3baaad8a320800000000000000
+      internalID: 2569544014109097062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_52"
+      rect:
+        serializedVersion: 2
+        x: 6656
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bef35260e874000800000000000000
+      internalID: 20140880392350602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_53"
+      rect:
+        serializedVersion: 2
+        x: 6784
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca7fb2a3a647a2c0800000000000000
+      internalID: -4420486840616781108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_54"
+      rect:
+        serializedVersion: 2
+        x: 6912
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181454c8f08d57060800000000000000
+      internalID: 6950699161205686657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_55"
+      rect:
+        serializedVersion: 2
+        x: 7040
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56be457a654811380800000000000000
+      internalID: -9002268672427496603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_56"
+      rect:
+        serializedVersion: 2
+        x: 7168
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d10a7f8ab569dd30800000000000000
+      internalID: 4456705158205276629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_57"
+      rect:
+        serializedVersion: 2
+        x: 7296
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e4239d0f2a54120800000000000000
+      internalID: 2397501531964460630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_58"
+      rect:
+        serializedVersion: 2
+        x: 7424
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e78176a9385fea90800000000000000
+      internalID: -7282505067805964312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_59"
+      rect:
+        serializedVersion: 2
+        x: 7552
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6facd9ea75e8290800000000000000
+      internalID: -7886269489995909377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Maniqu\xED con arma-Sheet_60"
+      rect:
+        serializedVersion: 2
+        x: 7680
+        y: 0
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77faee97a9e9693b0800000000000000
+      internalID: -5506039108106014857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5a21f63738a72be4b986ea8ce38c0298
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":61.0,"y":1.0},"gridSpriteSize":{"x":128.0,"y":86.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Maniqu\xED con arma-Sheet_0": 2804369763473703043
+      "Maniqu\xED con arma-Sheet_1": -3568118514681689668
+      "Maniqu\xED con arma-Sheet_10": -7478322957393133293
+      "Maniqu\xED con arma-Sheet_11": -3694619758238719107
+      "Maniqu\xED con arma-Sheet_12": -574151894619641978
+      "Maniqu\xED con arma-Sheet_13": -6248736026072536607
+      "Maniqu\xED con arma-Sheet_14": -2872829964091361507
+      "Maniqu\xED con arma-Sheet_15": 2696071809639076279
+      "Maniqu\xED con arma-Sheet_16": 3283753177153920308
+      "Maniqu\xED con arma-Sheet_17": 6170349745293508460
+      "Maniqu\xED con arma-Sheet_18": 3300240976454446578
+      "Maniqu\xED con arma-Sheet_19": 4719714123471130529
+      "Maniqu\xED con arma-Sheet_2": -3174123417872736213
+      "Maniqu\xED con arma-Sheet_20": 3082833302012199409
+      "Maniqu\xED con arma-Sheet_21": -3225437683110474103
+      "Maniqu\xED con arma-Sheet_22": 6935964995437702806
+      "Maniqu\xED con arma-Sheet_23": -5828959484665387636
+      "Maniqu\xED con arma-Sheet_24": -1454234034446803293
+      "Maniqu\xED con arma-Sheet_25": 6310260074184812483
+      "Maniqu\xED con arma-Sheet_26": -7329013090287725359
+      "Maniqu\xED con arma-Sheet_27": -2838182085601913412
+      "Maniqu\xED con arma-Sheet_28": 7622180212925085844
+      "Maniqu\xED con arma-Sheet_29": -5088940413835442594
+      "Maniqu\xED con arma-Sheet_3": 3829181868284104685
+      "Maniqu\xED con arma-Sheet_30": -6433606732231119719
+      "Maniqu\xED con arma-Sheet_31": 6692825177204109096
+      "Maniqu\xED con arma-Sheet_32": -728802733153407200
+      "Maniqu\xED con arma-Sheet_33": -2619091055454454260
+      "Maniqu\xED con arma-Sheet_34": -2364931039370165113
+      "Maniqu\xED con arma-Sheet_35": 6611194153552861956
+      "Maniqu\xED con arma-Sheet_36": 5746501189433741932
+      "Maniqu\xED con arma-Sheet_37": 1615272121608390642
+      "Maniqu\xED con arma-Sheet_38": -6712516421079190130
+      "Maniqu\xED con arma-Sheet_39": -3502340805877511011
+      "Maniqu\xED con arma-Sheet_4": -5208151036992002698
+      "Maniqu\xED con arma-Sheet_40": -7578510294371117855
+      "Maniqu\xED con arma-Sheet_41": 1395565744511830144
+      "Maniqu\xED con arma-Sheet_42": 1351532720550577113
+      "Maniqu\xED con arma-Sheet_43": 2184064619935952028
+      "Maniqu\xED con arma-Sheet_44": -4657518297340719725
+      "Maniqu\xED con arma-Sheet_45": -1335605457484682837
+      "Maniqu\xED con arma-Sheet_46": -2999774687865900829
+      "Maniqu\xED con arma-Sheet_47": -5608193733547338465
+      "Maniqu\xED con arma-Sheet_48": -7339220070775323983
+      "Maniqu\xED con arma-Sheet_49": 4042082800640620581
+      "Maniqu\xED con arma-Sheet_5": -2062830920558870148
+      "Maniqu\xED con arma-Sheet_50": -6668569059958983256
+      "Maniqu\xED con arma-Sheet_51": 2569544014109097062
+      "Maniqu\xED con arma-Sheet_52": 20140880392350602
+      "Maniqu\xED con arma-Sheet_53": -4420486840616781108
+      "Maniqu\xED con arma-Sheet_54": 6950699161205686657
+      "Maniqu\xED con arma-Sheet_55": -9002268672427496603
+      "Maniqu\xED con arma-Sheet_56": 4456705158205276629
+      "Maniqu\xED con arma-Sheet_57": 2397501531964460630
+      "Maniqu\xED con arma-Sheet_58": -7282505067805964312
+      "Maniqu\xED con arma-Sheet_59": -7886269489995909377
+      "Maniqu\xED con arma-Sheet_6": -659268978017529772
+      "Maniqu\xED con arma-Sheet_60": -5506039108106014857
+      "Maniqu\xED con arma-Sheet_7": 4794141821873370397
+      "Maniqu\xED con arma-Sheet_8": 896634767608571772
+      "Maniqu\xED con arma-Sheet_9": -507420819481634950
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
