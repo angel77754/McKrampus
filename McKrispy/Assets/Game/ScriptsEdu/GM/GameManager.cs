@@ -115,8 +115,12 @@ public class GameManager : MonoBehaviour
     }
     IEnumerator ChangeLevel()
     {
-        yield return new WaitForSeconds(6f);
+        yield return new WaitForSeconds(2f);
         currentLevelIndex++;
+        if (SceneManager.GetActiveScene().name == "PressStart")
+        {
+            currentLevelIndex = 0;
+        }
 
         if (currentLevelIndex >= levels.Count)
         {
@@ -140,7 +144,7 @@ public class GameManager : MonoBehaviour
 
             levels = remainingLevels;
         }
-
+        Debug.Log(currentLevelIndex);
         SceneChange(levels[currentLevelIndex].sceneName);
     }
     public void Transitioning()
