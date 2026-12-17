@@ -1,0 +1,834 @@
+fileFormatVersion: 2
+guid: 2a68810420a8bd64f98729321a3ba0fe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2687098294877017642
+    second: Elfo_Idle_Palo-Sheet_0
+  - first:
+      213: -5238376111266572390
+    second: Elfo_Idle_Palo-Sheet_1
+  - first:
+      213: 3410343620023538918
+    second: Elfo_Idle_Palo-Sheet_2
+  - first:
+      213: -2095908262654483900
+    second: Elfo_Idle_Palo-Sheet_3
+  - first:
+      213: 3551033676468666872
+    second: Elfo_Idle_Palo-Sheet_4
+  - first:
+      213: -8130359573998624789
+    second: Elfo_Idle_Palo-Sheet_5
+  - first:
+      213: 2987566431297022590
+    second: Elfo_Idle_Palo-Sheet_6
+  - first:
+      213: -7780284047956258511
+    second: Elfo_Idle_Palo-Sheet_7
+  - first:
+      213: 7881685204095557584
+    second: Elfo_Idle_Palo-Sheet_8
+  - first:
+      213: 1163170385001897572
+    second: Elfo_Idle_Palo-Sheet_9
+  - first:
+      213: -8010225220415573988
+    second: Elfo_Idle_Palo-Sheet_10
+  - first:
+      213: -9105580227523684098
+    second: Elfo_Idle_Palo-Sheet_11
+  - first:
+      213: 8874465080317510491
+    second: Elfo_Idle_Palo-Sheet_12
+  - first:
+      213: -3816705829076571585
+    second: Elfo_Idle_Palo-Sheet_13
+  - first:
+      213: 4356173233541293959
+    second: Elfo_Idle_Palo-Sheet_14
+  - first:
+      213: -935143180394892507
+    second: Elfo_Idle_Palo-Sheet_15
+  - first:
+      213: 2382088398165051198
+    second: Elfo_Idle_Palo-Sheet_16
+  - first:
+      213: 4021901496030537426
+    second: Elfo_Idle_Palo-Sheet_17
+  - first:
+      213: -3387375899960139018
+    second: Elfo_Idle_Palo-Sheet_18
+  - first:
+      213: 7912802662043061482
+    second: Elfo_Idle_Palo-Sheet_19
+  - first:
+      213: -1894381376791267208
+    second: Elfo_Idle_Palo-Sheet_20
+  - first:
+      213: -14045120607162676
+    second: Elfo_Idle_Palo-Sheet_21
+  - first:
+      213: 1871311165620820563
+    second: Elfo_Idle_Palo-Sheet_22
+  - first:
+      213: -8890940935537795979
+    second: Elfo_Idle_Palo-Sheet_23
+  - first:
+      213: 4343458035645492152
+    second: Elfo_Idle_Palo-Sheet_24
+  - first:
+      213: 7919862655154544385
+    second: Elfo_Idle_Palo-Sheet_25
+  - first:
+      213: 5646962827850341335
+    second: Elfo_Idle_Palo-Sheet_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26d3be89ad7a4520800000000000000
+      internalID: 2687098294877017642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 0
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9750105eac8d47b0800000000000000
+      internalID: -5238376111266572390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 0
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4d5812479f35f20800000000000000
+      internalID: 3410343620023538918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 0
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4426caa2a86d9e2e0800000000000000
+      internalID: -2095908262654483900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f14d57805ec74130800000000000000
+      internalID: 3551033676468666872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef9d9f3b092b2f80800000000000000
+      internalID: -8130359573998624789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a275827d7f57920800000000000000
+      internalID: 2987566431297022590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131dded41e0e60490800000000000000
+      internalID: -7780284047956258511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 0
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df51952fee516d60800000000000000
+      internalID: 7881685204095557584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 0
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46eda4b6d49642010800000000000000
+      internalID: 1163170385001897572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 0
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10314e1a96f5d090800000000000000
+      internalID: -8010225220415573988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 0
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef851a8c60b72a180800000000000000
+      internalID: -9105580227523684098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b530febb8fe682b70800000000000000
+      internalID: 8874465080317510491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a6abd2546580bc0800000000000000
+      internalID: -3816705829076571585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7872b45d97c347c30800000000000000
+      internalID: 4356173233541293959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523fe666b34b503f0800000000000000
+      internalID: -935143180394892507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37053cf6c0ee0120800000000000000
+      internalID: 2382088398165051198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d623880a1aa0d730800000000000000
+      internalID: 4021901496030537426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2282ae09f9df0d0800000000000000
+      internalID: -3387375899960139018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec87d8e81cefcd60800000000000000
+      internalID: 7912802662043061482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878bd37bc2ec5b5e0800000000000000
+      internalID: -1894381376791267208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccee167890a1ecff0800000000000000
+      internalID: -14045120607162676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a1d0b279b38f910800000000000000
+      internalID: 1871311165620820563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 0
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c5a4a43580d9480800000000000000
+      internalID: -8890940935537795979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb277f1210174c30800000000000000
+      internalID: 4343458035645492152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f5e56af1109ed60800000000000000
+      internalID: 7919862655154544385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elfo_Idle_Palo-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 0
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbdad5e5ca0e5e40800000000000000
+      internalID: 5646962827850341335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Elfo_Idle_Palo-Sheet_0: 2687098294877017642
+      Elfo_Idle_Palo-Sheet_1: -5238376111266572390
+      Elfo_Idle_Palo-Sheet_10: -8010225220415573988
+      Elfo_Idle_Palo-Sheet_11: -9105580227523684098
+      Elfo_Idle_Palo-Sheet_12: 8874465080317510491
+      Elfo_Idle_Palo-Sheet_13: -3816705829076571585
+      Elfo_Idle_Palo-Sheet_14: 4356173233541293959
+      Elfo_Idle_Palo-Sheet_15: -935143180394892507
+      Elfo_Idle_Palo-Sheet_16: 2382088398165051198
+      Elfo_Idle_Palo-Sheet_17: 4021901496030537426
+      Elfo_Idle_Palo-Sheet_18: -3387375899960139018
+      Elfo_Idle_Palo-Sheet_19: 7912802662043061482
+      Elfo_Idle_Palo-Sheet_2: 3410343620023538918
+      Elfo_Idle_Palo-Sheet_20: -1894381376791267208
+      Elfo_Idle_Palo-Sheet_21: -14045120607162676
+      Elfo_Idle_Palo-Sheet_22: 1871311165620820563
+      Elfo_Idle_Palo-Sheet_23: -8890940935537795979
+      Elfo_Idle_Palo-Sheet_24: 4343458035645492152
+      Elfo_Idle_Palo-Sheet_25: 7919862655154544385
+      Elfo_Idle_Palo-Sheet_26: 5646962827850341335
+      Elfo_Idle_Palo-Sheet_3: -2095908262654483900
+      Elfo_Idle_Palo-Sheet_4: 3551033676468666872
+      Elfo_Idle_Palo-Sheet_5: -8130359573998624789
+      Elfo_Idle_Palo-Sheet_6: 2987566431297022590
+      Elfo_Idle_Palo-Sheet_7: -7780284047956258511
+      Elfo_Idle_Palo-Sheet_8: 7881685204095557584
+      Elfo_Idle_Palo-Sheet_9: 1163170385001897572
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
