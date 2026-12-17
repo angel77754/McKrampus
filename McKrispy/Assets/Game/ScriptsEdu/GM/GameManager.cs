@@ -115,37 +115,42 @@ public class GameManager : MonoBehaviour
     }
     IEnumerator ChangeLevel()
     {
-        yield return new WaitForSeconds(2f);
         currentLevelIndex++;
         if (SceneManager.GetActiveScene().name == "PressStart")
         {
+            yield return new WaitForSeconds(2f);
             currentLevelIndex = 0;
+            SceneChange(levels[currentLevelIndex].sceneName);
         }
-
-        if (currentLevelIndex >= levels.Count)
+        else
         {
-            currentLevelIndex = 0;
-
-            List<LevelData> remainingLevels = new List<LevelData>();
-
-            foreach (LevelData level in levels)
+            yield return new WaitForSeconds(5f);
+            if (currentLevelIndex >= levels.Count)
             {
-                if (!level.isCompleted)
+                currentLevelIndex = 0;
+
+                List<LevelData> remainingLevels = new List<LevelData>();
+
+                foreach (LevelData level in levels)
                 {
-                    remainingLevels.Add(level);
+                    if (!level.isCompleted)
+                    {
+                        remainingLevels.Add(level);
+                    }
                 }
-            }
 
-            if (remainingLevels.Count == 0)
-            {
-                Debug.Log("All levels completed!");
-                yield break;
-            }
+                if (remainingLevels.Count == 0)
+                {
+                    Debug.Log("All levels completed!");
+                    yield break;
+                }
 
-            levels = remainingLevels;
+                levels = remainingLevels;
+            }
+            Debug.Log(currentLevelIndex);
+            SceneChange(levels[currentLevelIndex].sceneName);
         }
-        Debug.Log(currentLevelIndex);
-        SceneChange(levels[currentLevelIndex].sceneName);
+
     }
     public void Transitioning()
     {
