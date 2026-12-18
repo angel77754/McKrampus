@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
 {
-    [SerializeField] private float moveSpeed;
+    public float moveSpeed;
     [SerializeField] private Animator animator;
     private SpriteRenderer playerSprite;
     private Camera mainCam;
@@ -28,7 +28,17 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        MoveOnclick();
+        if (GameManager.gmInstance != null && GameManager.gmInstance._isTransitioning)
+        {
+            Debug.Log("Cant move");
+            StopMovement();
+            return;
+        }
+        else if (GameManager.gmInstance != null && !GameManager.gmInstance._isTransitioning)
+        {
+            Debug.Log("Can move now");
+            MoveOnclick();
+        }
     }
 
     /// <summary>
@@ -80,7 +90,7 @@ public class PlayerMovement : MonoBehaviour
     private void SetScreenBoundaries()
     {
         float camLimitX = Mathf.Clamp(targetPos.x, -screenBounds.x + playerHalfWidth, screenBounds.x - playerHalfWidth);
-        float camLimitY = Mathf.Clamp(targetPos.y, -screenBounds.y + playerHalfHeight, screenBounds.y - playerHalfHeight);
+        float camLimitY = Mathf.Clamp(targetPos.y, -screenBounds.y + playerHalfHeight, screenBounds.y / 5f - playerHalfHeight);
         targetPos.x = camLimitX;
         targetPos.y = camLimitY;
     }
@@ -90,6 +100,7 @@ public class PlayerMovement : MonoBehaviour
     /// </summary>
     private void MoveOnclick()
     {
+        Debug.Log("Im activating MoveOnClick");
 
         if (Input.GetMouseButtonDown(0))
         {
@@ -111,6 +122,17 @@ public class PlayerMovement : MonoBehaviour
         SetScreenBoundaries();
         transform.position = Vector2.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
 
+    }
+
+    private void StopMovement()
+    {
+        clickedTarget = null;
+        targetPos = transform.position;
+
+        animator.SetBool("isRunning", false);
+        animator.SetBool("isKnifeRunning", false);
+        animator.SetBool("isGunRunning", false);
+        animator.SetBool("isStickRunning", false);
     }
 
     /// <summary>
@@ -173,6 +195,7 @@ public class PlayerMovement : MonoBehaviour
     /// <param name="other"></param>
     private void TryInteraction(Collider2D other)
     {
+        if (GameManager.gmInstance != null && GameManager.gmInstance._isTransitioning) return;
         if (clickedTarget == null || other.gameObject != clickedTarget) return;
 
         if (other.TryGetComponent(out IInteractable interactable))

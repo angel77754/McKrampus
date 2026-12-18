@@ -3,11 +3,13 @@ using TMPro;
 
 public class Timer : MonoBehaviour
 {
+    [SerializeField] private TransitionManager tM;
     private float time;
 
     public float maxTimer = 20;
 
     public TextMeshProUGUI textTimer;
+
     void Awake()
     {
         time = maxTimer;
@@ -26,6 +28,7 @@ public class Timer : MonoBehaviour
         else
         {
             GameManager.gmInstance.Transitioning();
+            tM.StartAnimation();
         }
     }
 }
