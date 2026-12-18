@@ -708,7 +708,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &475968972
 RectTransform:
   m_ObjectHideFlags: 0
@@ -718,7 +718,7 @@ RectTransform:
   m_GameObject: {fileID: 475968971}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 18.945711, y: 10.598999, z: 10.598999}
+  m_LocalScale: {x: 19.61639, y: 10.974204, z: 10.974204}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1933995699}
@@ -2265,6 +2265,7 @@ GameObject:
   - component: {fileID: 1916709667}
   - component: {fileID: 1916709666}
   - component: {fileID: 1916709665}
+  - component: {fileID: 1916709668}
   m_Layer: 3
   m_Name: Sprite
   m_TagString: Untagged
@@ -2369,6 +2370,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2084679917}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1916709668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1916709664}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 298a2ef7333aa144a889a7ed68749c21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TransitionManager
+  transitionAnimator: {fileID: 1916709665}
+  animationSprite: {fileID: 475968971}
+  mccSprite: {fileID: 1288122096}
 --- !u!1 &1928104167
 GameObject:
   m_ObjectHideFlags: 0
