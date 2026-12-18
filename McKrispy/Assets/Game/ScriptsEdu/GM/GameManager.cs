@@ -124,7 +124,7 @@ public class GameManager : MonoBehaviour
         }
         else
         {
-            yield return new WaitForSeconds(5f);
+            yield return new WaitForSeconds(10f);
             if (currentLevelIndex >= levels.Count)
             {
                 currentLevelIndex = 0;
