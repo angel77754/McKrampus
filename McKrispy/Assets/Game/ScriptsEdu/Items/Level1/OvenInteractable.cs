@@ -15,7 +15,7 @@ public class OvenInteractable : MonoBehaviour, IInteractable
         if (isOn)
         {
             animator.SetBool("Failed", true);
-            GameManager.gmInstance.IsLevelFailed();
+            //GameManager.gmInstance.IsLevelFailed();
         }
         else
         {
