@@ -3907,7 +3907,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TransitionManager
   transitionAnimator: {fileID: 0}
-  animationSprite: {fileID: 0}
+  animationSprite: {fileID: 1927739957}
   mccSprite: {fileID: 872252511}
 --- !u!82 &1965214659
 AudioSource:
