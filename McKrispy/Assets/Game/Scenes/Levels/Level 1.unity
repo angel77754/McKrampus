@@ -1027,6 +1027,7 @@ GameObject:
   - component: {fileID: 515293223}
   - component: {fileID: 515293222}
   - component: {fileID: 515293221}
+  - component: {fileID: 515293224}
   m_Layer: 5
   m_Name: GoodEnding
   m_TagString: Untagged
@@ -1113,6 +1114,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 515293219}
   m_CullTransparentMesh: 1
+--- !u!114 &515293224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 515293219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 298a2ef7333aa144a889a7ed68749c21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TransitionManager
+  transitionAnimator: {fileID: 0}
+  animationSprite: {fileID: 475968971}
+  mccSprite: {fileID: 1288122096}
 --- !u!1 &563656827
 GameObject:
   m_ObjectHideFlags: 0

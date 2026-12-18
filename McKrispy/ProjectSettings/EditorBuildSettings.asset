@@ -21,7 +21,7 @@ EditorBuildSettings:
     path: Assets/Game/Scenes/Levels/Level 4.unity
     guid: 96c5f6c7c9efce140b31070af8dc27be
   - enabled: 1
-    path: Assets/Game/Scenes/Derrota/Defeat.unity
-    guid: 05ed95081f8c1d147a50b7fef649fedd
+    path: Assets/Game/Scenes/Victoria/Victory.unity
+    guid: 17e036b0d9c6467428fa64b4eae99d7e
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
