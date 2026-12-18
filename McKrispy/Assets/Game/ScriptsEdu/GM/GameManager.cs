@@ -94,6 +94,7 @@ public class GameManager : MonoBehaviour
                 if (remainingLevels.Count == 0)
                 {
                     Debug.Log("All levels completed!");
+                    SceneChange("Victory");
                     yield break;
                 }
 

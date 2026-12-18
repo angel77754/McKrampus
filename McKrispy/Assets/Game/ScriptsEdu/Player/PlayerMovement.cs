@@ -24,6 +24,7 @@ public class PlayerMovement : MonoBehaviour
         GetPlayerHalfSize();
         playerSprite = GetComponentInChildren<SpriteRenderer>();
         isHoldingGun = false;
+        gameObject.SetActive(true);
     }
 
     void Update()
