@@ -60,31 +60,31 @@ AnimationClip:
       value: {fileID: -125757664, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
     - time: 4.133333
       value: {fileID: 1831955453, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 4.3333335
+    - time: 5.85
       value: {fileID: -1236711286, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 4.5666666
+    - time: 6
       value: {fileID: -728897456, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 4.766667
+    - time: 6.2
       value: {fileID: -323188148, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 5
+    - time: 6.4333334
       value: {fileID: 1066900497, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 5.233333
+    - time: 6.6666665
       value: {fileID: -1027005185, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 5.4166665
+    - time: 6.85
       value: {fileID: -1205050911, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 5.65
+    - time: 7.0833335
       value: {fileID: -1017720670, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 5.9
+    - time: 7.3333335
       value: {fileID: 2073323292, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 6.116667
+    - time: 7.55
       value: {fileID: -1015897169, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 6.35
+    - time: 7.7833333
       value: {fileID: -414242115, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 6.5833335
+    - time: 8.016666
       value: {fileID: -1382735606, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 6.766667
+    - time: 8.2
       value: {fileID: 1846375382, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
-    - time: 7
+    - time: 8.433333
       value: {fileID: -854562015, guid: c9a27d575cc444e4ca58cf1bb123342d, type: 3}
     attribute: m_Sprite
     path: 
@@ -147,7 +147,7 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 7.016667
+    m_StopTime: 8.45
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
@@ -166,4 +166,11 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.6166667
+    functionName: AudioStart
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
