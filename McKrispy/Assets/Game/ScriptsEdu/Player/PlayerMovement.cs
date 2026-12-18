@@ -24,18 +24,19 @@ public class PlayerMovement : MonoBehaviour
         GetPlayerHalfSize();
         playerSprite = GetComponentInChildren<SpriteRenderer>();
         isHoldingGun = false;
-        gameObject.SetActive(true);
     }
 
     void Update()
     {
         if (GameManager.gmInstance != null && GameManager.gmInstance._isTransitioning)
         {
+            Debug.Log("Cant move");
             StopMovement();
             return;
         }
         else if (GameManager.gmInstance != null && !GameManager.gmInstance._isTransitioning)
         {
+            Debug.Log("Can move now");
             MoveOnclick();
         }
     }
@@ -99,6 +100,8 @@ public class PlayerMovement : MonoBehaviour
     /// </summary>
     private void MoveOnclick()
     {
+        Debug.Log("Im activating MoveOnClick");
+
         if (Input.GetMouseButtonDown(0))
         {
             Vector2 mouseWorldPos = mainCam.ScreenToWorldPoint(Input.mousePosition);
